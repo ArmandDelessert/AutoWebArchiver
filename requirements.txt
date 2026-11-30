@@ -1,3 +1,6 @@
+# Préférer une version précompilée un peu plus ancienne à une compilation depuis
+# les sources : juste après une publication, les roues ne sont pas toujours là.
+--prefer-binary
 feedparser>=6.0
 requests>=2.31
 lxml>=5.0
