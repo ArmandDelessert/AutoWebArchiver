@@ -120595,13 +120595,6 @@
     "spn2_job_id": null,
     "status": "error_retry"
   },
-  "https://www.lemonde.fr/afrique/article/2026/09/06/guerre-au-soudan-des-preuves-supplementaires-de-l-existence-d-un-programme-d-armes-chimiques-en-2024_6767419_3212.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:37:15Z",
-    "last_checked": "2026-09-06T20:37:32Z",
-    "spn2_job_id": "spn2-528a6b259a4408a36fbc1bd87b1e5dabf5d6dfc2",
-    "status": "success"
-  },
   "https://www.lemonde.fr/afrique/article/2026/09/08/au-maroc-le-geant-des-engrais-ocp-subit-de-plein-fouet-les-perturbations-dans-le-detroit-d-ormuz_6768420_3212.html": {
     "attempts": 0,
     "first_seen": "2026-09-08T17:07:23Z",
@@ -122541,6 +122534,13 @@
     "spn2_job_id": "spn2-97cf69c2660f2105521c13c9ab8545ffe8a719ae",
     "status": "success"
   },
+  "https://www.lemonde.fr/afrique/article/2026/12/05/le-report-du-sommet-turquie-afrique-prevu-a-tripoli-revele-les-limites-de-la-diplomatie-d-influence-d-ankara_6818555_3212.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:24:15Z",
+    "last_checked": "2026-12-05T20:25:00Z",
+    "spn2_job_id": "spn2-56f5c801a46b048925ae08695f6e4509efe07c33",
+    "status": "success"
+  },
   "https://www.lemonde.fr/afrique/portfolio/2026/09/12/quelques-uvres-de-reinata-sadimba-et-raymond-tsham_6771126_3212.html": {
     "attempts": 0,
     "first_seen": "2026-09-12T11:54:12Z",
@@ -124312,6 +124312,13 @@
     "spn2_job_id": "spn2-d2aa4404c697c1f274b25a4a084bd82a4e8781ee",
     "status": "success"
   },
+  "https://www.lemonde.fr/campus/article/2026/12/05/nous-payons-des-decennies-de-recession-de-l-enseignement-des-maths-crise-de-recrutement-dans-les-ecoles-d-ingenieurs_6818588_4401467.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:49:00Z",
+    "last_checked": "2026-12-05T20:49:00Z",
+    "spn2_job_id": "spn2-e52b2fa3514a4bd56e6f051b7f72fedbe7175a03",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/campus/video/2026/09/30/emmanuel-macron-s-exprime-sur-les-blocages-des-lycees-aucun-de-ces-debats-ou-de-ces-craintes-ne-legitime-la-violence_6786084_4401467.html": {
     "attempts": 0,
     "first_seen": "2026-09-30T19:16:25Z",
@@ -124919,20 +124926,6 @@
     "first_seen": "2026-12-04T21:21:14Z",
     "last_checked": "2026-12-04T21:21:35Z",
     "spn2_job_id": "spn2-258f771f79fe3b4cc32784ddc137923346da0c2b",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/culture/article/2026/09/06/au-festival-visa-pour-l-image-l-iranien-hashem-shakeri-temoigne-d-un-peuple-coupe-du-monde_6767380_3246.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:40:13Z",
-    "last_checked": "2026-09-06T15:42:05Z",
-    "spn2_job_id": "spn2-21139ead92c0c9cffd85416e71c3c3ac6604e3a8",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/culture/article/2026/09/06/cia-les-guerres-secretes-de-l-apres-11-septembre-sur-france-tv-quand-les-agents-de-l-ombre-passent-a-table_6767418_3246.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:31:08Z",
-    "last_checked": "2026-09-06T20:31:25Z",
-    "spn2_job_id": "spn2-7a55628bcc2361a3c45df31e23b9a06eb234c146",
     "status": "success"
   },
   "https://www.lemonde.fr/culture/article/2026/09/07/a-paris-un-karaoke-geant-organise-en-hommage-a-celine-dion-avant-sa-serie-de-concerts-prevus-a-nanterre_6767947_3246.html": {
@@ -129719,9 +129712,9 @@
   "https://www.lemonde.fr/culture/article/2026/12/05/au-musee-d-orsay-a-paris-la-somptueuse-galerie-d-arts-decoratifs-ouvre-ses-portes_6818527_3246.html": {
     "attempts": 1,
     "first_seen": "2026-12-05T12:05:57Z",
-    "last_checked": "2026-12-05T12:05:57Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-05T20:19:34Z",
+    "spn2_job_id": "spn2-e518cb4ac55b72f7c46bd3162cc1bef4edf6c306",
+    "status": "success"
   },
   "https://www.lemonde.fr/culture/article/2026/12/05/au-musee-de-londres-rouvert-apres-quatre-ans-balade-au-c-ur-de-l-histoire-de-la-capitale-britannique_6818529_3246.html": {
     "attempts": 0,
@@ -129730,11 +129723,32 @@
     "spn2_job_id": "spn2-cc6db3da51342e4f80169a7808abff1ff8cacf3c",
     "status": "success"
   },
+  "https://www.lemonde.fr/culture/article/2026/12/05/filmer-apres-assad-sur-arte-la-renaissance-du-cinema-syrien_6818577_3246.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:34:39Z",
+    "last_checked": "2026-12-05T20:37:54Z",
+    "spn2_job_id": "spn2-0b1c776a5744fd9d7a04cf068db4d55d81d1c0d5",
+    "status": "success"
+  },
   "https://www.lemonde.fr/culture/article/2026/12/05/julien-elie-realisateur-des-horizons-disparus-le-ciel-n-est-plus-celui-que-j-ai-connu-gamin_6818548_3246.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T12:18:21Z",
     "last_checked": "2026-12-05T12:18:41Z",
     "spn2_job_id": "spn2-596735d56a7fd9f15c6b19b04b6f7a1cd62087a1",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/culture/article/2026/12/05/la-rumeur-affronte-les-desordres-interieurs-et-exterieurs-dans-l-album-vous-allez-adorer-les-gens-ont-la-societe-qu-ils-meritent_6818568_3246.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:32:08Z",
+    "last_checked": "2026-12-05T20:32:58Z",
+    "spn2_job_id": "spn2-d4a642afda6bab59e97b64df35066d93677b8fcd",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/culture/article/2026/12/05/pawel-pawlikowski-realisateur-de-fatherland-et-explorateur-de-mondes-enfuis_6818559_3246.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:26:04Z",
+    "last_checked": "2026-12-05T20:27:13Z",
+    "spn2_job_id": "spn2-0b1816c147f380296c2cc4c89d16bee358dc66cf",
     "status": "success"
   },
   "https://www.lemonde.fr/culture/article/2026/12/05/selection-galerie-tom-wood-chez-sit-down_6818539_3246.html": {
@@ -130479,6 +130493,13 @@
     "spn2_job_id": "spn2-e971ac2333aa5ac600c31270067c632c87910c78",
     "status": "success"
   },
+  "https://www.lemonde.fr/disparitions/article/2026/12/05/le-chef-d-orchestre-francais-alain-lombard-est-mort-a-l-age-de-86-ans_6818552_3382.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:22:01Z",
+    "last_checked": "2026-12-05T20:22:17Z",
+    "spn2_job_id": "spn2-1811ebcc770dbe541f9fd2d35b074d473d1239a6",
+    "status": "success"
+  },
   "https://www.lemonde.fr/disparitions/video/2026/09/15/catherine-ringer-la-voix-des-rita-mitsouko-est-morte-a-l-age-de-68-ans_6774432_3382.html": {
     "attempts": 0,
     "first_seen": "2026-09-15T17:14:50Z",
@@ -130570,6 +130591,13 @@
     "spn2_job_id": "spn2-b04ebc09d8f5c6d93bcb77d915ee83f055d916ff",
     "status": "success"
   },
+  "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:41:11Z",
+    "last_checked": "2026-12-05T20:41:11Z",
+    "spn2_job_id": "spn2-aa9fbd599a6d5345e3bada502be6361cb3e21523",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/economie/appel-temoignages/2026/10/14/qu-avez-vous-prevu-pour-les-vacances-de-la-toussaint_6793746_3234.html": {
     "attempts": 0,
     "first_seen": "2026-10-14T18:00:11Z",
@@ -130583,13 +130611,6 @@
     "last_checked": "2026-11-05T23:48:39Z",
     "spn2_job_id": "spn2-e55e08145bd988415ff33f33b2d993ee9b2aafbd",
     "status": "error"
-  },
-  "https://www.lemonde.fr/economie/article/2026/09/06/en-lancant-sa-fusee-en-orbite-la-start-up-bavaroise-isar-aerospace-bouleverse-l-ecosysteme-spatial-europeen_6767457_3234.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:36:04Z",
-    "last_checked": "2026-09-06T20:36:13Z",
-    "spn2_job_id": "spn2-542f870c2cc60d02bde84d92a5c1153bc4898a8e",
-    "status": "success"
   },
   "https://www.lemonde.fr/economie/article/2026/09/07/en-chine-le-marche-automobile-sature-de-nouveaux-modeles-n-en-finit-pas-de-baisser_6767761_3234.html": {
     "attempts": 0,
@@ -137094,27 +137115,6 @@
     "spn2_job_id": "spn2-008d1c9a00763bd50a6f385c571d0a5ae605e05b",
     "status": "success"
   },
-  "https://www.lemonde.fr/election-presidentielle-2027/article/2026/09/06/fabien-roussel-officialise-sa-candidature-a-la-presidentielle-et-promet-un-projet-de-rupture_6767491_6205049.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:38:16Z",
-    "last_checked": "2026-09-06T20:38:32Z",
-    "spn2_job_id": "spn2-b6a06216d8f62e81744b955c08e3bf0fa157c99e",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/election-presidentielle-2027/article/2026/09/06/presidentielle-2027-bruno-retailleau-denonce-l-amateurisme-de-jordan-bardella-et-du-rn-et-appelle-leurs-electeurs-a-le-soutenir_6767304_6205049.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:34:03Z",
-    "last_checked": "2026-09-06T15:34:24Z",
-    "spn2_job_id": "spn2-a6ce1da44f1081d7aff5039dc00c0da454803354",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/election-presidentielle-2027/article/2026/09/06/segolene-royal-obtient-les-parrainages-necessaires-a-la-primaire-socialiste-et-se-felicite-d-avoir-garde-beaucoup-d-amities-au-sein-du-ps_6767590_6205049.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-06T20:41:11Z",
-    "last_checked": "2026-09-06T22:55:26Z",
-    "spn2_job_id": "spn2-adc230d45971c51309e25d7208916cdbea5499e2",
-    "status": "success"
-  },
   "https://www.lemonde.fr/election-presidentielle-2027/article/2026/09/09/presidentielle-2027-francois-ruffin-et-marine-tondelier-deplorent-le-perimetre-restreint-de-la-primaire-du-ps_6768860_6205049.html": {
     "attempts": 0,
     "first_seen": "2026-09-09T11:26:04Z",
@@ -138074,6 +138074,13 @@
     "spn2_job_id": "spn2-2de0869942ef2830a1ad2056b96132d36d77a0c1",
     "status": "success"
   },
+  "https://www.lemonde.fr/guerre-au-proche-orient/article/2026/12/05/les-houthistes-du-yemen-menacent-de-frapper-la-tour-al-faisaliah-et-le-siege-d-aramco-a-riyad_6818572_6325529.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:32:10Z",
+    "last_checked": "2026-12-05T20:32:56Z",
+    "spn2_job_id": "spn2-538eca4ab35c8bc1c59fbf0d00dbf0b6886b5b9d",
+    "status": "success"
+  },
   "https://www.lemonde.fr/guides-d-achat/article/2026/11/03/les-meilleures-bouilloires-electriques_6805627_5306571.html": {
     "attempts": 2,
     "first_seen": "2026-11-04T16:10:45Z",
@@ -138191,20 +138198,6 @@
     "first_seen": "2026-11-25T20:13:11Z",
     "last_checked": "2026-11-25T20:13:33Z",
     "spn2_job_id": "spn2-a32498777f28f53513c7d07b6e37846458c6734f",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/idees/article/2026/09/06/cinema-et-creation-audiovisuelle-nous-devons-veiller-a-ce-que-chacun-contribue-equitablement-a-l-ecosysteme-dont-il-beneficie_6767298_3232.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:32:15Z",
-    "last_checked": "2026-09-06T15:32:33Z",
-    "spn2_job_id": "spn2-14e628d3569f270b6bd24785608c3cf76bd0a20a",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/idees/article/2026/09/06/intelligence-artificielle-une-rupture-pourrait-intervenir-si-les-modeles-devenaient-eux-memes-capables-d-accelerer-leur-propre-progression_6767376_3232.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:38:11Z",
-    "last_checked": "2026-09-06T15:39:08Z",
-    "spn2_job_id": "spn2-cd7aac427786664f00ae068afccbbd3edc940ef2",
     "status": "success"
   },
   "https://www.lemonde.fr/idees/article/2026/09/07/conflits-internationaux-proteger-les-soins-de-sante-est-une-obligation-juridique-un-imperatif-politique-et-moral_6767950_3232.html": {
@@ -144367,11 +144360,25 @@
     "spn2_job_id": null,
     "status": "already_archived"
   },
+  "https://www.lemonde.fr/idees/article/2026/12/05/avec-monsieur-et-les-siens-la-journaliste-emilie-lanez-plonge-dans-les-secrets-de-la-famille-arnault_6818583_3232.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:44:17Z",
+    "last_checked": "2026-12-05T20:44:17Z",
+    "spn2_job_id": "spn2-b5613d2d298f5e42f40e3af9f855213e1e550728",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/idees/article/2026/12/05/cedric-villani-medaille-fields-face-a-l-ia-il-faut-retaper-le-grand-edifice-mathematique-de-la-cave-au-grenier_6818512_3232.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T12:20:01Z",
     "last_checked": "2026-12-05T12:20:18Z",
     "spn2_job_id": "spn2-a190bcf2c7afef28c1c7860178fb2565d42e83a7",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/idees/article/2026/12/05/en-ces-temps-de-crise-democratique-la-transparence-du-lobbying-devrait-aussi-engager-les-decideurs-publics_6818563_3232.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:29:39Z",
+    "last_checked": "2026-12-05T20:31:17Z",
+    "spn2_job_id": "spn2-5d06f8f3e57ab51560ddbf0770b13e155b3b0eb5",
     "status": "success"
   },
   "https://www.lemonde.fr/idees/article/2026/12/05/face-au-racisme-et-aux-discriminations-affirmer-la-fraternite_6818541_3232.html": {
@@ -144384,15 +144391,22 @@
   "https://www.lemonde.fr/idees/article/2026/12/05/ia-les-plus-belles-heures-des-mathematiques-sont-peut-etre-devant-nous-comme-le-telescope-n-a-pas-tue-l-astronome_6818524_3232.html": {
     "attempts": 1,
     "first_seen": "2026-12-05T12:02:50Z",
-    "last_checked": "2026-12-05T12:02:50Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-05T20:19:16Z",
+    "spn2_job_id": "spn2-4c267499e670432b8dff3fadfe0297f09e3218f5",
+    "status": "success"
   },
   "https://www.lemonde.fr/idees/article/2026/12/05/isabelle-gallagher-chercheuse-une-partie-de-l-activite-mathematique-est-captee-par-des-entreprises-privees-qui-la-transforment-en-profondeur_6818517_3232.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T11:53:09Z",
     "last_checked": "2026-12-05T11:54:48Z",
     "spn2_job_id": "spn2-ff6eeb58d4a66010b27f513aecc5c58559044bcc",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/idees/article/2026/12/05/la-cooperation-scientifique-et-la-comprehension-mutuelle-entre-la-france-et-l-allemagne-ne-sont-pas-des-supplements-d-ame_6818566_3232.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:31:17Z",
+    "last_checked": "2026-12-05T20:31:50Z",
+    "spn2_job_id": "spn2-74793ed31ce22ddc6223f85c955d21d4374acf27",
     "status": "success"
   },
   "https://www.lemonde.fr/idees/article/2026/12/05/les-municipalites-qui-destabilisent-ou-detruisent-leur-mjc-decident-de-se-passer-d-un-outil-de-cohesion-sociale-pour-leur-population_6818542_3232.html": {
@@ -144416,60 +144430,11 @@
     "spn2_job_id": "spn2-7d7981392a41b3b7bc3ed1cc876018b3b5dd63d3",
     "status": "success"
   },
-  "https://www.lemonde.fr/international/article/2026/09/06/a-miami-un-avion-cargo-d-amazon-sort-de-piste-et-percute-des-vehicules_6767591_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:41:12Z",
-    "last_checked": "2026-09-06T20:41:28Z",
-    "spn2_job_id": "spn2-b87d740a423af6899c336d8fac6687366ee35174",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/06/attentat-contre-la-marche-des-fiertes-de-berlin-le-lieu-de-memoire-vandalise-deux-fois-en-une-semaine_6767343_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:38:03Z",
-    "last_checked": "2026-09-06T15:38:12Z",
-    "spn2_job_id": "spn2-3f2eb8d165904cd4b4cd5a4f7a60501ef8701a9e",
-    "status": "success"
-  },
   "https://www.lemonde.fr/international/article/2026/09/06/avant-sa-venue-a-paris-le-president-sud-coreen-lee-jae-myung-plaide-pour-une-cooperation-internationale-fondee-sur-des-valeurs-communes_6767624_3210.html": {
     "attempts": 0,
     "first_seen": "2026-09-06T22:56:10Z",
     "last_checked": "2026-09-06T22:57:03Z",
     "spn2_job_id": "spn2-1dc9af18e04aae28c3201b3380dddba0dcc72b82",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/06/bande-de-gaza-huit-pays-a-majorite-musulmane-condamnent-dans-les-termes-les-plus-fermes-les-appels-de-ministres-israeliens-a-deplacer-les-palestiniens_6767307_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:37:11Z",
-    "last_checked": "2026-09-06T15:38:03Z",
-    "spn2_job_id": "spn2-270d94115f3fddd33f8b1638fc768b074c196de0",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/06/cinquante-ans-apres-la-mort-de-mao-zedong-l-ombre-persistante-du-grand-timonier-sur-la-chine_6767456_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:39:10Z",
-    "last_checked": "2026-09-06T20:40:01Z",
-    "spn2_job_id": "spn2-53e30fdbc58c85d6306aa8e0c5273b4f6f7a1be2",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/06/qui-est-ulrich-siegmund-la-figure-montante-de-l-extreme-droite-allemande-qui-galvanise-les-foules-et-fait-trembler-berlin_6756796_3211.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:33:01Z",
-    "last_checked": "2026-09-06T20:33:20Z",
-    "spn2_job_id": "spn2-60b97966d7a157f665b1ad8d5d58042a03661946",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/06/une-embarcation-naviguant-vers-le-royaume-unis-avec-140-migrants-a-bord-secourue-au-large-de-la-baie-de-seine_6767305_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:35:24Z",
-    "last_checked": "2026-09-06T15:35:41Z",
-    "spn2_job_id": "spn2-c5ca8278196a92aa5ec0bd18ea9b33c4ed14a7cf",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/06/yemen-141-morts-depuis-samedi-dans-les-affrontements-entre-rebelles-houthistes-et-forces-gouvernementales_6767385_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:42:05Z",
-    "last_checked": "2026-09-06T15:42:21Z",
-    "spn2_job_id": "spn2-1397890487494e7157b8f6f122d536710c6a6358",
     "status": "success"
   },
   "https://www.lemonde.fr/international/article/2026/09/07/a-belgrade-des-milliers-de-serbes-rendent-hommage-a-ratko-mladic-general-serbe-condamne-pour-genocide_6767917_3210.html": {
@@ -157800,6 +157765,20 @@
     "spn2_job_id": "spn2-d819d9801e34b91d6bae799908c96f64856d211b",
     "status": "success"
   },
+  "https://www.lemonde.fr/international/article/2026/12/05/au-liban-le-hezbollah-mobilise-ses-partisans-et-durcit-le-ton-contre-les-autorites_6818571_3210.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:33:19Z",
+    "last_checked": "2026-12-05T20:35:56Z",
+    "spn2_job_id": "spn2-08dcddeadb25c80a62c366ef1b7f00e27ef866f5",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/international/article/2026/12/05/au-pakistan-une-prise-d-otage-sur-un-vaste-projet-minier-menace-les-ambitions-du-pays-au-balouchistan_6818558_3210.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:50:33Z",
+    "last_checked": "2026-12-05T20:50:33Z",
+    "spn2_job_id": "spn2-fec2bff6f6f431c3b22871bf18dec0ac04bd023c",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/international/article/2026/12/05/au-texas-l-armee-americaine-s-apprete-a-fusiller-nidal-hasan-une-premiere-depuis-le-precedent-desastreux-de-1945_6818516_3210.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T12:12:52Z",
@@ -157866,9 +157845,16 @@
   "https://www.lemonde.fr/international/article/2026/12/05/le-royaume-uni-precise-les-conditions-pour-les-echanges-entre-jeunes-europeens-et-britanniques_6818534_3210.html": {
     "attempts": 1,
     "first_seen": "2026-12-05T12:12:26Z",
-    "last_checked": "2026-12-05T12:12:26Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-05T20:21:36Z",
+    "spn2_job_id": "spn2-0ae4e18254e191e53e466f5fd5c8ade7120823c1",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/international/article/2026/12/05/le-soldat-nidal-hasan-a-ete-fusille-par-un-peloton-militaire-au-texas-une-premiere-pour-l-armee-americaine-depuis-le-precedent-desastreux-de-1945_6818516_3211.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:51:04Z",
+    "last_checked": "2026-12-05T20:51:04Z",
+    "spn2_job_id": "spn2-c5d9f2df293eb148246f1eaecf2a3ba530666b33",
+    "status": "pending"
   },
   "https://www.lemonde.fr/international/article/2026/12/05/pakistan-des-separatistes-du-baloutchistan-revendiquent-la-prise-en-otage-de-30-personnes-dans-un-camp-minier-dont-des-etrangers_6818528_3210.html": {
     "attempts": 0,
@@ -157877,32 +157863,18 @@
     "spn2_job_id": "spn2-b38762c4489524b6b73c7539cdf267e955971c5c",
     "status": "success"
   },
+  "https://www.lemonde.fr/international/article/2026/12/05/sur-le-front-ukrainien-des-agentes-du-renseignement-sauvent-des-soldats-nous-savons-presque-toujours-ou-les-bombes-russes-vont-tomber_6818569_3210.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:31:19Z",
+    "last_checked": "2026-12-05T20:31:50Z",
+    "spn2_job_id": "spn2-8669ab71fa6e2bb5fd6eb5b603c50a6f85938cc8",
+    "status": "success"
+  },
   "https://www.lemonde.fr/international/article/2026/12/05/un-reseau-irako-kurde-de-passeurs-de-migrants-par-la-manche-demantele_6818519_3210.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T11:54:50Z",
     "last_checked": "2026-12-05T11:55:44Z",
     "spn2_job_id": "spn2-569acfffa97e12cff97ecbb0b36d30a70a01d94c",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/live/2026/09/06/en-direct-elections-regionales-en-allemagne-l-afd-effectue-une-poussee-historique-en-saxe-anhalt-mais-les-consequences-restent-incertaines_6767342_3210.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-06T20:40:02Z",
-    "last_checked": "2026-09-06T22:56:08Z",
-    "spn2_job_id": "spn2-351976fec9eae04aeba9a282306904e26dad202b",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/live/2026/09/06/en-direct-elections-regionales-en-allemagne-l-afd-peut-elle-remporter-son-premier-land-en-saxe-anhalt-suivez-la-soiree-electorale-avec-nous_6767342_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:41:32Z",
-    "last_checked": "2026-09-06T15:41:32Z",
-    "spn2_job_id": "spn2-940aa37096109049fa87154e930b73bd66d481ab",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/live/2026/09/06/en-direct-guerre-en-ukraine-le-president-ukrainien-volodymyr-zelensky-rencontre-les-emissaires-americains-jared-kushner-et-steve-witkoff-a-kiev_6766818_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:42:06Z",
-    "last_checked": "2026-09-06T15:42:21Z",
-    "spn2_job_id": "spn2-5f0501da1e582a9266c3066dce87d0cc9a2a1f73",
     "status": "success"
   },
   "https://www.lemonde.fr/international/live/2026/09/07/en-direct-elections-regionales-en-allemagne-apres-la-victoire-de-l-afd-en-saxe-anhalt-le-spd-reproche-au-chancelier-une-rhetorique-nefaste-qui-a-cree-de-l-inquietude-et-de-la-mefiance_6767342_3210.html": {
@@ -159634,25 +159606,18 @@
     "spn2_job_id": "spn2-5507b5b08af5e52e255a9df08746b7b27b29b661",
     "status": "success"
   },
+  "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-le-nombre-de-visas-de-touristes-delivres-par-la-france-aux-ressortissants-russes-va-baisser-de-50-en-2027-par-rapport-a-2025_6816226_3210.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:31:51Z",
+    "last_checked": "2026-12-05T20:34:20Z",
+    "spn2_job_id": "spn2-f21f13392b133c2f70c33f0b301b75f5d89ef982",
+    "status": "success"
+  },
   "https://www.lemonde.fr/international/live/2026/12/05/en-direct-guerre-en-ukraine-une-attaque-de-grande-envergure-fait-quatre-morts-a-kiev-et-kaniv-selon-volodymyr-zelensky_6816226_3210.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T12:20:03Z",
     "last_checked": "2026-12-05T12:20:18Z",
     "spn2_job_id": "spn2-5e03b44a35047e43b870511b9c5565ab41fe119b",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/video/2026/09/06/spectrum-un-premier-vol-orbital-historique-pour-le-secteur-prive-europeen_6767296_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:30:22Z",
-    "last_checked": "2026-09-06T15:30:39Z",
-    "spn2_job_id": "spn2-3018bf269c368a947ff9a8db1aa49ce4e35c9a88",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/video/2026/09/06/video-au-liban-des-bombardements-israeliens-font-au-moins-quatre-morts_6767420_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:32:03Z",
-    "last_checked": "2026-09-06T20:32:24Z",
-    "spn2_job_id": "spn2-12ba949931ff6117567765572bdae63e7fbe6b78",
     "status": "success"
   },
   "https://www.lemonde.fr/international/video/2026/09/07/allemagne-ulrich-siegmund-la-tete-de-liste-du-parti-d-extreme-droite-afd-remporte-les-elections-regionales-en-saxe-anhalt_6767992_3210.html": {
@@ -160390,6 +160355,13 @@
     "spn2_job_id": "spn2-f0e64f941b4b8dc61e241b11aac0d85da1803b26",
     "status": "success"
   },
+  "https://www.lemonde.fr/international/video/2026/12/05/guerre-en-ukraine-les-images-des-nouvelles-frappes-russes-qui-ont-fait-au-moins-huit-morts-dans-le-pays_6818576_3210.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:34:22Z",
+    "last_checked": "2026-12-05T20:34:22Z",
+    "spn2_job_id": "spn2-e3d08418101af75d38c7f733663d92b455449630",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/international/visuel/2026/09/27/les-cartes-un-outil-de-pouvoir-debattu-aux-nations-unies_6783752_3210.html": {
     "attempts": 0,
     "first_seen": "2026-09-27T05:31:12Z",
@@ -161069,6 +161041,13 @@
     "spn2_job_id": "spn2-b9a382555660c7774f7df2a25237b0a505dbee2f",
     "status": "success"
   },
+  "https://www.lemonde.fr/intimites/article/2026/12/05/quand-j-ai-vu-ma-fille-boire-un-pastis-ca-m-a-fait-drole-ce-que-vivent-les-parents-aux-premiers-verres-d-alcool-de-leurs-ados_6818582_6190330.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:42:43Z",
+    "last_checked": "2026-12-05T20:42:43Z",
+    "spn2_job_id": "spn2-10c7dc4e823929a52fe8e0a49d4b837a139671fd",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/intimites/visuel/2026/10/07/de-7-a-80-ans-ils-racontent-un-moment-de-verite-face-au-miroir_6789602_6190330.html": {
     "attempts": 0,
     "first_seen": "2026-10-07T19:39:10Z",
@@ -161573,13 +161552,6 @@
     "spn2_job_id": "spn2-1f712e96b639f82b22882114565826c14bf73ad4",
     "status": "success"
   },
-  "https://www.lemonde.fr/le-monde-et-vous/article/2026/09/06/feu-chatterton-jeanne-cherhal-youssef-swatt-s-huit-artistes-pour-un-concert-solidaire-inedit-sur-le-parvis-du-monde_6767378_6065879.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:39:09Z",
-    "last_checked": "2026-09-06T15:39:25Z",
-    "spn2_job_id": "spn2-196f6fa6bbf43f8d9c0d45e3a52e923d61e45b71",
-    "status": "success"
-  },
   "https://www.lemonde.fr/le-monde-et-vous/article/2026/09/09/maud-hardy-directrice-generale-de-refashion-un-vetement-qu-il-soit-troue-abime-tache-ne-se-jette-pas-a-la-poubelle_6768837_6065879.html": {
     "attempts": 0,
     "first_seen": "2026-09-09T11:36:03Z",
@@ -162005,13 +161977,6 @@
     "first_seen": "2026-12-05T12:04:18Z",
     "last_checked": "2026-12-05T12:04:37Z",
     "spn2_job_id": "spn2-6169533e3c85ae2cb721cc928bfc55cb4711bc96",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/les-decodeurs/article/2026/09/06/ce-qu-il-faut-retenir-de-l-actualite-du-week-end-des-5-et-6-septembre_6767423_4355770.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:34:07Z",
-    "last_checked": "2026-09-06T20:35:12Z",
-    "spn2_job_id": "spn2-6d016d83e334f1772aace0670ef93d66f1c5a2db",
     "status": "success"
   },
   "https://www.lemonde.fr/les-decodeurs/article/2026/09/07/l-aide-de-la-france-a-l-ukraine-dont-le-rn-veut-couper-le-robinet-represente-un-goutte-d-eau-dans-les-finances-publiques-francaises_6767948_4355770.html": {
@@ -162938,6 +162903,13 @@
     "spn2_job_id": "spn2-6dd746891af3e5dd905a4ee7d22179d139700cde",
     "status": "success"
   },
+  "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/dans-l-essonne-les-millions-d-euros-de-l-operateur-data4-pour-faire-accepter-ses-data-centers_6818553_4355770.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:30:07Z",
+    "last_checked": "2026-12-05T20:31:50Z",
+    "spn2_job_id": "spn2-da1ed3ad0c1cd1d5ea50aee546e2427213c398a9",
+    "status": "success"
+  },
   "https://www.lemonde.fr/les-decodeurs/article/2026/12/05/droit-de-vote-a-16-ans-la-reforme-est-elle-possible-avant-l-election-presidentielle_6818515_4355770.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T12:17:42Z",
@@ -163223,13 +163195,6 @@
     "first_seen": "2026-12-03T18:36:17Z",
     "last_checked": "2026-12-03T18:36:34Z",
     "spn2_job_id": "spn2-881036105fe38f46b7a25e7ffab0aceefce08d59",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/livres/article/2026/09/06/veronique-ovalde-ma-mere-dit-souvent-je-ne-suis-qu-une-petite-dame-mais-c-est-faux_6767381_3260.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:40:14Z",
-    "last_checked": "2026-09-06T15:41:30Z",
-    "spn2_job_id": "spn2-2a73b6fc7468c8961f200e0ef21f045c04f38857",
     "status": "success"
   },
   "https://www.lemonde.fr/livres/article/2026/09/07/avec-adieu-panic-beach-l-ecrivaine-suedoise-sara-stridsberg-livre-un-roman-familial-cristallin-sur-les-drames-passes_6767809_3260.html": {
@@ -164807,12 +164772,26 @@
     "spn2_job_id": "spn2-b96dda14ae9c5fd93e4ae8b0bd2778a3307119f9",
     "status": "success"
   },
+  "https://www.lemonde.fr/livres/article/2026/12/05/les-40-meilleurs-livres-de-2026-selectionnes-par-le-monde-des-livres_6818560_3260.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:27:15Z",
+    "last_checked": "2026-12-05T20:29:07Z",
+    "spn2_job_id": "spn2-f43a85bdd2aff00b66df9e6fdefb455f5e883867",
+    "status": "success"
+  },
   "https://www.lemonde.fr/livres/article/2026/12/05/rencontre-avec-adele-van-reeth-a-l-occasion-de-son-livre-une-heure-a-soi-reflexion-sur-le-deni-et-la-necessite-de-s-en-liberer-si-possible_6818521_3260.html": {
     "attempts": 1,
     "first_seen": "2026-12-05T11:59:02Z",
-    "last_checked": "2026-12-05T11:59:02Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-05T20:18:14Z",
+    "spn2_job_id": "spn2-858f4e593502b638fb06470ec31c89de19a4dd1b",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/livres/article/2026/12/05/reportage-a-la-fondation-jan-michalski-en-suisse-pour-l-exposition-jean-potocki-auteur-du-mythique-manuscrit-trouve-a-saragosse_6818584_3260.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:44:49Z",
+    "last_checked": "2026-12-05T20:44:49Z",
+    "spn2_job_id": "spn2-d0156e7053b7f64523daebbb4678c61eb7396347",
+    "status": "pending"
   },
   "https://www.lemonde.fr/lycee/article/2026/11/05/au-lycee-paul-eluard-a-saint-denis-la-sortie-de-crise-peine-a-se-dessiner-on-a-eu-deux-cours-en-deux-jours_6807154_5019416.html": {
     "attempts": 1,
@@ -164875,13 +164854,6 @@
     "first_seen": "2026-11-10T20:57:44Z",
     "last_checked": "2026-11-10T20:59:25Z",
     "spn2_job_id": "spn2-db4da64c9b913b8d5a80802e405c9827ecfea47f",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/m-le-mag/article/2026/09/06/mary-austin-la-discrete-gardienne-du-temple-de-freddie-mercury_6767377_4500055.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:39:08Z",
-    "last_checked": "2026-09-06T15:39:25Z",
-    "spn2_job_id": "spn2-f065727a6756d46f971d56d389f49b34fcec9000",
     "status": "success"
   },
   "https://www.lemonde.fr/m-le-mag/article/2026/09/10/olivia-rodrigo-la-pop-star-qui-ose-defier-donald-trump_6769747_4500055.html": {
@@ -166585,12 +166557,12 @@
     "spn2_job_id": "spn2-8b1d91cade633536174a9c0bf268f5f7dd6e4a27",
     "status": "success"
   },
-  "https://www.lemonde.fr/m-styles/article/2026/09/06/jean-louis-le-couturier-francais-qui-habilla-hollywood_6767382_4497319.html": {
+  "https://www.lemonde.fr/m-perso/article/2026/12/05/le-secret-de-famille-de-marie-claude-j-avais-une-honte-mortelle-j-avais-ete-a-l-ecole-pour-apprendre-a-lire-et-a-ecrire-et-je-ne-savais-pas-le-faire_6818573_4497916.html": {
     "attempts": 0,
-    "first_seen": "2026-09-06T15:41:14Z",
-    "last_checked": "2026-09-06T15:41:30Z",
-    "spn2_job_id": "spn2-f7754f3295a1a3ada6e277ceebe1352e6d8d9a2e",
-    "status": "success"
+    "first_seen": "2026-12-05T20:32:57Z",
+    "last_checked": "2026-12-05T20:32:57Z",
+    "spn2_job_id": null,
+    "status": "already_archived"
   },
   "https://www.lemonde.fr/m-styles/article/2026/09/07/alexandre-desplat-je-peux-tres-bien-dire-d-une-musique-qu-elle-est-gouleyante-et-je-sais-ce-que-ca-signifie_6767965_4497319.html": {
     "attempts": 0,
@@ -168111,6 +168083,13 @@
     "spn2_job_id": "spn2-123189cad5d7814a0bec55f63aebac4ace2c407a",
     "status": "success"
   },
+  "https://www.lemonde.fr/m-styles/article/2026/12/05/champagne-les-quatre-cuvees-coup-de-c-ur-du-monde_6818579_4497319.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:39:22Z",
+    "last_checked": "2026-12-05T20:39:22Z",
+    "spn2_job_id": "spn2-aff03b98aa56b23319c14d1b2cedc6e00a20f029",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/m-styles/article/2026/12/05/dans-le-finistere-la-nature-en-liberte-de-langazel_6818499_4497319.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T11:43:05Z",
@@ -168118,12 +168097,19 @@
     "spn2_job_id": "spn2-97702ccc64dbbde0034b4b9d3b1226afff12dee6",
     "status": "success"
   },
+  "https://www.lemonde.fr/m-styles/article/2026/12/05/jonathan-anderson-emporte-dior-a-dublin_6818575_4497319.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:38:15Z",
+    "last_checked": "2026-12-05T20:38:15Z",
+    "spn2_job_id": "spn2-a1dea0aec7a06391061fc7a20c3c648ca9a3ef77",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/m-styles/article/2026/12/05/que-faire-que-voir-ou-aller-l-agenda-culturel-et-lifestyle-a-partir-du-5-decembre_6818510_4497319.html": {
     "attempts": 1,
     "first_seen": "2026-12-05T11:52:26Z",
-    "last_checked": "2026-12-05T11:52:26Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-05T20:16:09Z",
+    "spn2_job_id": "spn2-913a4028b30fce6c1d616018921f3efeb168bbcb",
+    "status": "success"
   },
   "https://www.lemonde.fr/m-styles/article/2026/12/05/quel-champagne-choisir-pour-les-fetes-notre-selection-de-bouteilles-de-22-a-60-euros_6818520_4497319.html": {
     "attempts": 0,
@@ -168270,13 +168256,6 @@
     "first_seen": "2026-10-22T17:32:10Z",
     "last_checked": "2026-10-22T17:32:32Z",
     "spn2_job_id": "spn2-9d25320aae7a49bc7efaa365c3f1a9d724c06859",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/pixels/article/2026/09/06/une-grosse-derniere-fete-dans-les-coulisses-du-z-event-2026-ultime-edition-du-marathon-caritatif-sur-twitch_6767383_4408996.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:41:32Z",
-    "last_checked": "2026-09-06T15:42:05Z",
-    "spn2_job_id": "spn2-0c70112f83078b70a12220d576d7a9a69785374a",
     "status": "success"
   },
   "https://www.lemonde.fr/pixels/article/2026/09/07/face-au-deferlement-des-affiches-utilisant-l-ia-dans-l-espace-public-la-resistance-en-ligne-s-organise_6767774_4408996.html": {
@@ -169726,20 +169705,6 @@
     "first_seen": "2026-11-19T12:33:59Z",
     "last_checked": "2026-11-19T12:35:04Z",
     "spn2_job_id": "spn2-c9779ac5811aae72515b95ca5f217d167e799926",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/planete/article/2026/09/06/canicule-six-departements-du-sud-et-du-sud-est-en-vigilance-orange-lundi-selon-meteo-france_6767524_3244.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:38:09Z",
-    "last_checked": "2026-09-06T20:38:31Z",
-    "spn2_job_id": "spn2-01bfa7d752616103f12709920a37560779e96bfb",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/planete/article/2026/09/06/incendie-en-vallee-d-aspe-dans-les-pyrenees-atlantiques-125-hectares-brules-la-meteo-n-est-toujours-pas-favorable-et-des-points-chauds-persistent_6767262_3245.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:39:01Z",
-    "last_checked": "2026-09-06T20:39:10Z",
-    "spn2_job_id": "spn2-cfab6f3d0ce873b18c6a5bca0f47d7affa3928ed",
     "status": "success"
   },
   "https://www.lemonde.fr/planete/article/2026/09/07/canicule-six-departements-du-sud-est-en-vigilance-orange-jusqu-a-mardi_6767775_3245.html": {
@@ -172344,6 +172309,13 @@
     "first_seen": "2026-12-04T21:08:15Z",
     "last_checked": "2026-12-04T21:08:37Z",
     "spn2_job_id": "spn2-81db2f92a5683e5f20318d14998a49dc1c0cc2bd",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/planete/article/2026/12/05/l-ile-de-bora-bora-parie-sur-l-energie-thermique-des-mers-pour-atteindre-sa-souverainete-energetique_6818578_3244.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:38:17Z",
+    "last_checked": "2026-12-05T20:41:10Z",
+    "spn2_job_id": "spn2-a053c7bb1a15d79c3533aedc9de8e59111f86552",
     "status": "success"
   },
   "https://www.lemonde.fr/planete/article/2026/12/05/la-faune-aquatique-meurtrie-par-un-ete-de-secheresse-et-de-canicule-il-y-a-eu-enormement-de-casse_6818513_3244.html": {
@@ -179066,6 +179038,13 @@
     "spn2_job_id": "spn2-6b66d758361acece66ae2c64c12dac69e10e239c",
     "status": "success"
   },
+  "https://www.lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:45:53Z",
+    "last_checked": "2026-12-05T20:45:53Z",
+    "spn2_job_id": "spn2-683ab7cfd9a4bf060674f9f606e543f229e508c2",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/politique/article/2026/12/05/budget-2027-le-rn-pret-a-laisser-passer-le-projet-de-sebastien-lecornu_6818533_823448.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T12:11:19Z",
@@ -179085,6 +179064,20 @@
     "first_seen": "2026-12-05T12:17:47Z",
     "last_checked": "2026-12-05T12:18:03Z",
     "spn2_job_id": "spn2-121c8939e11d9cbbd5304f72eac961951d2de464",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/politique/article/2026/12/05/marion-marechal-artisane-de-la-rencontre-entre-marine-le-pen-et-giorgia-meloni-cherche-sa-place-dans-la-campagne-presidentielle_6818564_823448.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:36:12Z",
+    "last_checked": "2026-12-05T20:36:12Z",
+    "spn2_job_id": "spn2-03bd183c4063f9ff2230a6c733c9180cf2e01b14",
+    "status": "pending"
+  },
+  "https://www.lemonde.fr/politique/article/2026/12/05/sur-les-reseaux-sociaux-la-multiplication-des-medias-independants-geres-par-ia-et-pas-tout-a-fait-neutres_6818565_823448.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:30:01Z",
+    "last_checked": "2026-12-05T20:30:22Z",
+    "spn2_job_id": "spn2-e59757b423be6a3153cea02f465850f77ff5361a",
     "status": "success"
   },
   "https://www.lemonde.fr/politique/live/2026/09/11/en-direct-fete-de-l-humanite-suivez-les-prises-de-parole-de-fabien-roussel-et-de-jean-luc-melenchon-a-sept-mois-de-l-election-presidentielle_6770586_823448.html": {
@@ -179346,6 +179339,13 @@
     "spn2_job_id": "spn2-20354c2ac1ef83986c8bc7c2dcde221cfe0e46ab",
     "status": "success"
   },
+  "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-jean-luc-melenchon-attaque-david-lisnard-au-havre-eric-zemmour-chahute-a-amiens-suivez-le-week-end-de-campagne_6818550_823448.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:52:07Z",
+    "last_checked": "2026-12-05T20:52:07Z",
+    "spn2_job_id": "spn2-641caee78537f231a864f94a86ff6a96ed3f6a57",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/politique/live/2026/12/05/en-direct-presidentielle-2027-suivez-les-meetings-de-jean-luc-melenchon-raphael-glucksmann-fabien-roussel-et-les-derniers-evenements-de-la-campagne_6818550_823448.html": {
     "attempts": 0,
     "first_seen": "2026-12-05T12:19:01Z",
@@ -179562,6 +179562,13 @@
     "last_checked": "2026-12-04T20:53:16Z",
     "spn2_job_id": "spn2-a6908efcc5054bce8fbfe783e145205d6bb3a4b0",
     "status": "success"
+  },
+  "https://www.lemonde.fr/politique/video/2026/12/05/video-presidentielle-2027-jean-luc-melenchon-appelle-lfi-a-elargir-sa-base-electorale-afin-d-acceder-au-second-tour-de-l-election-presidentielle_6818586_823448.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:47:26Z",
+    "last_checked": "2026-12-05T20:47:26Z",
+    "spn2_job_id": "spn2-2d9509782ce054c3a8deb5940275be8fbed2cbf3",
+    "status": "pending"
   },
   "https://www.lemonde.fr/quiz-de-culture-generale/article/2026/09/11/quiz-histoire-vous-souvenez-vous-de-ces-moments-cles_6179053_6083484.html": {
     "attempts": 0,
@@ -179897,13 +179904,6 @@
     "first_seen": "2026-11-18T13:23:20Z",
     "last_checked": "2026-11-18T13:27:15Z",
     "spn2_job_id": "spn2-596acd8d961ee28825e5f08fb77b35f201e98b8a",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/sciences/article/2026/09/06/comment-le-poisson-elephant-filtre-les-impulsions-electriques-pour-reconnaitre-ses-proies_6767306_1650684.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:36:11Z",
-    "last_checked": "2026-09-06T15:36:27Z",
-    "spn2_job_id": "spn2-c4ce7a7dfc572e2bd9930417226b2c63f4cc32ae",
     "status": "success"
   },
   "https://www.lemonde.fr/sciences/article/2026/09/07/le-risque-est-de-s-enfermer-davantage-le-piege-des-reseaux-sociaux-et-de-l-ia-face-a-la-solitude_6767962_1650684.html": {
@@ -181446,6 +181446,13 @@
     "spn2_job_id": "spn2-22a403050f580da90832eee73cc8935591f00036",
     "status": "success"
   },
+  "https://www.lemonde.fr/sciences/article/2026/12/05/pierre-tallet-l-egyptologue-qui-affectionne-les-chemins-de-traverse_6818574_1650684.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:32:58Z",
+    "last_checked": "2026-12-05T20:34:37Z",
+    "spn2_job_id": "spn2-b87c7584c88535938fac51f379c9b3a98c3d3fdb",
+    "status": "success"
+  },
   "https://www.lemonde.fr/sciences/video/2026/09/25/en-images-les-chauves-souris-sujets-de-recherche-pour-comprendre-les-grandes-regles-de-l-evolution_6782474_1650684.html": {
     "attempts": 0,
     "first_seen": "2026-09-25T17:20:27Z",
@@ -181521,20 +181528,6 @@
     "first_seen": "2026-11-11T12:23:57Z",
     "last_checked": "2026-11-12T04:12:15Z",
     "spn2_job_id": "spn2-d576bfc044ce9121cf792cf3c562911c3381614f",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/societe/article/2026/09/06/a-esteville-ou-l-abbe-pierre-est-enterre-l-effacement-d-un-passe-autrefois-celebre_6767295_3224.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:28:02Z",
-    "last_checked": "2026-09-06T15:29:21Z",
-    "spn2_job_id": "spn2-7e98b625f6fe88061eac1e661425733145cc0959",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/societe/article/2026/09/06/loik-le-priol-face-a-la-justice-pour-l-assassinat-de-l-ex-rugbyman-federico-martin-aramburu_6767297_3224.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:31:18Z",
-    "last_checked": "2026-09-06T15:31:38Z",
-    "spn2_job_id": "spn2-7ec4577ca68d08e55d00d43dcdab8ba59721b924",
     "status": "success"
   },
   "https://www.lemonde.fr/societe/article/2026/09/07/a-marseille-la-justice-ordonne-la-fermeture-du-marche-du-soleil-haut-lieu-de-la-contrefacon_6767938_3224.html": {
@@ -187735,9 +187728,9 @@
   "https://www.lemonde.fr/societe/article/2026/12/05/la-mysterieuse-suspension-d-un-modele-de-grenade-assourdissante-par-le-ministere-de-l-interieur_6818498_3224.html": {
     "attempts": 1,
     "first_seen": "2026-12-05T12:09:44Z",
-    "last_checked": "2026-12-05T12:09:44Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-05T20:20:36Z",
+    "spn2_job_id": "spn2-a243c6e974bd65579d742502d207f8fe4344559e",
+    "status": "success"
   },
   "https://www.lemonde.fr/societe/article/2026/12/05/personne-n-a-idee-du-terrorisme-intime-qui-a-lieu-dans-cette-maison-l-ecrivaine-nathacha-appanah-au-proces-en-appel-du-meurtrier-de-chahinez-daoud_6818518_3224.html": {
     "attempts": 0,
@@ -188444,27 +188437,6 @@
     "first_seen": "2026-12-04T21:01:24Z",
     "last_checked": "2026-12-04T21:02:19Z",
     "spn2_job_id": "spn2-a517217c9ce793fdf484f086272b2335f75318b5",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/sport/article/2026/09/06/damien-guillou-un-navigateur-qui-accepte-de-ralentir-pour-boucler-le-defi-de-la-golden-globe-race_6767302_3242.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:33:01Z",
-    "last_checked": "2026-09-06T15:33:16Z",
-    "spn2_job_id": "spn2-8d7f308b3cb5dc38ed263eccfa9cc62a2234e9e2",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/sport/article/2026/09/06/en-top-14-la-delicate-gestion-des-internationaux-a-l-approche-de-la-coupe-du-monde_6767341_3242.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:37:12Z",
-    "last_checked": "2026-09-06T15:37:28Z",
-    "spn2_job_id": "spn2-be41e6633dc896f13c0a9624d1aa770988b02850",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/sport/article/2026/09/06/kimi-antonelli-auteur-d-une-remontee-spectaculaire-remporte-un-grand-prix-d-italie-de-f1-qui-a-vire-au-fiasco-pour-ferrari_6767422_3242.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-06T20:35:13Z",
-    "last_checked": "2026-09-06T22:55:06Z",
-    "spn2_job_id": "spn2-0f81b98de8f096bf8ba7276dcc709b677376168d",
     "status": "success"
   },
   "https://www.lemonde.fr/sport/article/2026/09/07/coupe-davis-arthur-fils-numero-1-francais-forfait-pour-le-prochain-match-de-l-equipe-de-france_6767993_3242.html": {
@@ -190903,6 +190875,34 @@
     "spn2_job_id": "spn2-7e18fa96db0342358997c4e6248a04bf3a2badf0",
     "status": "success"
   },
+  "https://www.lemonde.fr/sport/article/2026/12/05/biathlon-julia-simon-remporte-la-poursuite-d-hochfilzen-oceane-michelon-prend-la-tete-du-classement-general_6818561_3242.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:30:44Z",
+    "last_checked": "2026-12-05T20:31:00Z",
+    "spn2_job_id": "spn2-04cf41d8b12dfa393e26e1ee2b12b323e60dbe69",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/sport/article/2026/12/05/football-des-supporteurs-de-manchester-united-bloquent-le-car-des-joueurs-le-match-contre-coventry-est-reporte_6818567_3242.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:41:39Z",
+    "last_checked": "2026-12-05T20:41:39Z",
+    "spn2_job_id": "spn2-d4d8f003e00b8d40802e4d06823632c4dc19938f",
+    "status": "pending"
+  },
+  "https://www.lemonde.fr/sport/article/2026/12/05/maxime-grousset-sacre-champion-du-monde-du-100-m-papillon-en-petit-bassin_6818554_3242.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:22:18Z",
+    "last_checked": "2026-12-05T20:23:48Z",
+    "spn2_job_id": "spn2-d982989fda26e0126af7eb76705e882367ed808c",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/sport/article/2026/12/05/mondiaux-de-natation-leon-marchand-s-impose-sur-400-m-4-nages-et-signe-un-quatrieme-record-du-monde-en-quatre-courses_6818556_3242.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:25:02Z",
+    "last_checked": "2026-12-05T20:25:20Z",
+    "spn2_job_id": "spn2-f83b966e06532c2d9cc76d4ca5abb4041f23f64f",
+    "status": "success"
+  },
   "https://www.lemonde.fr/sport/live/2026/09/08/en-direct-lille-betis-seville-suivez-la-premiere-journee-de-ligue-des-champions_6768433_3242.html": {
     "attempts": 0,
     "first_seen": "2026-09-08T21:30:14Z",
@@ -192268,6 +192268,13 @@
     "spn2_job_id": "spn2-59f4f811f72fcdbbb0899a9e15e4e03854668ced",
     "status": "success"
   },
+  "https://www.lemonde.fr/vie-au-travail/article/2026/12/05/le-retour-en-force-des-discours-climatosceptiques-fragilise-les-metiers-du-developpement-durable-les-entreprises-qui-n-etaient-pas-gagnees-a-la-cause-ont-vite-retourne-leur-veste_6818587_6768900.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:47:57Z",
+    "last_checked": "2026-12-05T20:47:57Z",
+    "spn2_job_id": "spn2-9873643da8043e07dfe9667914b2018cc31d7347",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/vins/article/2026/09/09/la-guerre-des-bouchons-en-liege-a-bien-lieu_6768788_3527806.html": {
     "attempts": 0,
     "first_seen": "2026-09-09T04:34:18Z",
@@ -192357,13 +192364,6 @@
     "first_seen": "2026-10-07T10:57:16Z",
     "last_checked": "2026-10-07T10:57:32Z",
     "spn2_job_id": "spn2-bc5edbd5e4935a2857624a228abee9dcbe4115d1",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/82-millions-de-retrocommissions-l-ancien-associe-de-la-banque-mirabaud-accepte-deux-ans-de-prison-avec-sursis": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:36:12Z",
-    "last_checked": "2026-09-06T15:36:28Z",
-    "spn2_job_id": "spn2-91b4e774bd628a65760fb083f2c089ce824eb8af",
     "status": "success"
   },
   "https://www.letemps.ch/articles/87-de-la-population-suisse-veut-interdire-les-reseaux-sociaux-aux-jeunes-selon-un-sondage": {
@@ -193633,13 +193633,6 @@
     "spn2_job_id": "spn2-0a7c9c3e87e55f368ec83f7bcea7e05d90ed1f3c",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/alors-que-l-ete-joue-les-prolongations-les-suisses-enquillent-les-jours-de-forte-chaleur-comme-jamais": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:35:25Z",
-    "last_checked": "2026-09-06T15:36:11Z",
-    "spn2_job_id": "spn2-a07bf7afea3d89d34eb601d09d39707e8d570984",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/alors-que-l-hiver-approche-une-nouvelle-generation-de-drones-russes-met-l-ukraine-au-pied-du-mur": {
     "attempts": 0,
     "first_seen": "2026-10-09T10:54:19Z",
@@ -194429,13 +194422,6 @@
     "first_seen": "2026-10-03T11:47:04Z",
     "last_checked": "2026-10-03T11:47:26Z",
     "spn2_job_id": "spn2-17df3b72f0c99e029ae7950b8442d8f219d91398",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/au-tigre-la-secheresse-historique-s-ajoute-a-la-menace-d-une-nouvelle-guerre-contre-addis-abeba": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:27:46Z",
-    "last_checked": "2026-09-06T15:28:17Z",
-    "spn2_job_id": "spn2-eb9c8156dfd67949780eceec2965ac0e70562a6a",
     "status": "success"
   },
   "https://www.letemps.ch/articles/aucun-explosif-n-a-ete-retrouve-apres-l-alerte-pres-de-la-base-britannique-de-fairford": {
@@ -196228,13 +196214,6 @@
     "first_seen": "2026-10-31T06:00:56Z",
     "last_checked": "2026-10-31T12:23:46Z",
     "spn2_job_id": "spn2-a611c07e9de6875cd72b85f66b189c9c1bb2641a",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/dans-le-mystere-de-la-chambre-jaune-josephine-rouletabille-mene-l-enquete": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:32:08Z",
-    "last_checked": "2026-09-06T20:32:24Z",
-    "spn2_job_id": "spn2-d1aef680605b5ec06b97f4e3aa2d29daa7c61a01",
     "status": "success"
   },
   "https://www.letemps.ch/articles/dans-le-rouge-au-troisieme-trimestre-volkswagen-accelere-sa-restructuration-face-a-l-effondrement-chinois": {
@@ -198106,13 +198085,6 @@
     "spn2_job_id": "spn2-12e0899980153494db61a7e8052ce40336eaa675",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/en-images-freddie-mercury-aurait-80-ans-et-le-show-continue": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:30:24Z",
-    "last_checked": "2026-09-06T15:30:39Z",
-    "spn2_job_id": "spn2-f08a2eb4d3fa35a06996207a23726eb5f11afbcc",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/en-images-guy-parmelin-onze-annees-de-conseil-federal": {
     "attempts": 0,
     "first_seen": "2026-10-02T18:26:02Z",
@@ -198328,13 +198300,6 @@
     "first_seen": "2026-09-30T09:55:02Z",
     "last_checked": "2026-09-30T09:56:15Z",
     "spn2_job_id": "spn2-7a4193b3a855a59816c403e919d85f06949cf448",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/en-suisse-des-milliers-de-derogations-permettent-encore-d-acquerir-des-armes-semi-automatiques-interdites": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:28:18Z",
-    "last_checked": "2026-09-06T15:29:05Z",
-    "spn2_job_id": "spn2-587082cbf83d53f67fd3c2b69632a27e2b699717",
     "status": "success"
   },
   "https://www.letemps.ch/articles/en-suisse-la-gauche-et-les-milieux-etudiants-appellent-a-une-greve-nationale": {
@@ -199324,13 +199289,6 @@
     "spn2_job_id": "spn2-c91d10bdda1c2e006f08ecf8e53d1e7779960a75",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/funerailles-de-ratko-mladic-aleksandar-vucic-defie-l-europe-a-quelques-semaines-des-elections-serbes": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:34:07Z",
-    "last_checked": "2026-09-06T20:35:12Z",
-    "spn2_job_id": "spn2-0d5ebdc460bcb7d355f7f335edefb916f79063e3",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/fuyant-le-bresil-flavio-bolsonaro-est-arrive-en-floride": {
     "attempts": 2,
     "first_seen": "2026-10-28T20:50:48Z",
@@ -200003,13 +199961,6 @@
     "spn2_job_id": "spn2-68d3b2cc295a4f92f68bfaa8c84f03d67f122927",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/investissement-esg-d-un-choix-vertueux-a-une-obligation-vitale": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:41:13Z",
-    "last_checked": "2026-09-06T20:42:14Z",
-    "spn2_job_id": "spn2-183fc722fd70c4484f6e52fe1342b81dd7f62823",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/irresistible-en-tradwife-la-jeune-eve-aouizerate-se-trouve-un-mari-au-theatre-le-poche-a-geneve": {
     "attempts": 0,
     "first_seen": "2026-09-25T21:51:07Z",
@@ -200183,13 +200134,6 @@
     "first_seen": "2026-10-20T14:30:56Z",
     "last_checked": "2026-10-20T14:32:15Z",
     "spn2_job_id": "spn2-feea0065b79e641d7af97e5772c105078d8092e0",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/je-n-ai-vraiment-pas-la-tete-a-ca-l-ecoanxiete-nous-coupe-t-elle-de-notre-desir-sexuel": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:38:11Z",
-    "last_checked": "2026-09-06T20:38:32Z",
-    "spn2_job_id": "spn2-111a03c844d6114b7a7edc64669e3d0607486819",
     "status": "success"
   },
   "https://www.letemps.ch/articles/je-n-arrivais-plus-a-lancer-mon-ballon-quand-le-mental-se-bloque-et-que-le-geste-se-grippe": {
@@ -200563,13 +200507,6 @@
     "spn2_job_id": "spn2-c829ac1d6e2a35a827ec0c5dcec54290dfbb8fef",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/l-ambitieux-pari-de-la-coree-du-sud-une-ia-nationale-pour-tous-ses-citoyens": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:30:52Z",
-    "last_checked": "2026-09-06T20:32:04Z",
-    "spn2_job_id": "spn2-e8387a09859b0a58ab35ee6716ac227458182a39",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/l-amitie-comme-derniere-valeur-refuge-dans-l-ile-des-souvenirs-un-film-d-animation-dejante": {
     "attempts": 0,
     "first_seen": "2026-09-30T18:15:05Z",
@@ -200645,13 +200582,6 @@
     "first_seen": "2026-09-19T20:54:39Z",
     "last_checked": "2026-09-19T20:54:55Z",
     "spn2_job_id": "spn2-2f3f77af1ecdef75620cfa313cd2ab2ef28eb944",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/l-artiste-jr-je-suis-de-plus-en-plus-convaincu-que-l-art-peut-changer-le-monde": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:33:04Z",
-    "last_checked": "2026-09-06T20:33:20Z",
-    "spn2_job_id": "spn2-00479a956e6ede5c1812069f552b85a0a1b595bd",
     "status": "success"
   },
   "https://www.letemps.ch/articles/l-assassinat-est-en-passe-de-devenir-imprescriptible-en-suisse": {
@@ -200967,13 +200897,6 @@
     "first_seen": "2026-09-21T04:55:10Z",
     "last_checked": "2026-09-21T04:55:33Z",
     "spn2_job_id": "spn2-a1931bf29088302ab1428249856d06c43a658740",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/l-extreme-droite-allemande-remporte-une-victoire-electorale-historique-en-saxe-anhalt": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:35:13Z",
-    "last_checked": "2026-09-06T20:35:29Z",
-    "spn2_job_id": "spn2-72c6494782accd7b712f727e94507fcb33eb9bd1",
     "status": "success"
   },
   "https://www.letemps.ch/articles/l-heure-de-verite-des-nations-unies": {
@@ -202068,13 +201991,6 @@
     "spn2_job_id": "spn2-8bd12f4cfc79f3d2b4ef220acaae3a80e3c7649b",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/la-pologne-n-est-plus-un-territoire-d-emigration-mais-un-pole-d-attraction-pour-ses-expatries": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:32:16Z",
-    "last_checked": "2026-09-06T15:32:34Z",
-    "spn2_job_id": "spn2-b5ce47c70166c4588a3b58d2c2ab4e9c4ece7ec2",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/la-pologne-se-prepare-a-une-escalade-des-provocations-russes-a-l-automne": {
     "attempts": 0,
     "first_seen": "2026-09-14T20:27:29Z",
@@ -202873,20 +202789,6 @@
     "spn2_job_id": "spn2-26a77fc3ad06ecb4c3dfa8dec5d1343d594bab2c",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/le-communiste-fabien-roussel-officialise-sa-candidature-pour-la-presidentielle-francaise": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:40:02Z",
-    "last_checked": "2026-09-06T20:41:12Z",
-    "spn2_job_id": "spn2-917858427456f919bd71cf03f7cca9ddc72fa12c",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/le-complexe-rubix-a-geneve-ou-comment-prevoir-l-evolution-d-un-parc-industriel": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:34:08Z",
-    "last_checked": "2026-09-06T15:35:25Z",
-    "spn2_job_id": "spn2-11585f03b4c045396300c4c6823b7d879e1c7883",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/le-conseil-d-etat-genevois-veut-accroitre-les-droits-personnes-en-situation-de-handicap": {
     "attempts": 0,
     "first_seen": "2026-10-14T17:48:04Z",
@@ -203355,13 +203257,6 @@
     "last_checked": "2026-09-07T12:27:21Z",
     "spn2_job_id": "spn2-f19b0a7dd2d69a0f7840c2a720040d7ca13a1360",
     "status": "error_retry"
-  },
-  "https://www.letemps.ch/articles/le-marquage-imparfait-des-contenus-generes-par-l-ia": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:31:18Z",
-    "last_checked": "2026-09-06T15:31:38Z",
-    "spn2_job_id": "spn2-c66a8ff9e4e5e86d023205a10788ac5f38c04de8",
-    "status": "success"
   },
   "https://www.letemps.ch/articles/le-mastodonte-de-la-musique-live-nation-prend-pied-en-france-avec-la-salle-ou-se-produit-celine-dion": {
     "attempts": 0,
@@ -204418,13 +204313,6 @@
     "first_seen": "2026-09-07T12:24:21Z",
     "last_checked": "2026-09-07T12:25:14Z",
     "spn2_job_id": "spn2-c95d9d4e46934a9ba94c2ec83856a95077ff0267",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/les-francais-hesitent-a-investir-dans-l-immobilier-a-cause-de-la-presidentielle-ce-qui-en-dit-beaucoup-des-liens-entre-la-pierre-la-politique-et-le-patrimoine-en-france": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:29:05Z",
-    "last_checked": "2026-09-06T15:30:23Z",
-    "spn2_job_id": "spn2-c613b0085053259cce46d490ad418cb73bfa9536",
     "status": "success"
   },
   "https://www.letemps.ch/articles/les-frappes-ukrainiennes-sur-des-data-centers-perturbent-les-services-en-ligne-en-russie": {
@@ -205680,13 +205568,6 @@
     "spn2_job_id": "spn2-e8ca5ed596a78c819e839ec6ea0892d80ac43811",
     "status": "error_retry"
   },
-  "https://www.letemps.ch/articles/new-york-berceau-d-un-management-qui-faconne-encore-nos-bureaux": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:33:02Z",
-    "last_checked": "2026-09-06T15:34:04Z",
-    "spn2_job_id": "spn2-cc34209c577258871538e964b6827c4058cc6220",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/ni-dieu-ni-maitre-ni-mari-en-1873-dix-anarchistes-jurassiennes-s-emancipent-en-patagonie-et-enflamment-les-esprits-encore-aujourd-hui": {
     "attempts": 0,
     "first_seen": "2026-10-09T11:05:17Z",
@@ -205937,13 +205818,6 @@
     "first_seen": "2026-10-23T17:06:00Z",
     "last_checked": "2026-10-23T17:07:20Z",
     "spn2_job_id": "spn2-2ccfab0bb865af340055df0470b927bf3154aa1b",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/omega-european-masters-thriston-lawrence-signe-sa-troisieme-victoire-valaisanne-apres-un-duel-haletant": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:37:16Z",
-    "last_checked": "2026-09-06T20:37:33Z",
-    "spn2_job_id": "spn2-fb19dbd27b71ec0f5241e88e70793e6eb76110b6",
     "status": "success"
   },
   "https://www.letemps.ch/articles/on-a-des-couteaux-et-pas-que-ces-commercants-et-restaurateurs-parisiens-qui-envisagent-de-sombrer-dans-l-autodefense-lors-des-prochaines-manifestations": {
@@ -207577,13 +207451,6 @@
     "spn2_job_id": "spn2-8a2d2062fa485e05182a444addfd5cebdd548d17",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/restreindre-la-flexibilite-au-nom-de-la-neutralite-n-a-rien-de-judicieux": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:36:13Z",
-    "last_checked": "2026-09-06T20:37:16Z",
-    "spn2_job_id": "spn2-6d86dd1f19f07b0fc4d464b81bc08cea1897815d",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/retard-de-facturation-tardoc-si-les-geants-hospitaliers-vacillent-les-hopitaux-regionaux-resistent": {
     "attempts": 0,
     "first_seen": "2026-10-19T13:23:00Z",
@@ -208331,13 +208198,6 @@
     "first_seen": "2026-10-02T10:20:17Z",
     "last_checked": "2026-10-02T10:21:17Z",
     "spn2_job_id": "spn2-d54db15886a688a6103a2efae684f56416a2e272",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/thierry-gaillard-patron-du-groupe-schenk-les-autorites-doivent-beaucoup-plus-accompagner-les-vignerons": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:40:01Z",
-    "last_checked": "2026-09-06T20:41:12Z",
-    "spn2_job_id": "spn2-2cf3575d8da71d35719304119fcba096f0796543",
     "status": "success"
   },
   "https://www.letemps.ch/articles/thomas-binggeli-patron-de-thomus-j-ai-fini-par-comprendre-que-c-etait-un-marathon-pas-un-sprint": {
@@ -209306,13 +209166,6 @@
     "spn2_job_id": "spn2-f18ad01c3de059646aa4e24bcb011125257512fa",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/victoire-ecrasante-de-l-afd-un-seisme-allemand": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:39:00Z",
-    "last_checked": "2026-09-06T20:40:01Z",
-    "spn2_job_id": "spn2-e2ae6e7f162416e2af666d8ae9c85a5c16311ef6",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/vingt-ans-apres-avoir-rendu-fous-les-ados-tokio-hotel-les-rockeurs-devenus-stars-de-telerealite-font-leur-grand-retour": {
     "attempts": 1,
     "first_seen": "2026-10-24T21:05:46Z",
@@ -209738,6 +209591,13 @@
     "first_seen": "2026-11-18T03:35:57Z",
     "last_checked": "2026-11-18T03:37:04Z",
     "spn2_job_id": "spn2-fef63360737719fd5b3a0ff1ddd1c577b114feab",
+    "status": "success"
+  },
+  "https://www.letemps.ch/culture/derriere-le-tube-sweet-lullaby-de-deep-forest-la-voix-oubliee-d-afunakwa": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:16:09Z",
+    "last_checked": "2026-12-05T20:17:03Z",
+    "spn2_job_id": "spn2-0f64befc0d06cfebb5dac2db5efe89a075b2043f",
     "status": "success"
   },
   "https://www.letemps.ch/culture/ecrans/anatomie-d-un-instant-un-passionnant-retour-sur-un-coup-d-etat-espagnol-rate": {
@@ -211175,6 +211035,13 @@
     "spn2_job_id": "spn2-ed1eded3bdb80ba9f5a50188982fc9a49ef36a0b",
     "status": "success"
   },
+  "https://www.letemps.ch/economie/avec-christine-lagarde-a-sa-tete-le-wef-devrait-rester-ancre-en-suisse": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:16:06Z",
+    "last_checked": "2026-12-05T20:16:06Z",
+    "spn2_job_id": null,
+    "status": "already_archived"
+  },
   "https://www.letemps.ch/economie/c-est-devenu-l-un-de-nos-plus-gros-soucis-face-aux-importations-de-produits-boulangers-precuits-le-cri-d-alarme-du-groupe-minoteries": {
     "attempts": 1,
     "first_seen": "2026-11-16T11:29:21Z",
@@ -212176,6 +212043,13 @@
     "spn2_job_id": null,
     "status": "error_retry"
   },
+  "https://www.letemps.ch/heidi/huit-minutes-pour-faire-parler-deux-verres-de-rouge": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:23:13Z",
+    "last_checked": "2026-12-05T20:23:14Z",
+    "spn2_job_id": "spn2-2dfadfb8d442fbdd9e7fdd4b2695d5b1cc08da2e",
+    "status": "success"
+  },
   "https://www.letemps.ch/heidi/j-ai-toujours-reve-de-me-lever-a-5h-du-matin-pour-balayer-la-cour-d-un-monastere": {
     "attempts": 0,
     "first_seen": "2026-11-21T19:30:10Z",
@@ -212238,6 +212112,13 @@
     "last_checked": "2026-11-04T14:52:15Z",
     "spn2_job_id": null,
     "status": "error_retry"
+  },
+  "https://www.letemps.ch/immobilier/bolex-hermes-thorens-l-exposition-qui-revele-le-designer-cache-derriere-les-objets-cultes-suisses": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:18:53Z",
+    "last_checked": "2026-12-05T20:19:13Z",
+    "spn2_job_id": "spn2-0758266a04ddef1fcaf7499c176b82184ee547a3",
+    "status": "success"
   },
   "https://www.letemps.ch/immobilier/comment-la-suisse-reapprend-a-recuperer-l-eau-de-pluie-apres-un-siecle-d-oubli": {
     "attempts": 0,
@@ -212533,6 +212414,13 @@
     "spn2_job_id": "spn2-19832894cbcecde2b4d8f105d0d15ca14e55305c",
     "status": "success"
   },
+  "https://www.letemps.ch/monde/ameriques/la-premiere-mise-a-mort-par-peloton-d-execution-depuis-1945-est-prevue-ce-samedi-aux-etats-unis": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:15:11Z",
+    "last_checked": "2026-12-05T20:15:27Z",
+    "spn2_job_id": "spn2-581f3c3447ba5f5fe04646a70a2d2c62fc5882e8",
+    "status": "success"
+  },
   "https://www.letemps.ch/monde/ameriques/la-rougeole-flambe-aux-etats-unis-du-jamais-vu-depuis-35-ans": {
     "attempts": 1,
     "first_seen": "2026-11-07T13:45:51Z",
@@ -212588,6 +212476,13 @@
     "last_checked": "2026-11-17T18:54:00Z",
     "spn2_job_id": null,
     "status": "error_retry"
+  },
+  "https://www.letemps.ch/monde/ameriques/nidal-hasan-l-auteur-de-l-attentat-de-fort-hood-a-ete-fusille": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:27:17Z",
+    "last_checked": "2026-12-05T20:27:33Z",
+    "spn2_job_id": "spn2-6e0da53132db27d0a04f1ccbe66034e281704128",
+    "status": "success"
   },
   "https://www.letemps.ch/monde/ameriques/nous-triompherons-le-democrate-jon-ossoff-au-sommet-de-la-vague-bleue-qui-emporte-l-etat-de-georgie": {
     "attempts": 0,
@@ -213197,6 +213092,13 @@
     "last_checked": "2026-11-28T23:37:02Z",
     "spn2_job_id": null,
     "status": "already_archived"
+  },
+  "https://www.letemps.ch/monde/france/appel-de-melenchon-jackpot-de-lisnard-le-financement-de-la-presidentielle-francaise-vire-au-casse-tete": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:17:07Z",
+    "last_checked": "2026-12-05T20:18:14Z",
+    "spn2_job_id": "spn2-f6f3b5171a5a6c06ce8ed531e36777546a013f9f",
+    "status": "success"
   },
   "https://www.letemps.ch/monde/france/avec-la-revelation-de-nouveaux-messages-antisemites-l-etau-se-resserre-sur-jordan-bardella-et-le-rn-qui-font-face-a-un-trou-d-air": {
     "attempts": 0,
@@ -214143,6 +214045,13 @@
     "spn2_job_id": "spn2-7f52098f41f539c91d7adfb24538d479e2b57b62",
     "status": "success"
   },
+  "https://www.letemps.ch/opinions/chroniques/cher-sternum-stephane-bonvin-ecrit-a-ses-os": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:25:04Z",
+    "last_checked": "2026-12-05T20:25:21Z",
+    "spn2_job_id": "spn2-a68d8e2b36065faa25dac79bf0695ca388ac7cf0",
+    "status": "success"
+  },
   "https://www.letemps.ch/opinions/chroniques/chers-acromions-stephane-bonvin-ecrit-a-ses-os": {
     "attempts": 0,
     "first_seen": "2026-11-22T01:31:09Z",
@@ -214283,6 +214192,13 @@
     "spn2_job_id": "spn2-f525d82483a6361c134c73addf187e05f7ef7fb9",
     "status": "success"
   },
+  "https://www.letemps.ch/opinions/chroniques/l-etrange-neutralite-du-costa-rica": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:21:18Z",
+    "last_checked": "2026-12-05T20:22:51Z",
+    "spn2_job_id": "spn2-2d610e8a1563785de686d3a9f8bc51adc439137b",
+    "status": "success"
+  },
   "https://www.letemps.ch/opinions/chroniques/l-europe-apres-la-gifle-a-donald-trump": {
     "attempts": 1,
     "first_seen": "2026-11-10T03:06:20Z",
@@ -214351,6 +214267,13 @@
     "first_seen": "2026-11-24T02:33:21Z",
     "last_checked": "2026-11-24T02:34:12Z",
     "spn2_job_id": "spn2-b0e7ea3a52d95d892fb156afab0669383a05eee2",
+    "status": "success"
+  },
+  "https://www.letemps.ch/opinions/chroniques/le-pere-noel-a-change-de-metier": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:23:48Z",
+    "last_checked": "2026-12-05T20:25:00Z",
+    "spn2_job_id": "spn2-64667f08b8fe2e91639d22dc9a8fba94faf27411",
     "status": "success"
   },
   "https://www.letemps.ch/opinions/chroniques/le-smic-francais-augmente-mais-le-probleme-le-plus-grave-se-trouve-ailleurs": {
@@ -215396,6 +215319,13 @@
     "spn2_job_id": "spn2-5322b706c39a021c79e9f8315a09ad2500fb1b62",
     "status": "error_retry"
   },
+  "https://www.letemps.ch/societe/enfants-education/bravo-tu-as-grandi-comment-accompagner-un-enfant-qui-decouvre-que-le-pere-noel-n-existe-pas": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:19:16Z",
+    "last_checked": "2026-12-05T20:19:34Z",
+    "spn2_job_id": "spn2-b2fc8253d8e7401aa39ce7d5c68b819c1cf2b41b",
+    "status": "success"
+  },
   "https://www.letemps.ch/societe/enfants-education/exister-dominer-se-distinguer-pourquoi-certains-enfants-se-mettent-ils-a-en-harceler-d-autres": {
     "attempts": 0,
     "first_seen": "2026-11-05T17:45:02Z",
@@ -215451,6 +215381,13 @@
     "last_checked": "2026-12-03T17:25:37Z",
     "spn2_job_id": null,
     "status": "already_archived"
+  },
+  "https://www.letemps.ch/societe/l-ecole-n-apprend-pas-aux-eleves-a-gerer-le-stress-ni-a-etudier-avec-efficacite-les-methodes-d-un-formateur-genevois-pour-mieux-vivre-ses-etudes": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:29:05Z",
+    "last_checked": "2026-12-05T20:29:39Z",
+    "spn2_job_id": "spn2-cec5b47cd4f4ac2184c7967c414ae4135b6afa27",
+    "status": "success"
   },
   "https://www.letemps.ch/societe/la-cosmetique-c-est-toute-une-histoire-le-rouge-a-levres-un-produit-sur-toutes-les-bouches": {
     "attempts": 0,
@@ -215585,6 +215522,13 @@
     "spn2_job_id": null,
     "status": "error_retry"
   },
+  "https://www.letemps.ch/sport/athletisme/tete-d-affiche-de-l-escalade-oria-liaci-court-vite-parce-qu-elle-ne-court-jamais-seule": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:23:30Z",
+    "last_checked": "2026-12-05T20:23:30Z",
+    "spn2_job_id": null,
+    "status": "already_archived"
+  },
   "https://www.letemps.ch/sport/au-championnat-du-monde-d-echec-a-geneve-des-matchs-nuls-ne-signifient-pas-qu-il-ne-se-passe-rien": {
     "attempts": 0,
     "first_seen": "2026-11-29T17:47:07Z",
@@ -215667,6 +215611,13 @@
     "first_seen": "2026-12-02T15:19:04Z",
     "last_checked": "2026-12-02T15:19:23Z",
     "spn2_job_id": "spn2-f665f3b8c2909c056c6beecd0be07de7adbfe97c",
+    "status": "success"
+  },
+  "https://www.letemps.ch/sport/football/coup-de-froid-a-vienne-l-equipe-de-suisse-feminine-eliminee-de-la-course-a-la-coupe-du-monde-2027": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:20:17Z",
+    "last_checked": "2026-12-05T20:20:35Z",
+    "spn2_job_id": "spn2-5591ea21ec22215d6e6a35f752937a8cb9f53e8c",
     "status": "success"
   },
   "https://www.letemps.ch/sport/football/en-slovenie-l-equipe-de-suisse-obtient-le-point-qu-elle-etait-venue-chercher": {
@@ -217272,6 +217223,13 @@
     "spn2_job_id": "spn2-6c2de31a94c94b55d7edb51561c4c6fd88a83fc6",
     "status": "success"
   },
+  "https://www.letemps.ch/suisse/vaud/quelque-800-personnes-manifestent-contre-les-violences-policieres-a-lausanne": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:26:06Z",
+    "last_checked": "2026-12-05T20:27:13Z",
+    "spn2_job_id": "spn2-0e12e813461ddbb8483643d0610aa2e28859e73e",
+    "status": "success"
+  },
   "https://www.letemps.ch/suisse/vaud/samuel-bendahan-et-jessica-jaccoud-l-algorithme-et-la-robe-comme-pari-socialiste-pour-le-chateau-vaudois": {
     "attempts": 0,
     "first_seen": "2026-11-28T17:38:18Z",
@@ -217741,13 +217699,6 @@
     "spn2_job_id": "spn2-c088a617b98a97cac459e480aa11db57cce50ca0",
     "status": "success"
   },
-  "https://www.rts.ch/info/culture/arts-visuels/2026/article/aux-rencontres-d-arles-cinq-expositions-incontournables-a-voir-29343993.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:33:16Z",
-    "last_checked": "2026-09-06T15:34:04Z",
-    "spn2_job_id": "spn2-2bba37bb6d3812a093751056fe7cd97f043c524f",
-    "status": "success"
-  },
   "https://www.rts.ch/info/culture/arts-visuels/2026/article/banques-suisses-les-secrets-de-leurs-collections-d-art-29380073.html": {
     "attempts": 0,
     "first_seen": "2026-10-09T19:43:15Z",
@@ -218028,13 +217979,6 @@
     "spn2_job_id": "spn2-c11092473cea46b3231aad6353baf888b89e4b64",
     "status": "success"
   },
-  "https://www.rts.ch/info/culture/arts-visuels/2026/article/une-exposition-celebre-les-50-ans-du-theatre-montreux-riviera-29340699.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:38:03Z",
-    "last_checked": "2026-09-06T15:39:08Z",
-    "spn2_job_id": "spn2-a2f4158be5e01add4ca5aec816eb99ecc79f5b07",
-    "status": "success"
-  },
   "https://www.rts.ch/info/culture/arts-visuels/2026/article/van-gogh-un-tableau-vendu-au-prix-record-de-160-6-millions-29420740.html": {
     "attempts": 0,
     "first_seen": "2026-11-19T11:55:03Z",
@@ -218083,6 +218027,13 @@
     "last_checked": "2026-10-02T09:51:09Z",
     "spn2_job_id": "spn2-e4aa545b8547e2b20f79665261914313450b0e21",
     "status": "error_retry"
+  },
+  "https://www.rts.ch/info/culture/cinema/2026/article/asterix-le-royaume-de-nubie-film-anime-qui-vise-le-box-office-29434529.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:22:20Z",
+    "last_checked": "2026-12-05T20:23:14Z",
+    "spn2_job_id": "spn2-76e6bfa4afd5b5138b98cbed3c001399ae5620b0",
+    "status": "success"
   },
   "https://www.rts.ch/info/culture/cinema/2026/article/behemoth-neuf-compositeurs-reunis-pour-un-seul-film-29436299.html": {
     "attempts": 1,
@@ -220429,13 +220380,6 @@
     "spn2_job_id": null,
     "status": "error_retry"
   },
-  "https://www.rts.ch/info/dossiers/2024/guerre-au-proche-orient/2026/article/benjamin-netanyahu-a-ordonne-d-evacuer-des-implantations-de-colons-en-cisjordanie-29349241.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-06T20:36:04Z",
-    "last_checked": "2026-09-06T22:58:55Z",
-    "spn2_job_id": "spn2-eabc648cb4cf223d4e9d6242093af705c78eb048",
-    "status": "success"
-  },
   "https://www.rts.ch/info/dossiers/2024/guerre-au-proche-orient/2026/article/israel-des-milliers-de-personnes-manifestent-contre-netanyahu-29395613.html": {
     "attempts": 0,
     "first_seen": "2026-10-25T04:38:25Z",
@@ -220624,6 +220568,13 @@
     "last_checked": "2026-11-30T22:31:20Z",
     "spn2_job_id": "spn2-8d1917610e2f6a89a7edda808ed764fcc8dc1b07",
     "status": "success"
+  },
+  "https://www.rts.ch/info/economie/2026/article/bitcoin-les-doutes-sur-sa-securite-font-chuter-son-cours-29438463.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-05T20:29:07Z",
+    "last_checked": "2026-12-05T20:29:39Z",
+    "spn2_job_id": "spn2-b83a035a6a2913f6342339603d04db3ab45b3f86",
+    "status": "error_retry"
   },
   "https://www.rts.ch/info/economie/2026/article/bns-pourquoi-les-taux-d-interet-restent-si-bas-en-suisse-29350830.html": {
     "attempts": 1,
@@ -222165,6 +222116,13 @@
     "spn2_job_id": "spn2-878de5bf77ed389bf05d78fa6845568c883efe25",
     "status": "error_retry"
   },
+  "https://www.rts.ch/info/environnement/2026/article/plantes-invasives-des-cochons-deployes-en-foret-a-zurich-29433110.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-05T20:24:07Z",
+    "last_checked": "2026-12-05T20:24:15Z",
+    "spn2_job_id": "spn2-f16387e5b11431d2368277f59781e30af2abd608",
+    "status": "error_retry"
+  },
   "https://www.rts.ch/info/environnement/2026/article/pollution-plastique-comment-l-innovation-change-nos-usages-29424920.html": {
     "attempts": 0,
     "first_seen": "2026-11-25T00:18:09Z",
@@ -222255,13 +222213,6 @@
     "last_checked": "2026-11-18T12:48:47Z",
     "spn2_job_id": null,
     "status": "error_retry"
-  },
-  "https://www.rts.ch/info/environnement/2026/article/un-nouveau-label-lance-pour-le-poisson-sauvage-suisse-29348773.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-06T15:31:23Z",
-    "last_checked": "2026-09-06T20:31:07Z",
-    "spn2_job_id": "spn2-91ec7407a3c09a4dc53aa7c0320beb479e5528b0",
-    "status": "success"
   },
   "https://www.rts.ch/info/environnement/2026/article/unicef-le-climat-aggrave-le-decrochage-scolaire-des-filles-29352903.html": {
     "attempts": 0,
@@ -223040,13 +222991,6 @@
     "spn2_job_id": "spn2-428fb297e2c9e5eb727e95dc9b04464661356df1",
     "status": "success"
   },
-  "https://www.rts.ch/info/monde/2026/article/ceuta-21-migrants-renvoyes-au-maroc-apres-des-jets-de-pierres-29349268.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:37:17Z",
-    "last_checked": "2026-09-06T20:37:33Z",
-    "spn2_job_id": "spn2-39f672a5320af5e7a531eb7cbeb1d01101bd984f",
-    "status": "success"
-  },
   "https://www.rts.ch/info/monde/2026/article/ceuta-3000-migrants-evacues-d-un-campement-illegal-29375581.html": {
     "attempts": 0,
     "first_seen": "2026-10-04T19:13:01Z",
@@ -223108,6 +223052,13 @@
     "first_seen": "2026-10-31T20:19:22Z",
     "last_checked": "2026-11-01T06:36:56Z",
     "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.rts.ch/info/monde/2026/article/chine-xi-jinping-propose-un-ordre-mondial-a-deux-puissances-29435450.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-05T20:26:03Z",
+    "last_checked": "2026-12-05T20:26:06Z",
+    "spn2_job_id": "spn2-5c07a52ba4a468216d92d2d49b362d3ba116f8b0",
     "status": "error_retry"
   },
   "https://www.rts.ch/info/monde/2026/article/cisjordanie-12-pays-sanctionnent-les-colonies-israeliennes-29351120.html": {
@@ -224622,13 +224573,6 @@
     "spn2_job_id": "spn2-9349549b075f1c3ff2ffc13d349f6e729c6832b5",
     "status": "success"
   },
-  "https://www.rts.ch/info/monde/2026/article/groenland-ursula-von-der-leyen-reaffirme-le-soutien-de-l-ue-29348936.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:36:28Z",
-    "last_checked": "2026-09-06T15:37:12Z",
-    "spn2_job_id": "spn2-8f2c77989a08cbb20e6d0f93f39554f255bc8f51",
-    "status": "success"
-  },
   "https://www.rts.ch/info/monde/2026/article/groland-l-emission-satirique-de-canal-s-arrete-apres-34-ans-29405533.html": {
     "attempts": 0,
     "first_seen": "2026-11-04T15:20:48Z",
@@ -225691,6 +225635,13 @@
     "first_seen": "2026-11-08T18:52:34Z",
     "last_checked": "2026-11-09T06:33:05Z",
     "spn2_job_id": "spn2-bf532a03e494c50962fadf30a27950e9470eaa74",
+    "status": "error_retry"
+  },
+  "https://www.rts.ch/info/monde/2026/article/liban-les-partisans-du-hezbollah-continuent-de-manifester-29438433.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-05T20:23:15Z",
+    "last_checked": "2026-12-05T20:23:48Z",
+    "spn2_job_id": "spn2-aad794c2077d3702db9e103037b208045cae174e",
     "status": "error_retry"
   },
   "https://www.rts.ch/info/monde/2026/article/liban-les-villages-du-sud-menaces-par-le-depart-de-la-finul-29363810.html": {
@@ -227548,6 +227499,13 @@
     "spn2_job_id": "spn2-17c00ffb9a0fc6a55070628826e4b6ca5e8b68bd",
     "status": "success"
   },
+  "https://www.rts.ch/info/monde/2026/article/ukraine-au-moins-8-morts-dans-des-frappes-russes-d-ampleur-29438394.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:19:13Z",
+    "last_checked": "2026-12-05T20:19:33Z",
+    "spn2_job_id": "spn2-f2ec8e957a0ddda058aee46b7d89a00817d28284",
+    "status": "success"
+  },
   "https://www.rts.ch/info/monde/2026/article/ukraine-au-moins-8-morts-dans-des-frappes-russes-massives-29422223.html": {
     "attempts": 2,
     "first_seen": "2026-11-20T20:21:18Z",
@@ -227637,13 +227595,6 @@
     "first_seen": "2026-09-28T21:49:10Z",
     "last_checked": "2026-09-28T21:49:27Z",
     "spn2_job_id": "spn2-a134eac8c760e2b81d6578b1c824798ac0661170",
-    "status": "success"
-  },
-  "https://www.rts.ch/info/monde/2026/article/ukraine-les-emissaires-de-trump-rencontrent-zelensky-a-kiev-29348926.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:39:09Z",
-    "last_checked": "2026-09-06T15:39:25Z",
-    "spn2_job_id": "spn2-fc081eac942300fd2b31dae765350fda9da9d02c",
     "status": "success"
   },
   "https://www.rts.ch/info/monde/2026/article/ukraine-les-evacuations-humanitaires-debutent-a-olechky-29400575.html": {
@@ -227967,13 +227918,6 @@
     "last_checked": "2026-09-27T05:24:10Z",
     "spn2_job_id": "spn2-b1c45054755a5f9318103696f7358ee1bb793ce1",
     "status": "error_retry"
-  },
-  "https://www.rts.ch/info/monde/2026/article/yemen-pres-de-300-morts-dans-de-violents-affrontements-29348952.html": {
-    "attempts": 2,
-    "first_seen": "2026-09-06T20:32:04Z",
-    "last_checked": "2026-09-07T04:16:56Z",
-    "spn2_job_id": "spn2-dbb8223018b4cb697854b75a13d7c5624ccec9c2",
-    "status": "success"
   },
   "https://www.rts.ch/info/monde/2026/article/yemen-qui-sont-les-rebelles-houthis-et-que-veulent-ils-29371970.html": {
     "attempts": 3,
@@ -228431,9 +228375,9 @@
     "status": "error_retry"
   },
   "https://www.rts.ch/info/regions/autres-cantons/2026/article/tunnel-du-gothard-12-km-de-bouchon-au-portail-sud-29438281.html": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-05T12:04:22Z",
-    "last_checked": "2026-12-05T12:05:58Z",
+    "last_checked": "2026-12-05T20:17:10Z",
     "spn2_job_id": "spn2-e1eb9897138802daf8c49171ab05f5f4936b4c98",
     "status": "error_retry"
   },
@@ -229476,9 +229420,9 @@
   "https://www.rts.ch/info/regions/geneve/2026/article/geneve-les-cambriolages-de-caves-bondissent-de-60-29429302.html": {
     "attempts": 1,
     "first_seen": "2026-12-05T11:55:44Z",
-    "last_checked": "2026-12-05T11:56:51Z",
+    "last_checked": "2026-12-05T20:17:03Z",
     "spn2_job_id": "spn2-e2f813f45a08169a22a5c5a8b3f23bf6307d1876",
-    "status": "error_retry"
+    "status": "success"
   },
   "https://www.rts.ch/info/regions/geneve/2026/article/geneve-les-sig-cedent-des-canalisations-aux-proprietaires-29380243.html": {
     "attempts": 1,
@@ -230376,13 +230320,6 @@
     "spn2_job_id": null,
     "status": "error_retry"
   },
-  "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-l-aide-ne-suffira-pas-selon-doris-leuthard-29349022.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-06T20:34:06Z",
-    "last_checked": "2026-09-06T22:57:03Z",
-    "spn2_job_id": "spn2-8a6f3a80c5eb4c8a0c381749f6d3fbd3ee021fb2",
-    "status": "success"
-  },
   "https://www.rts.ch/info/regions/valais/2026/article/crans-montana-la-2e-confrontation-des-epoux-moretti-annulee-29414055.html": {
     "attempts": 1,
     "first_seen": "2026-11-12T20:24:47Z",
@@ -231181,13 +231118,6 @@
     "spn2_job_id": "spn2-42be82d97eb8e01848035243fe1d5e52db83716a",
     "status": "error_retry"
   },
-  "https://www.rts.ch/info/regions/vaud/2026/article/gare-de-lausanne-5000-visiteurs-decouvrent-le-chantier-29349012.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:33:00Z",
-    "last_checked": "2026-09-06T20:33:19Z",
-    "spn2_job_id": "spn2-0e677d7ace3c60b3627c89dd6368cfef9f2ac9ff",
-    "status": "success"
-  },
   "https://www.rts.ch/info/regions/vaud/2026/article/gare-de-morges-la-demolition-du-batiment-historique-divise-29437648.html": {
     "attempts": 0,
     "first_seen": "2026-12-04T20:47:10Z",
@@ -231361,6 +231291,13 @@
     "first_seen": "2026-12-02T15:03:30Z",
     "last_checked": "2026-12-02T15:08:17Z",
     "spn2_job_id": "spn2-f4235ebf6d364261315e4cbfd52f4973312637ff",
+    "status": "error_retry"
+  },
+  "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-manifestation-contre-les-violences-policieres-29438475.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-05T20:28:40Z",
+    "last_checked": "2026-12-05T20:28:40Z",
+    "spn2_job_id": null,
     "status": "error_retry"
   },
   "https://www.rts.ch/info/regions/vaud/2026/article/lausanne-plus-de-100-interpellations-apres-la-manifestation-29427303.html": {
@@ -231671,6 +231608,13 @@
     "spn2_job_id": "spn2-bb9ff541567fa6128c15130db3481f71c781ca61",
     "status": "success"
   },
+  "https://www.rts.ch/info/regions/vaud/2026/article/tram-lausannois-inaugure-samedi-il-roulera-des-le-13-decembre-29438381.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:21:19Z",
+    "last_checked": "2026-12-05T20:22:19Z",
+    "spn2_job_id": "spn2-dae9069d47f72406809631cd20e9cbf895d50386",
+    "status": "success"
+  },
   "https://www.rts.ch/info/regions/vaud/2026/article/tram-lausannois-phase-finale-de-tests-avant-le-lancement-29397342.html": {
     "attempts": 3,
     "first_seen": "2026-10-27T16:23:43Z",
@@ -231914,13 +231858,6 @@
     "first_seen": "2026-09-26T11:39:12Z",
     "last_checked": "2026-09-26T16:36:15Z",
     "spn2_job_id": "spn2-869b3ea094666b780fe5a5a26d6ad1cca2b2320c",
-    "status": "success"
-  },
-  "https://www.rts.ch/info/sante/2026/article/alcool-en-suisse-une-nouvelle-generation-choisit-la-sobriete-29347352.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T20:35:12Z",
-    "last_checked": "2026-09-06T20:35:29Z",
-    "spn2_job_id": "spn2-b106acbe9102cadec3ac41f77c38da1a91fb087c",
     "status": "success"
   },
   "https://www.rts.ch/info/sante/2026/article/alcool-et-grossesse-pourquoi-l-eviter-avant-la-conception-29363445.html": {
@@ -232175,13 +232112,6 @@
     "spn2_job_id": "spn2-6bda0df789af676dc18305634ee8b2ee63a3a8b3",
     "status": "success"
   },
-  "https://www.rts.ch/info/sante/2026/article/le-heavy-metal-permet-de-mieux-tolerer-la-douleur-29346231.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:40:13Z",
-    "last_checked": "2026-09-06T15:40:29Z",
-    "spn2_job_id": "spn2-83ff10ae0429a2c55c62083acb47019dd0b91743",
-    "status": "success"
-  },
   "https://www.rts.ch/info/sante/2026/article/les-bananes-sont-elles-radioactives-la-reponse-scientifique-29391415.html": {
     "attempts": 1,
     "first_seen": "2026-10-21T11:50:09Z",
@@ -232223,13 +232153,6 @@
     "last_checked": "2026-10-03T12:08:25Z",
     "spn2_job_id": "spn2-0b2fde73d46700a538cae32a89f8da141de9297b",
     "status": "success"
-  },
-  "https://www.rts.ch/info/sante/2026/article/masque-de-grossesse-et-melasma-les-hormones-n-expliquent-pas-tout-29345331.html": {
-    "attempts": 4,
-    "first_seen": "2026-09-06T15:32:18Z",
-    "last_checked": "2026-09-07T04:14:26Z",
-    "spn2_job_id": "spn2-ae63948472ed22d87014f69a67719c77ad3c4289",
-    "status": "error_retry"
   },
   "https://www.rts.ch/info/sante/2026/article/medicaments-innovants-l-approvisionnement-reste-stable-en-suisse-29350860.html": {
     "attempts": 1,
@@ -233146,6 +233069,13 @@
     "first_seen": "2026-10-06T13:48:03Z",
     "last_checked": "2026-10-06T13:49:31Z",
     "spn2_job_id": "spn2-4eee3ce34d83bb9068d3e6f884b98b3cd6feeb35",
+    "status": "success"
+  },
+  "https://www.rts.ch/info/sciences-tech/2026/article/objets-connectes-les-appareils-de-la-maison-aussi-pirates-29436605.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:27:13Z",
+    "last_checked": "2026-12-05T20:27:32Z",
+    "spn2_job_id": "spn2-033bcb6c668739d31a7bfbd4aa98789e5fb08344",
     "status": "success"
   },
   "https://www.rts.ch/info/sciences-tech/2026/article/oceans-pourquoi-l-exploitation-sous-marine-s-accelere-t-elle-29407631.html": {
@@ -234108,9 +234038,9 @@
     "status": "success"
   },
   "https://www.rts.ch/info/societe/2026/article/sous-vetements-thermiques-le-guide-pour-bien-les-choisir-29436502.html": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-05T11:54:48Z",
-    "last_checked": "2026-12-05T11:55:27Z",
+    "last_checked": "2026-12-05T20:16:09Z",
     "spn2_job_id": "spn2-17a1d9c37638e08465ddabd7783d4bba2e3c4af2",
     "status": "error_retry"
   },
@@ -234457,6 +234387,13 @@
     "spn2_job_id": "spn2-edb5204e17a63265260cbf554ae2386d3641140c",
     "status": "error_retry"
   },
+  "https://www.rts.ch/info/suisse/2026/article/armee-suisse-deux-generations-face-au-devoir-de-servir-29437734.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:20:18Z",
+    "last_checked": "2026-12-05T20:20:36Z",
+    "spn2_job_id": "spn2-b1d015773f3879f08296b5eca2b03b29ff46a5e0",
+    "status": "success"
+  },
   "https://www.rts.ch/info/suisse/2026/article/armee-suisse-jusqu-a-700-nouveaux-postes-envisages-29379704.html": {
     "attempts": 2,
     "first_seen": "2026-10-11T20:19:27Z",
@@ -234476,13 +234413,6 @@
     "first_seen": "2026-09-07T23:39:09Z",
     "last_checked": "2026-09-08T04:33:27Z",
     "spn2_job_id": "spn2-2821a417413ab41324d34ce13dbbd639ad2ea604",
-    "status": "success"
-  },
-  "https://www.rts.ch/info/suisse/2026/article/armes-interdites-des-milliers-d-autorisations-en-suisse-29349073.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-06T20:35:12Z",
-    "last_checked": "2026-09-06T22:56:09Z",
-    "spn2_job_id": "spn2-b2b5f4b0f045ab30345862ca32c52a0a3bb60f29",
     "status": "success"
   },
   "https://www.rts.ch/info/suisse/2026/article/asile-en-suisse-l-accueil-des-ukrainiens-a-ete-different-29364903.html": {
@@ -234511,6 +234441,13 @@
     "first_seen": "2026-12-04T20:50:06Z",
     "last_checked": "2026-12-05T02:54:17Z",
     "spn2_job_id": "spn2-7865613670a3bc763d25911cfb836e5e46f8edfc",
+    "status": "error_retry"
+  },
+  "https://www.rts.ch/info/suisse/2026/article/assurance-chomage-le-conseil-federal-nomme-jean-nathanael-karakash-29438302.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-05T20:18:14Z",
+    "last_checked": "2026-12-05T20:18:53Z",
+    "spn2_job_id": "spn2-55615cf258ada784470e2a86b56b2e398e9e2771",
     "status": "error_retry"
   },
   "https://www.rts.ch/info/suisse/2026/article/assurance-invalidite-des-associations-reclament-une-reforme-globale-29421276.html": {
@@ -235027,9 +234964,9 @@
   "https://www.rts.ch/info/suisse/2026/article/conseil-federal-plusieurs-equilibres-en-jeu-pour-l-election-29437487.html": {
     "attempts": 1,
     "first_seen": "2026-12-05T11:54:46Z",
-    "last_checked": "2026-12-05T11:54:46Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-05T20:15:26Z",
+    "spn2_job_id": "spn2-37905c1944d04e94d80bc92e809a5821b8edf4d8",
+    "status": "success"
   },
   "https://www.rts.ch/info/suisse/2026/article/conseil-federal-pourquoi-le-mandat-ne-fait-il-plus-rever-29397196.html": {
     "attempts": 3,
@@ -235876,6 +235813,13 @@
     "first_seen": "2026-11-19T03:09:18Z",
     "last_checked": "2026-11-19T11:45:29Z",
     "spn2_job_id": "spn2-eecf97b227d597e4cb1cb06fd716d1d4ea181703",
+    "status": "success"
+  },
+  "https://www.rts.ch/info/suisse/2026/article/intelligence-artificielle-les-graphistes-reagissent-aux-affiches-ia-29434103.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-05T20:25:00Z",
+    "last_checked": "2026-12-05T20:25:20Z",
+    "spn2_job_id": "spn2-762f7f14e93887f7ad0f521bee380cb676220681",
     "status": "success"
   },
   "https://www.rts.ch/info/suisse/2026/article/irak-3-djihadistes-suisses-menaces-de-la-peine-de-mort-29428708.html": {
@@ -237145,13 +237089,6 @@
     "spn2_job_id": "spn2-399784b8a37afdf91c1e134112ed186d1167908b",
     "status": "success"
   },
-  "https://www.rts.ch/info/suisse/2026/article/suisses-a-l-etranger-le-tabou-des-expatries-precaires-29342689.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:35:25Z",
-    "last_checked": "2026-09-06T15:36:27Z",
-    "spn2_job_id": "spn2-07721780ff722449922ce48a65ffccfa6eacac2c",
-    "status": "success"
-  },
   "https://www.rts.ch/info/suisse/2026/article/suva-plus-de-cent-millions-d-economies-en-controlant-les-factures-29384113.html": {
     "attempts": 1,
     "first_seen": "2026-10-13T17:28:25Z",
@@ -237656,13 +237593,6 @@
     "spn2_job_id": null,
     "status": "error_retry"
   },
-  "https://www.rts.ch/sport/auto/2026/article/gp-d-italie-kimi-antonelli-s-impose-depuis-la-19e-place-29348842.html": {
-    "attempts": 3,
-    "first_seen": "2026-09-06T20:31:09Z",
-    "last_checked": "2026-09-07T04:16:19Z",
-    "spn2_job_id": "spn2-87cca5e5f368432e898dae81673b82e790b9cc86",
-    "status": "error_retry"
-  },
   "https://www.rts.ch/sport/autres-sports/2026/article/euro-de-curling-la-suisse-battue-en-finale-par-la-suede-7-2-29401812.html": {
     "attempts": 0,
     "first_seen": "2026-11-01T14:01:04Z",
@@ -237753,13 +237683,6 @@
     "last_checked": "2026-10-28T12:56:03Z",
     "spn2_job_id": null,
     "status": "error_retry"
-  },
-  "https://www.rts.ch/sport/football/2026/article/fifa-gianni-infantino-candidat-a-sa-reelection-en-2027-29348956.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-06T15:37:12Z",
-    "last_checked": "2026-09-06T15:37:28Z",
-    "spn2_job_id": "spn2-665b0cde384e1bacb32fc7b80431c84619349d4f",
-    "status": "success"
   },
   "https://www.rts.ch/sport/football/2026/article/fifa-philippe-diallo-candidat-face-a-gianni-infantino-29417764.html": {
     "attempts": 1,
@@ -237852,11 +237775,11 @@
     "spn2_job_id": "spn2-22f18f188e8b50e076b5479253b7bb967bba73ed",
     "status": "success"
   },
-  "https://www.rts.ch/sport/football/2026/article/mls-breel-embolo-marque-avec-atlanta-contre-l-inter-miami-29348697.html": {
+  "https://www.rts.ch/sport/football/2026/article/mondial-2027-accrochee-1-1-en-autriche-la-suisse-eliminee-29438299.html": {
     "attempts": 1,
-    "first_seen": "2026-09-06T15:28:02Z",
-    "last_checked": "2026-09-06T15:28:18Z",
-    "spn2_job_id": "spn2-37a0ffeb98a7e8f2a1eda279cc0284c9000b8afa",
+    "first_seen": "2026-12-05T20:27:11Z",
+    "last_checked": "2026-12-05T20:27:11Z",
+    "spn2_job_id": null,
     "status": "error_retry"
   },
   "https://www.rts.ch/sport/football/2026/article/mondial-2027-la-suisse-bat-israel-2-0-et-se-qualifie-en-finale-de-barrages-29384556.html": {
