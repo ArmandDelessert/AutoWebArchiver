@@ -1,20 +1,5 @@
 [
   {
-    "timestamp": "2026-09-22T12:20:23Z",
-    "github_run_id": "35720989768",
-    "sources_processed": 8,
-    "discovered": 16902,
-    "success": 57,
-    "error": 8,
-    "error_retry": 8,
-    "error_permanent": 0,
-    "already_archived": 0,
-    "pending": 0,
-    "rate_limited": 37,
-    "deferred": 0,
-    "purged": 12
-  },
-  {
     "timestamp": "2026-09-22T17:27:35Z",
     "github_run_id": "35756002843",
     "sources_processed": 8,
@@ -3013,5 +2998,20 @@
     "rate_limited": 39,
     "deferred": 0,
     "purged": 56
+  },
+  {
+    "timestamp": "2026-12-21T15:29:39Z",
+    "github_run_id": "50826302906",
+    "sources_processed": 8,
+    "discovered": 17338,
+    "success": 62,
+    "error": 15,
+    "error_retry": 15,
+    "error_permanent": 0,
+    "already_archived": 9,
+    "pending": 0,
+    "rate_limited": 86,
+    "deferred": 0,
+    "purged": 61
   }
 ]
