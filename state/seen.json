@@ -184,9 +184,9 @@
   "https://frenchspin.fr/2013/10/rdv-tech-118-be%cc%82ta-beta/": {
     "attempts": 1,
     "first_seen": "2026-12-28T23:03:09Z",
-    "last_checked": "2026-12-28T23:03:09Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-29T06:57:40Z",
+    "spn2_job_id": "spn2-593c456ebc6e11a434d717ef3ea1474421b77286",
+    "status": "success"
   },
   "https://frenchspin.fr/2013/11/appload-177-agents-dorming/": {
     "attempts": 0,
@@ -244,6 +244,13 @@
     "spn2_job_id": "spn2-6c5a7b5a8d375586013afc0fce07451e041cf65e",
     "status": "success"
   },
+  "https://frenchspin.fr/2013/12/cadeau-les-generiques-des-emissions/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:45:48Z",
+    "last_checked": "2026-12-29T07:45:48Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://frenchspin.fr/2013/12/le-rdv-tech-122-article-13-la-nsa-la-franc%cc%a7aise/": {
     "attempts": 0,
     "first_seen": "2026-12-28T23:23:08Z",
@@ -289,9 +296,9 @@
   "https://frenchspin.fr/2014/01/appload-183-coup-de-casquette/": {
     "attempts": 1,
     "first_seen": "2026-12-28T23:38:19Z",
-    "last_checked": "2026-12-28T23:38:19Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-29T06:59:08Z",
+    "spn2_job_id": "spn2-1a016d942040377b580898d8e38a3e7f2a852bfd",
+    "status": "success"
   },
   "https://frenchspin.fr/2014/01/le-rdv-tech-124-tout-le-ces-2014/": {
     "attempts": 0,
@@ -350,9 +357,9 @@
     "status": "success"
   },
   "https://frenchspin.fr/2014/02/positron-17-de-vrais-artistes/": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T23:39:31Z",
-    "last_checked": "2026-12-28T23:39:31Z",
+    "last_checked": "2026-12-29T07:02:31Z",
     "spn2_job_id": null,
     "status": "error_retry"
   },
@@ -373,9 +380,9 @@
   "https://frenchspin.fr/2014/03/appload-187-optimise-moi/": {
     "attempts": 1,
     "first_seen": "2026-12-28T23:52:41Z",
-    "last_checked": "2026-12-28T23:52:41Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-29T07:05:22Z",
+    "spn2_job_id": "spn2-d8850cabab1d68271d6209632d36cfdb67dffe58",
+    "status": "success"
   },
   "https://frenchspin.fr/2014/03/le-rdv-tech-128-ara-bouygues-bitcoin/": {
     "attempts": 0,
@@ -405,6 +412,20 @@
     "spn2_job_id": "spn2-fd930b9a17c79446df1eec6927464e0cecd91d77",
     "status": "success"
   },
+  "https://frenchspin.fr/2014/04/appload-188-les-cahiers-de-vacances/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:08:47Z",
+    "last_checked": "2026-12-29T07:08:47Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/04/appload-189-wesh-wesh-tabernacle/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:21:33Z",
+    "last_checked": "2026-12-29T07:22:21Z",
+    "spn2_job_id": "spn2-400d5b6e637198e4e8d27b080dc6fa5b57e6f100",
+    "status": "success"
+  },
   "https://frenchspin.fr/2014/04/le-rdv-tech-130-le-printemps-microsoftien/": {
     "attempts": 0,
     "first_seen": "2026-12-28T23:55:22Z",
@@ -417,6 +438,209 @@
     "first_seen": "2026-12-28T23:54:01Z",
     "last_checked": "2026-12-28T23:54:37Z",
     "spn2_job_id": "spn2-93c64a8102135ca16f163330a1ec3c2d29eef4c9",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/04/positron-22-les-poupees-dresde/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:11:51Z",
+    "last_checked": "2026-12-29T07:12:24Z",
+    "spn2_job_id": "spn2-6a028a1ebe41b37f63c4af3941e2c02185225fad",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/04/rdv-tech-131-heartbleed-futur/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:16:45Z",
+    "last_checked": "2026-12-29T07:17:26Z",
+    "spn2_job_id": "spn2-853a6ba4a2bca0b13e8af03732c5ac38df748fd8",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/05/appload-190-budget-pizza/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:29:20Z",
+    "last_checked": "2026-12-29T07:29:51Z",
+    "spn2_job_id": "spn2-bc3c96fe4fc1dcb14ccd52a2f9a3e34a9ab8b559",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/05/appload-191-ultra-came/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:35:10Z",
+    "last_checked": "2026-12-29T07:35:41Z",
+    "spn2_job_id": "spn2-d55d4657f2c5230630adebfe62233340d167053e",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/05/le-rdv-tech-132-facebook-prive/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:27:08Z",
+    "last_checked": "2026-12-29T07:28:09Z",
+    "spn2_job_id": "spn2-3360208cc1bf28dd258e14be7bd31ebf8c9778b2",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/05/positron-23-the-usual-podcasters/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:24:46Z",
+    "last_checked": "2026-12-29T07:24:46Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/05/positron-24-cest-mieux-en-version-longue/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:31:19Z",
+    "last_checked": "2026-12-29T07:32:51Z",
+    "spn2_job_id": "spn2-1414212cc66603157e9ca26f829c0a626264fc8d",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/05/positron-25-les-cons-c%cc%a7a-oz/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:36:51Z",
+    "last_checked": "2026-12-29T07:36:51Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/05/rdv-tech-133-alibaba-ca-demenage/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:33:15Z",
+    "last_checked": "2026-12-29T07:33:48Z",
+    "spn2_job_id": "spn2-46544ca92f08d7b8bc512e057ff481b2b06f5916",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/06/appload-192-wwdc-2014/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:45:20Z",
+    "last_checked": "2026-12-29T07:45:20Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/06/positron-26-lattitude-0/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:40:54Z",
+    "last_checked": "2026-12-29T07:42:24Z",
+    "spn2_job_id": "spn2-25607e67c0e81fdd0f3a990d76e510d1dd808bed",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/06/positron-27-bd-les-canards/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:47:32Z",
+    "last_checked": "2026-12-29T07:47:32Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/06/rdv-tech-134-apple-dit-au-dogme-apple/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:38:39Z",
+    "last_checked": "2026-12-29T07:40:12Z",
+    "spn2_job_id": "spn2-dae3be9008393d458d43cc4271859723dc4c5d51",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/06/rdv-tech-135-google-conque%cc%82te-lespace/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:43:02Z",
+    "last_checked": "2026-12-29T07:44:19Z",
+    "spn2_job_id": "spn2-64c0b81d8252802a6f572832e6aa1a40cc825454",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/07/appload-193-breeze-petit-vent/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:53:37Z",
+    "last_checked": "2026-12-29T07:58:58Z",
+    "spn2_job_id": "spn2-2f93c45a04072f7ab5e409d8aab4edd5b6673de1",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/07/appload-194-aventurier-pas-trop/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:07:12Z",
+    "last_checked": "2026-12-29T08:07:12Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/07/appload-195-samsung-health-mate/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:10:44Z",
+    "last_checked": "2026-12-29T08:14:19Z",
+    "spn2_job_id": "spn2-3805c08a478821668faaa211d5c33b7c3f8ed72a",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/07/le-rdv-tech-136-google-fait-un-carton/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:50:17Z",
+    "last_checked": "2026-12-29T07:51:20Z",
+    "spn2_job_id": "spn2-d08e752d23e74cc089d59816743a7d56c6475be6",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/07/positron-28-paroxisme-nonchalance/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:00:07Z",
+    "last_checked": "2026-12-29T08:00:29Z",
+    "spn2_job_id": "spn2-018d933796ec52154ddb70761ec58f4baba45e58",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/07/positron-29-savoir-dou-on-vient/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:08:28Z",
+    "last_checked": "2026-12-29T08:08:28Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/07/rdv-tech-137-en-reflexion/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:04:19Z",
+    "last_checked": "2026-12-29T08:05:44Z",
+    "spn2_job_id": "spn2-c4084cabb8e1d4e0544efbb7c998a26ad0e908db",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/08/appload-196-ultratong/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:18:46Z",
+    "last_checked": "2026-12-29T08:18:46Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/08/appload-197-bip-boop-boop/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:22:24Z",
+    "last_checked": "2026-12-29T08:23:06Z",
+    "spn2_job_id": "spn2-f2ae863cb234517de39f360a69f29415b1d1014c",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/08/le-rdv-tech-140-google-les-enfants/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:20:44Z",
+    "last_checked": "2026-12-29T08:21:57Z",
+    "spn2_job_id": "spn2-e7169e4442e79375b48fcd2ae821e97e053460c0",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/08/positron-30-tu-las-oublie-les-gens/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:14:27Z",
+    "last_checked": "2026-12-29T08:15:03Z",
+    "spn2_job_id": "spn2-02f281f3e03ae181f5dd7eb4b310334bc44d9b2e",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/08/positron-31-les-satisfaction-lintelligence/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:19:20Z",
+    "last_checked": "2026-12-29T08:19:20Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://frenchspin.fr/2014/08/rdv-tech-139-futur/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:16:03Z",
+    "last_checked": "2026-12-29T08:16:36Z",
+    "spn2_job_id": "spn2-61d421de57d7d2f5c8048048b78e0b6896f1499c",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/09/le-rdv-tech-141-grands-sauts-applewatches/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:28:32Z",
+    "last_checked": "2026-12-29T08:30:17Z",
+    "spn2_job_id": "spn2-b28950c810f19ff064d4885e9a57407adc87cbd0",
+    "status": "success"
+  },
+  "https://frenchspin.fr/2014/09/positron-32-pure-science-fiction/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:24:29Z",
+    "last_checked": "2026-12-29T08:27:07Z",
+    "spn2_job_id": "spn2-812a64c702526a4eb4a0699fed2c7d2835eb515c",
     "status": "success"
   },
   "https://frenchspin.fr/2014/10/bienvenue-au-rdv-jeux/": {
@@ -433,34 +657,6 @@
     "spn2_job_id": "spn2-1f6fce172bdabff3d5ca87a0c6b6d407f0b084be",
     "status": "success"
   },
-  "https://frenchspin.fr/2015/09/appload-221-goldorak-gogo/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:47:21Z",
-    "last_checked": "2026-09-30T00:48:15Z",
-    "spn2_job_id": "spn2-77e4f307bd6e241942a69586ac7363fe2ac1067e",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/09/appload-222-live-conference-google-nexus-2015/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:51:16Z",
-    "last_checked": "2026-09-30T00:52:32Z",
-    "spn2_job_id": "spn2-9241f0ddf9e5de187975e5410b8f94f1a2886bb9",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/09/le-rdv-jeux-21-un-marche-intermediaire/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:46:01Z",
-    "last_checked": "2026-09-30T00:46:22Z",
-    "spn2_job_id": "spn2-14fab902668d8dcc14b13b885e3a4c7fb024788a",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/09/le-rdv-jeux-22-tokyo-game-show-15/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:54:18Z",
-    "last_checked": "2026-09-30T00:55:05Z",
-    "spn2_job_id": "spn2-a5498f56c587ff42fa33c035a3818c7a4375bea2",
-    "status": "success"
-  },
   "https://frenchspin.fr/2015/09/le-rdv-tech-168-on-est-rarement-seul-a-avoir-une-bonne-idee/": {
     "attempts": 2,
     "first_seen": "2026-09-30T18:48:50Z",
@@ -475,326 +671,11 @@
     "spn2_job_id": "spn2-01926d24f7f276dedce72d6b068e5ba02c77becf",
     "status": "success"
   },
-  "https://frenchspin.fr/2015/09/positron-54-sense-huit/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:49:20Z",
-    "last_checked": "2026-09-30T00:49:36Z",
-    "spn2_job_id": "spn2-69751e90f6543800b944c53c674aba7e6cf37f67",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/appload-223-live-conference-microsoft-hardware-2015/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:02:03Z",
-    "last_checked": "2026-09-30T01:02:20Z",
-    "spn2_job_id": "spn2-acb961cbfb9fb839441c3c94018ef89ef584555e",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/appload-224-cinquante-nuances-de-jerome/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:11:19Z",
-    "last_checked": "2026-09-30T10:04:23Z",
-    "spn2_job_id": "spn2-119a1a95b56a313f680227a290afc6d2dc787043",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/le-rdv-jeux-23-star-wars-popcorn/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:03:13Z",
-    "last_checked": "2026-09-30T01:04:06Z",
-    "spn2_job_id": "spn2-62e69aa5210c832351ee7f12c449eaedb8b6ff67",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/le-rdv-jeux-24-paris-games-week-2015/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:13:10Z",
-    "last_checked": "2026-09-30T01:14:00Z",
-    "spn2_job_id": "spn2-f73c1d48995dc416feb652a8790e9f40ec6450d9",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/le-rdv-tech-169-the-nexus-lumia-show/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:00:18Z",
-    "last_checked": "2026-09-30T01:01:08Z",
-    "spn2_job_id": "spn2-c60f2b73737b213a0cac80046e87b98b415748ef",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/le-rdv-tech-170-la-loi-dans-la-loi/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:10:14Z",
-    "last_checked": "2026-09-30T01:11:18Z",
-    "spn2_job_id": "spn2-8830389c1aec4a3df78d90b975d58510c0bf135f",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/positron-55-abracadabrantesque/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:55:18Z",
-    "last_checked": "2026-09-30T00:58:20Z",
-    "spn2_job_id": "spn2-ecd451b3831400da183cb0bd4be75b9fade2315b",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/positron-56-la-table-des-chefs/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:05:02Z",
-    "last_checked": "2026-09-30T01:06:13Z",
-    "spn2_job_id": "spn2-fb944174434e032311041f71fa6b09bb518e965e",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/positron-57-new-york-est-une-banane/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:15:00Z",
-    "last_checked": "2026-09-30T01:16:26Z",
-    "spn2_job_id": "spn2-7f8ddbe0e9b1535826a0060669dcc920b035a85f",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/save-the-date-rencontre-rdv-tech-a-paris-le-31-octobre/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:08:20Z",
-    "last_checked": "2026-09-30T01:08:36Z",
-    "spn2_job_id": "spn2-c5c3aa025d96b6c5e4b257d73a20b1b8226a1a2f",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/10/sondage-frenchspin-2015/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:06:14Z",
-    "last_checked": "2026-09-30T01:07:09Z",
-    "spn2_job_id": "spn2-321b0e637d6a9a7fbeca879f93ddeb15b874384a",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/appload-225-korben-casse-pas-des-briques/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:18:05Z",
-    "last_checked": "2026-09-30T10:06:17Z",
-    "spn2_job_id": "spn2-a27d27ccc5194a504ae31e436abdb5705fb0120d",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/appload-226-la-moite-du-plaisir-du-jeu/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:25:03Z",
-    "last_checked": "2026-09-30T01:27:25Z",
-    "spn2_job_id": "spn2-1d92c4b446d1db57bb9ad39849ce38077193ad85",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/le-rdv-jeux-25-blizzcon-2015-et-plus/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:20:12Z",
-    "last_checked": "2026-09-30T01:21:07Z",
-    "spn2_job_id": "spn2-b5437a7d350894037ed584de3eed322dd9d3c840",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/le-rdv-jeux-26-la-fete-a-zelda/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:28:20Z",
-    "last_checked": "2026-09-30T01:28:40Z",
-    "spn2_job_id": "spn2-9b07d227f58e8a013781a1dc332b9f0386ae5dce",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/le-rdv-tech-171-un-an-de-patreotes/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:16:26Z",
-    "last_checked": "2026-09-30T01:17:44Z",
-    "spn2_job_id": "spn2-9b76cb48266f0174a1ac29e3645c97b823596b40",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/le-rdv-tech-172-les-algorithmes-de-frustration/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:23:14Z",
-    "last_checked": "2026-09-30T01:24:23Z",
-    "spn2_job_id": "spn2-b6933508cc7fb3ef76c83adeb3f0d5560603ceeb",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/le-rdv-tech-173-chiffrement-les-bonnes-questions/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:33:05Z",
-    "last_checked": "2026-09-30T01:34:03Z",
-    "spn2_job_id": "spn2-5765967bbc57e5c6801e494bfe6a66bd48ecfb82",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/positron-58-the-road-to-valhallaaaaa/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:21:13Z",
-    "last_checked": "2026-09-30T01:21:30Z",
-    "spn2_job_id": "spn2-fa64cc5c31a11ab6144969703c5043ff2577dd95",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/11/positron-59-voyage-en-asie/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:31:17Z",
-    "last_checked": "2026-09-30T01:33:04Z",
-    "spn2_job_id": "spn2-9c2339dbb2cead7ff729e56834f189e4843a1767",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/appload-227-des-jeux-et-de-la-bonne-humeur/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:34:04Z",
-    "last_checked": "2026-09-30T01:35:08Z",
-    "spn2_job_id": "spn2-2ea8b973ab0343b1dec202ff922b7a5d0c880125",
-    "status": "success"
-  },
   "https://frenchspin.fr/2015/12/appload-228-trois-remiam/": {
     "attempts": 0,
     "first_seen": "2026-09-30T18:46:27Z",
     "last_checked": "2026-09-30T18:47:07Z",
     "spn2_job_id": "spn2-d927299f110761683f5fbf9358cf7a3a4e4a20cb",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/appload-229-special-star-wars/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:45:38Z",
-    "last_checked": "2026-09-30T01:47:19Z",
-    "spn2_job_id": "spn2-e5c54810c16d31daa9255bde43394826777dece5",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/le-rdv-jeux-27-game-awards-ps-experience/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:37:02Z",
-    "last_checked": "2026-09-30T01:39:07Z",
-    "spn2_job_id": "spn2-21662a315a48ae6796113faacf5d0e3fbcdd3d66",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/le-rdv-jeux-28-meli-melo-de-news/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:48:10Z",
-    "last_checked": "2026-09-30T01:48:42Z",
-    "spn2_job_id": "spn2-f99e5b8b76861a3cf15b8718bcf3f6086f1b532f",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/le-rdv-tech-174-une-pointe-de-confusion/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:40:08Z",
-    "last_checked": "2026-09-30T01:41:03Z",
-    "spn2_job_id": "spn2-19dfbce9542648d88b510c8804e54a34742e3f5f",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/le-rdv-tech-175-2015/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:44:06Z",
-    "last_checked": "2026-09-30T01:45:21Z",
-    "spn2_job_id": "spn2-b18ebdefd64f447cf7cd42c9865d427ea3df23bd",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/le-sujet-tech-de-2015/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:39:08Z",
-    "last_checked": "2026-09-30T10:10:26Z",
-    "spn2_job_id": "spn2-cf022dfef5b29d7feffb53746cecbdeef13cfc26",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/positron-60-go-lequipe/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:42:06Z",
-    "last_checked": "2026-09-30T01:42:23Z",
-    "spn2_job_id": "spn2-ff85f0249aa2c3322507751b01cf0fa8d4fad55d",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2015/12/positron-61-lesprit-de-noel/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:43:04Z",
-    "last_checked": "2026-09-30T10:12:30Z",
-    "spn2_job_id": "spn2-2370d01f107b5dd9327a7dde94f4fa11535e0b7d",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/01/appload-230-jerome-selfie/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:55:11Z",
-    "last_checked": "2026-09-30T01:56:01Z",
-    "spn2_job_id": "spn2-f509fddb33d7c3f6f466cbeefc813077a16e6b92",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/01/le-rdv-jeux-29-panorama-2015-2016/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:52:06Z",
-    "last_checked": "2026-09-30T01:53:15Z",
-    "spn2_job_id": "spn2-e8324bf67540eb332dbc99a21e7107886fdf1b6d",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/01/le-rdv-tech-176-ces-2016/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:50:15Z",
-    "last_checked": "2026-09-30T01:51:22Z",
-    "spn2_job_id": "spn2-a8608dc05fe156373d76963743cf128f872f8f4b",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/01/le-rdv-tech-177-lheure-des-points/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:54:02Z",
-    "last_checked": "2026-09-30T01:55:10Z",
-    "spn2_job_id": "spn2-d7d0a75dbc9949ff173ae6086a49d95b073e49d1",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/01/positron-62-a-decouvrir-ou-a-redecouvrir/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:49:02Z",
-    "last_checked": "2026-09-30T01:50:15Z",
-    "spn2_job_id": "spn2-df284d22164d96f313596dded44ba23052cb520a",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/01/positron-63-tamponne-par-korben/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:53:15Z",
-    "last_checked": "2026-09-30T01:53:31Z",
-    "spn2_job_id": "spn2-84fce594c3a3d63b2d9eed3fdb4855bba4662809",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/appload-231-cedric-cest-le-plus-beau/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:01:02Z",
-    "last_checked": "2026-09-30T02:02:30Z",
-    "spn2_job_id": "spn2-af3a40accf7a4c506e4811c24c52d4a5afdab7f5",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/appload-232-predictions-au-fond-du-lac/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:07:11Z",
-    "last_checked": "2026-09-30T02:07:28Z",
-    "spn2_job_id": "spn2-a684e55b8df3478a5985065f44eab2c80b5451d7",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/le-rdv-jeux-30-bilan-nintendien/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:57:09Z",
-    "last_checked": "2026-09-30T01:57:42Z",
-    "spn2_job_id": "spn2-e33f7c1fb7ca5757f8344932e14e7eadd339a92a",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/le-rdv-jeux-31-une-relation-talkie-walkaire/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:03:09Z",
-    "last_checked": "2026-09-30T02:03:29Z",
-    "spn2_job_id": "spn2-c8433a1def4189efc877bfccb94fac499168d65b",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/le-rdv-jeux-32-le-cas-strit-faiteur-ve/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:08:20Z",
-    "last_checked": "2026-09-30T02:08:53Z",
-    "spn2_job_id": "spn2-f12bffdd30a0c11d431ac48e7eaab83a2fa9d0d0",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/le-rdv-tech-179-mwc-2016/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:05:17Z",
-    "last_checked": "2026-09-30T02:06:05Z",
-    "spn2_job_id": "spn2-7a2e2ce418425dcc547f7727aa52b6a462b84155",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/le-rdv-tech178-les-resultats-en-samusant/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:59:15Z",
-    "last_checked": "2026-09-30T02:00:10Z",
-    "spn2_job_id": "spn2-1e227f47102063349e614d992f2b6648c5613f2e",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/positron-64-pigeon-jusquau-bout/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:58:16Z",
-    "last_checked": "2026-09-30T01:58:31Z",
-    "spn2_job_id": "spn2-ae55b14db1f41650448da60271728db8a1f501e6",
-    "status": "success"
-  },
-  "https://frenchspin.fr/2016/02/positron-65-bizutronage/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:04:10Z",
-    "last_checked": "2026-09-30T02:04:26Z",
-    "spn2_job_id": "spn2-0d1bd36915047c1692204325053308259363a2ba",
     "status": "success"
   },
   "https://frenchspin.fr/2016/03/appload-233-full-contact-aware/": {
@@ -8980,26 +8861,12 @@
     "spn2_job_id": "spn2-71e724bf6b6a18113bf688571893730ac1698ba7",
     "status": "success"
   },
-  "https://frenchspin.fr/chat/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:58:21Z",
-    "last_checked": "2026-09-30T00:58:37Z",
-    "spn2_job_id": "spn2-2ba4946a5fdb31e9ef650479c8c2b9ee920f9b19",
-    "status": "success"
-  },
   "https://frenchspin.fr/contact/": {
     "attempts": 0,
     "first_seen": "2026-10-03T12:36:09Z",
     "last_checked": "2026-10-03T12:36:09Z",
     "spn2_job_id": null,
     "status": "already_archived"
-  },
-  "https://frenchspin.fr/contactmerci/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:36:07Z",
-    "last_checked": "2026-09-30T10:08:08Z",
-    "spn2_job_id": "spn2-4370557a441342a9f588754ea7643fa7a0efbc58",
-    "status": "success"
   },
   "https://frenchspin.fr/lactu-tech-en-3-minutes/": {
     "attempts": 0,
@@ -9041,13 +8908,6 @@
     "first_seen": "2026-10-04T06:58:11Z",
     "last_checked": "2026-10-04T06:58:27Z",
     "spn2_job_id": "spn2-5303cb1843768af243701731ed5e37882cdf95bc",
-    "status": "success"
-  },
-  "https://frenchspin.fr/pourboire/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:29:20Z",
-    "last_checked": "2026-09-30T01:29:36Z",
-    "spn2_job_id": "spn2-595acfa86796d198b5a5ee38455f749be704474f",
     "status": "success"
   },
   "https://frenchspin.fr/quest-ce-quun-podcast/": {
@@ -15742,6 +15602,76 @@
     "spn2_job_id": "spn2-29cd7e3594a32a289f1516c4f77cd339d59425e3",
     "status": "success"
   },
+  "https://techcafe.fr/107-facebook-scandales-en-3d/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:09:23Z",
+    "last_checked": "2026-12-29T08:10:59Z",
+    "spn2_job_id": "spn2-96c7619120bd4d11dc2c4bc94ac104a08f50b2ee",
+    "status": "success"
+  },
+  "https://techcafe.fr/108-k2018/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:12:21Z",
+    "last_checked": "2026-12-29T08:12:21Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/109-amazon-power/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:14:17Z",
+    "last_checked": "2026-12-29T08:14:17Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/110-antitrust/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:15:02Z",
+    "last_checked": "2026-12-29T08:16:18Z",
+    "spn2_job_id": "spn2-20a49bb4343878cd29f32290ba1a73d2af693a85",
+    "status": "success"
+  },
+  "https://techcafe.fr/111-networkaholic/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:16:20Z",
+    "last_checked": "2026-12-29T08:20:44Z",
+    "spn2_job_id": "spn2-7a3bd1802c6b994c84fae724389d2779ec4ecab0",
+    "status": "success"
+  },
+  "https://techcafe.fr/113-amazon-gloire-et-beaute/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:21:08Z",
+    "last_checked": "2026-12-29T08:22:22Z",
+    "spn2_job_id": "spn2-33b51d40c48746cb168468061e5788697d4c8bea",
+    "status": "success"
+  },
+  "https://techcafe.fr/115-et-pli-cest-tout/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:23:06Z",
+    "last_checked": "2026-12-29T08:24:29Z",
+    "spn2_job_id": "spn2-32c7490748e791dce9848cce4784d35a9ada893b",
+    "status": "success"
+  },
+  "https://techcafe.fr/116-spy-games/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:28:35Z",
+    "last_checked": "2026-12-29T08:30:02Z",
+    "spn2_job_id": "spn2-7c657647570965827cda55994e7b0204256c298e",
+    "status": "success"
+  },
+  "https://techcafe.fr/117-lovecast/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:25:45Z",
+    "last_checked": "2026-12-29T08:25:45Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/118-obsede-textuel/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:27:07Z",
+    "last_checked": "2026-12-29T08:28:33Z",
+    "spn2_job_id": "spn2-bbde0d68afbdfe42740fc4b491070446f8af3e93",
+    "status": "success"
+  },
   "https://techcafe.fr/13-vie-privee-et-montres-connectees/": {
     "attempts": 0,
     "first_seen": "2026-12-28T23:06:17Z",
@@ -16001,18 +15931,123 @@
     "spn2_job_id": "spn2-34547ef15141e70f94cd17a22b87654053ff51a1",
     "status": "success"
   },
-  "https://techcafe.fr/56-complement-le-point-de-vue-de-pierre-olivier-dybman/": {
+  "https://techcafe.fr/51-revue-solo/": {
     "attempts": 0,
-    "first_seen": "2026-09-30T00:51:32Z",
-    "last_checked": "2026-09-30T00:52:04Z",
-    "spn2_job_id": "spn2-11e0d9502e2fa5cf4e4a33cb39eefd1515799264",
+    "first_seen": "2026-12-29T08:00:10Z",
+    "last_checked": "2026-12-29T08:04:19Z",
+    "spn2_job_id": "spn2-b52684d0c1865b377fda0ad0e2389b5eca377340",
     "status": "success"
   },
-  "https://techcafe.fr/5g-on-fait-le-point-microsoft-rachete-zenimax/": {
+  "https://techcafe.fr/52-windows-s-et-une-epoque-formidable/": {
     "attempts": 0,
-    "first_seen": "2026-09-30T02:08:20Z",
-    "last_checked": "2026-09-30T02:08:38Z",
-    "spn2_job_id": "spn2-79b0f614559c2a7d450d163d9dd4bda8a4c0d84f",
+    "first_seen": "2026-12-29T07:51:20Z",
+    "last_checked": "2026-12-29T07:58:58Z",
+    "spn2_job_id": "spn2-fb8ff516c213fb3e41131115207c6b4895c03bf2",
+    "status": "success"
+  },
+  "https://techcafe.fr/53-google-io-2017-et-microsoft-build-2017/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:48:26Z",
+    "last_checked": "2026-12-29T07:50:11Z",
+    "spn2_job_id": "spn2-334c79965d5536178ea3e15a55e8810af58790ae",
+    "status": "success"
+  },
+  "https://techcafe.fr/56-2-visions-augmentees-de-lia/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:43:04Z",
+    "last_checked": "2026-12-29T07:43:37Z",
+    "spn2_job_id": "spn2-5d777d3eee4c87c90ec6f7fc7a8f2ac3075390ec",
+    "status": "success"
+  },
+  "https://techcafe.fr/57-revue-solo-rentree-2017/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:41:11Z",
+    "last_checked": "2026-12-29T07:41:48Z",
+    "spn2_job_id": "spn2-89e86462e8fd12813a7bd4bfc0488ae73f120958",
+    "status": "success"
+  },
+  "https://techcafe.fr/58-ifa-2017-verrues-de-demain/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:38:59Z",
+    "last_checked": "2026-12-29T07:40:35Z",
+    "spn2_job_id": "spn2-d7975513be67a51c1af3774c8f502948d8b60f3f",
+    "status": "success"
+  },
+  "https://techcafe.fr/59-iphone-x-tete-de-caca-parle/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:37:00Z",
+    "last_checked": "2026-12-29T07:37:00Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/60-rentree-de-monsieur-tiede/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:36:23Z",
+    "last_checked": "2026-12-29T07:36:23Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/61-revue-solo-26092017/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:33:50Z",
+    "last_checked": "2026-12-29T07:34:24Z",
+    "spn2_job_id": "spn2-a92c43335dda448c9c69f485d1d13542de956acb",
+    "status": "success"
+  },
+  "https://techcafe.fr/62-pixels-en-folie/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:32:25Z",
+    "last_checked": "2026-12-29T07:32:25Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/63-smartphones-du-moment-et-krack/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:30:15Z",
+    "last_checked": "2026-12-29T07:30:15Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/64-kill-all-humans/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:27:29Z",
+    "last_checked": "2026-12-29T07:28:10Z",
+    "spn2_job_id": "spn2-70ce004b58c2de3dd1b49ef12b010a7c90d41404",
+    "status": "success"
+  },
+  "https://techcafe.fr/65-la-fin-des-captcha/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:24:55Z",
+    "last_checked": "2026-12-29T07:24:55Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/66-trous-secu/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:21:50Z",
+    "last_checked": "2026-12-29T07:22:29Z",
+    "spn2_job_id": "spn2-46e4a0bc69af2a8ef1b6f843a3af92f6314ccb1f",
+    "status": "success"
+  },
+  "https://techcafe.fr/67-cabine-a-suicides/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:16:51Z",
+    "last_checked": "2026-12-29T07:20:49Z",
+    "spn2_job_id": "spn2-75886ce43598c9f8c024fd0f2d5669dccdb7f5d9",
+    "status": "success"
+  },
+  "https://techcafe.fr/68-neutralite-du-net-iphone-gate-porn-crypto/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:12:09Z",
+    "last_checked": "2026-12-29T07:13:17Z",
+    "spn2_job_id": "spn2-0cab47c8da986eebe22a361d5d1170945fdf2f00",
+    "status": "success"
+  },
+  "https://techcafe.fr/69-meltdown-spectre-revanche-castors/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:09:10Z",
+    "last_checked": "2026-12-29T07:10:04Z",
+    "spn2_job_id": "spn2-9c77bf6646f55f5508008cc4bdfe76f855a5be3c",
     "status": "success"
   },
   "https://techcafe.fr/8-2/": {
@@ -16218,13 +16253,6 @@
     "spn2_job_id": "spn2-8c7c60b878286aa61186125cfa7f0d56dd7536b0",
     "status": "success"
   },
-  "https://techcafe.fr/adobe-max-2019-google-rachete-fitbit-publicite-politique-sur-les-reseaux-sociaux/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:42:07Z",
-    "last_checked": "2026-09-30T01:42:23Z",
-    "spn2_job_id": "spn2-dd4a31b801ac920b9bf4963130af0fbda76893e0",
-    "status": "success"
-  },
   "https://techcafe.fr/adobe-max-2023/": {
     "attempts": 0,
     "first_seen": "2026-09-30T23:44:07Z",
@@ -16288,13 +16316,6 @@
     "spn2_job_id": "spn2-ad99764735e825a2a708802dd4d17a96923adf70",
     "status": "success"
   },
-  "https://techcafe.fr/amazon-luna-tesla-battery-day/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:06:05Z",
-    "last_checked": "2026-09-30T02:07:12Z",
-    "spn2_job_id": "spn2-394f778678d5de663741cc168721929e722145f7",
-    "status": "success"
-  },
   "https://techcafe.fr/amazon-reinvent-2023/": {
     "attempts": 0,
     "first_seen": "2026-10-02T18:31:17Z",
@@ -16330,25 +16351,11 @@
     "spn2_job_id": "spn2-3f1663c403ff7706f2276a1cdb1ad17e82386866",
     "status": "success"
   },
-  "https://techcafe.fr/apocalypse-zombie-demonetise-par-youtube/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:07:08Z",
-    "last_checked": "2026-09-30T01:08:19Z",
-    "spn2_job_id": "spn2-0685e1b529c5de5ad7cf5b9637f0a6d32aa4786a",
-    "status": "success"
-  },
   "https://techcafe.fr/apple-airtags-ipad-pro-m1-nouvelle-apple-tv-4k/": {
     "attempts": 0,
     "first_seen": "2026-09-30T18:38:09Z",
     "last_checked": "2026-09-30T18:38:25Z",
     "spn2_job_id": "spn2-70fd14a7cd355ae27a3d0313b49b551ace062154",
-    "status": "success"
-  },
-  "https://techcafe.fr/apple-annexe-la-crimee-arrestations-algorithmiques/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:35:08Z",
-    "last_checked": "2026-09-30T10:10:26Z",
-    "spn2_job_id": "spn2-20d106cbb2b5006158dc36af232638efa23e5426",
     "status": "success"
   },
   "https://techcafe.fr/apple-bloque-le-xbox-game-pass-tiktok-a-vendre/": {
@@ -16393,13 +16400,6 @@
     "spn2_job_id": "spn2-ef9186de3462d11b7b5c872e48d46c1d270db59a",
     "status": "success"
   },
-  "https://techcafe.fr/apple-heart-study-les-resultats-une-ia-predit-votre-mort-health-data-hub/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:30:09Z",
-    "last_checked": "2026-09-30T01:30:35Z",
-    "spn2_job_id": "spn2-ecfdd3989e44b0abc15128667246e08b72c97c69",
-    "status": "success"
-  },
   "https://techcafe.fr/apple-homeview-microsoft-surface-les-maths-face-a-lia/": {
     "attempts": 0,
     "first_seen": "2026-10-14T12:04:39Z",
@@ -16412,13 +16412,6 @@
     "first_seen": "2026-10-01T06:37:14Z",
     "last_checked": "2026-10-01T13:15:17Z",
     "spn2_job_id": "spn2-5ff32b49359d3107fd6285be89c2127d195d3bb6",
-    "status": "success"
-  },
-  "https://techcafe.fr/apple-iphone-se-scandales-zoom/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:59:06Z",
-    "last_checked": "2026-09-30T01:00:18Z",
-    "spn2_job_id": "spn2-beaae4da7258432fc5ac6c951a3254103202ce9b",
     "status": "success"
   },
   "https://techcafe.fr/apple-m1-tech-avec-biden/": {
@@ -16456,13 +16449,6 @@
     "spn2_job_id": "spn2-b61d9a3b6ceb9fe8c493dae38c0100bbfd1b07f3",
     "status": "success"
   },
-  "https://techcafe.fr/apple-trump-porno-vr-a-la-carte-tesla-cybertruck/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:36:08Z",
-    "last_checked": "2026-09-30T01:37:34Z",
-    "spn2_job_id": "spn2-ad0b85d5d63215e8ef5b25137295dd86e97145c3",
-    "status": "success"
-  },
   "https://techcafe.fr/apple-vision-pro-une-vision-desirable/": {
     "attempts": 1,
     "first_seen": "2026-09-30T23:29:24Z",
@@ -16496,20 +16482,6 @@
     "first_seen": "2026-09-30T19:51:13Z",
     "last_checked": "2026-09-30T19:52:34Z",
     "spn2_job_id": "spn2-4e54e30d723203a5765503df614a906ad3f0276a",
-    "status": "success"
-  },
-  "https://techcafe.fr/apple-wwdc-ios-14-ipados-watchos-mac-os-11/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:02:14Z",
-    "last_checked": "2026-09-30T02:03:08Z",
-    "spn2_job_id": "spn2-5602c6a30f820331202744723bb3f45e6969fbbc",
-    "status": "success"
-  },
-  "https://techcafe.fr/application-stopcovid-scandale-ou-salut/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:56:09Z",
-    "last_checked": "2026-09-30T00:56:26Z",
-    "spn2_job_id": "spn2-0881b1172d9bbfb0e3a3bbb010e4e06ad3477f1a",
     "status": "success"
   },
   "https://techcafe.fr/apres-liss-dautres-stations-speciales/": {
@@ -16596,13 +16568,6 @@
     "spn2_job_id": "spn2-81c87434e3a85041d5602b7f9018d6886978f3ab",
     "status": "success"
   },
-  "https://techcafe.fr/bezos-hacke-le-scandale-avast/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:23:15Z",
-    "last_checked": "2026-09-30T10:05:40Z",
-    "spn2_job_id": "spn2-f9f79320aa8277ae38504631373b54e1a44dab6a",
-    "status": "success"
-  },
   "https://techcafe.fr/bienvenue-au-texas-conduisez-prudemment/": {
     "attempts": 0,
     "first_seen": "2026-09-30T11:08:07Z",
@@ -16657,13 +16622,6 @@
     "first_seen": "2026-10-01T14:47:05Z",
     "last_checked": "2026-10-01T14:47:23Z",
     "spn2_job_id": "spn2-75e40118e5e4ad59ad3bc953b32a5a917f5cba97",
-    "status": "success"
-  },
-  "https://techcafe.fr/black-lives-matter-la-tech-reagit/": {
-    "attempts": 2,
-    "first_seen": "2026-09-30T01:58:16Z",
-    "last_checked": "2026-09-30T18:21:13Z",
-    "spn2_job_id": "spn2-27ef83b7a7192d6036eb98e68fc68c28f4a576e4",
     "status": "success"
   },
   "https://techcafe.fr/bob-leponge-fait-de-la-meth-grace-a-sora/": {
@@ -16820,25 +16778,11 @@
     "spn2_job_id": "spn2-ec991f5162a4ec7c57aeb02ff45dcf0e8e0ad347",
     "status": "success"
   },
-  "https://techcafe.fr/censure-chinoise-lavertissement-de-mark-zuckerberg/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:47:01Z",
-    "last_checked": "2026-09-30T01:48:10Z",
-    "spn2_job_id": "spn2-38d49cdc83716457c7d190cd3934521263b4fc9d",
-    "status": "success"
-  },
   "https://techcafe.fr/cerebras-des-puces-grosses-comme-un-wafer/": {
     "attempts": 0,
     "first_seen": "2026-10-01T21:33:11Z",
     "last_checked": "2026-10-01T21:34:04Z",
     "spn2_job_id": "spn2-5274d64f94f1ac10047d84ced2261f181c68fbf6",
-    "status": "success"
-  },
-  "https://techcafe.fr/ces-2020-facebook-interdit-les-deepfakes/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:25:03Z",
-    "last_checked": "2026-09-30T01:25:23Z",
-    "spn2_job_id": "spn2-1cbcde09645bc19f1b0f8c060c75e148c36636d6",
     "status": "success"
   },
   "https://techcafe.fr/ces-2022/": {
@@ -16967,27 +16911,6 @@
     "spn2_job_id": "spn2-a1805d8cf04a6bf6d3ccde6eb188e7af1e481048",
     "status": "success"
   },
-  "https://techcafe.fr/chronique-composants-27/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:48:14Z",
-    "last_checked": "2026-09-30T00:48:37Z",
-    "spn2_job_id": "spn2-d2430243c688517f497d1dcfbe9b79d4d8f28888",
-    "status": "success"
-  },
-  "https://techcafe.fr/chronique-composants-28-grands-coeurs-petits-sensibles-partie-1-juin-2016/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:46:02Z",
-    "last_checked": "2026-09-30T00:46:23Z",
-    "spn2_job_id": "spn2-5a57ad6841038eea4dac6d2093c48085a635cac6",
-    "status": "success"
-  },
-  "https://techcafe.fr/chronique-composants-28-grands-coeurs-petits-sensibles-partie-2-juin-2016/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:44:22Z",
-    "last_checked": "2026-09-30T00:45:07Z",
-    "spn2_job_id": "spn2-bed04247e114100745e495cbcd661f3525970d3d",
-    "status": "success"
-  },
   "https://techcafe.fr/chronique-des-composants-1998/": {
     "attempts": 0,
     "first_seen": "2026-09-30T22:34:18Z",
@@ -17002,25 +16925,11 @@
     "spn2_job_id": "spn2-57aabc60995aabf0117451bf49759def9f3ad52b",
     "status": "success"
   },
-  "https://techcafe.fr/chronique-des-composants-40-les-systemes-dexploitation-et-leur-noyau/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:44:22Z",
-    "last_checked": "2026-09-30T01:45:37Z",
-    "spn2_job_id": "spn2-df8aa3a302bd3a38edd16fb999030f6399dc2749",
-    "status": "success"
-  },
   "https://techcafe.fr/chronique-des-composants-99/": {
     "attempts": 0,
     "first_seen": "2026-09-30T22:32:01Z",
     "last_checked": "2026-09-30T22:33:18Z",
     "spn2_job_id": "spn2-21411e582ac69837f2b51e9c0bf390b89f59661b",
-    "status": "success"
-  },
-  "https://techcafe.fr/chronique-des-composants/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:49:20Z",
-    "last_checked": "2026-09-30T00:50:18Z",
-    "spn2_job_id": "spn2-800aff269be185795b50433b1773314ac8e2e2cc",
     "status": "success"
   },
   "https://techcafe.fr/cinema-ia-guillermo-del-toro-voit-rouge/": {
@@ -17086,13 +16995,6 @@
     "spn2_job_id": "spn2-3f4667c1d2c59432679dc1a8334ce26321e3df26",
     "status": "success"
   },
-  "https://techcafe.fr/composants-ces-2020-les-compilateurs/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:17:12Z",
-    "last_checked": "2026-09-30T01:17:44Z",
-    "spn2_job_id": "spn2-6c385d500e1ad03c81fb520779a32c73526d52ee",
-    "status": "success"
-  },
   "https://techcafe.fr/comprendre-le-dsa-dma-aws-reinvent-sunburst/": {
     "attempts": 0,
     "first_seen": "2026-09-30T10:54:09Z",
@@ -17112,13 +17014,6 @@
     "first_seen": "2026-10-02T10:40:18Z",
     "last_checked": "2026-10-02T10:41:12Z",
     "spn2_job_id": "spn2-ee591bf00c005ec255d2136493291faff350639a",
-    "status": "success"
-  },
-  "https://techcafe.fr/confines-fuites-ios14-specifications-xbox-series-x/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:05:03Z",
-    "last_checked": "2026-09-30T01:06:13Z",
-    "spn2_job_id": "spn2-820d72a94aecb348a1fd5ec2622b16abbca863c4",
     "status": "success"
   },
   "https://techcafe.fr/contact/": {
@@ -17254,13 +17149,6 @@
     "spn2_job_id": "spn2-a0211a22ab75bcc785abae5091f52f670b5a1cd1",
     "status": "success"
   },
-  "https://techcafe.fr/des-jeux-video-par-la-pensee/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:22:03Z",
-    "last_checked": "2026-09-30T01:22:23Z",
-    "spn2_job_id": "spn2-4ef10bac9796ad8bd0fd46c46312138a69340c7c",
-    "status": "success"
-  },
   "https://techcafe.fr/design-home-ce-jeu-que-jai-presque-honte-daimer/": {
     "attempts": 0,
     "first_seen": "2026-10-01T14:43:28Z",
@@ -17338,25 +17226,11 @@
     "spn2_job_id": "spn2-e095e567eb22a51d8072db54dc97512fb36072fd",
     "status": "success"
   },
-  "https://techcafe.fr/domotique-ces-2020/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:20:13Z",
-    "last_checked": "2026-09-30T10:03:27Z",
-    "spn2_job_id": "spn2-4bb62cbc422db5049263333803e283baeedde74b",
-    "status": "success"
-  },
   "https://techcafe.fr/domotique-ces-2024/": {
     "attempts": 0,
     "first_seen": "2026-10-02T18:19:05Z",
     "last_checked": "2026-10-02T18:20:21Z",
     "spn2_job_id": "spn2-e5cec70b593e6a2f6ea355c0cf6001932bc7e11c",
-    "status": "success"
-  },
-  "https://techcafe.fr/domotique-comment-interagir-avec-sa-maison/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:00:09Z",
-    "last_checked": "2026-09-30T02:01:03Z",
-    "spn2_job_id": "spn2-01a45d1d2e2c1c5dd2c19da961fc4db4962ecad1",
     "status": "success"
   },
   "https://techcafe.fr/domotique-dossier-home-assistant/": {
@@ -17394,13 +17268,6 @@
     "spn2_job_id": "spn2-5ca0062b528e659e96714afa55e2f2e787291074",
     "status": "success"
   },
-  "https://techcafe.fr/domotique-la-securite-des-biens-et-des-personnes/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:48:11Z",
-    "last_checked": "2026-09-30T01:48:42Z",
-    "spn2_job_id": "spn2-7dbf4b4fdf50a1cbd78a5765fad1a1b20261b633",
-    "status": "success"
-  },
   "https://techcafe.fr/domotique-le-jardin/": {
     "attempts": 0,
     "first_seen": "2026-10-02T19:29:07Z",
@@ -17420,13 +17287,6 @@
     "first_seen": "2026-10-02T23:14:15Z",
     "last_checked": "2026-10-02T23:15:08Z",
     "spn2_job_id": "spn2-5b7e8e369d5806989a045a61c64f341ac4180eef",
-    "status": "success"
-  },
-  "https://techcafe.fr/domotique-recommandation-de-cadeaux-de-noel/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:38:10Z",
-    "last_checked": "2026-09-30T10:12:30Z",
-    "spn2_job_id": "spn2-83918eac62e4d48b9e8e39815fba46108cb6eec0",
     "status": "success"
   },
   "https://techcafe.fr/domotique-solaire/": {
@@ -17590,13 +17450,6 @@
     "spn2_job_id": "spn2-3c290a38ae5b42a83fcb7fc1160f498dcb7df8af",
     "status": "success"
   },
-  "https://techcafe.fr/enfin-un-super-smartphone-pliant/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:15:01Z",
-    "last_checked": "2026-09-30T10:01:32Z",
-    "spn2_job_id": "spn2-226e8495992414729cb3e437f78fee6093efb653",
-    "status": "success"
-  },
   "https://techcafe.fr/epic-games-vs-apple-eclairages-du-proces/": {
     "attempts": 2,
     "first_seen": "2026-10-02T19:30:39Z",
@@ -17619,9 +17472,9 @@
     "status": "already_archived"
   },
   "https://techcafe.fr/episode-1-est-ce-que-ca-me-fait-kiffer-davoir-le-wifi-dans-le-cerveau/": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T22:34:54Z",
-    "last_checked": "2026-12-28T22:34:54Z",
+    "last_checked": "2026-12-29T06:53:43Z",
     "spn2_job_id": null,
     "status": "error_retry"
   },
@@ -17786,13 +17639,6 @@
     "spn2_job_id": "spn2-1638eb2ce5d2ac449b3f7de10503e88fea7bc188",
     "status": "success"
   },
-  "https://techcafe.fr/frasques-elon-musk-nouveautes-microsoft-xbox-surface/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:54:15Z",
-    "last_checked": "2026-09-30T01:55:10Z",
-    "spn2_job_id": "spn2-f0ac8dbb06005bc3a5cefa521935a8b0b083c8c9",
-    "status": "success"
-  },
   "https://techcafe.fr/freebox-pop-coup-de-filet-historique-par-hacking/": {
     "attempts": 0,
     "first_seen": "2026-09-30T10:34:12Z",
@@ -17926,25 +17772,11 @@
     "spn2_job_id": "spn2-9c5ce144911cf6d35542bbc04c0d592b3390ec0d",
     "status": "success"
   },
-  "https://techcafe.fr/google-pixel-5-chromecast-google-tv/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:05:01Z",
-    "last_checked": "2026-09-30T02:05:17Z",
-    "spn2_job_id": "spn2-3005939a75325d6fb0aa2450e7fdcad6ddbb1c40",
-    "status": "success"
-  },
   "https://techcafe.fr/google-ses-secrets-ont-fuite/": {
     "attempts": 0,
     "first_seen": "2026-10-01T06:35:15Z",
     "last_checked": "2026-10-01T06:36:08Z",
     "spn2_job_id": "spn2-efe62f4ce330b03104199e07eab584f3a9a9e2dc",
-    "status": "success"
-  },
-  "https://techcafe.fr/google-stadia-smartphones-pliants-oracle-vs-google/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:43:06Z",
-    "last_checked": "2026-09-30T10:15:08Z",
-    "spn2_job_id": "spn2-03b7bdec313271c3b71c420acf7eea4e503c5d51",
     "status": "success"
   },
   "https://techcafe.fr/googlebook-et-android-avec-gemini-intelligence/": {
@@ -18064,13 +17896,6 @@
     "first_seen": "2026-10-02T23:53:13Z",
     "last_checked": "2026-10-02T23:54:07Z",
     "spn2_job_id": "spn2-b628eea331513ba85abd7b70575f45819fcb43c0",
-    "status": "success"
-  },
-  "https://techcafe.fr/humanoid-une-redaction-en-confinement/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:02:05Z",
-    "last_checked": "2026-09-30T01:03:13Z",
-    "spn2_job_id": "spn2-02f9de793c45e405086afc4903e089adfea24e65",
     "status": "success"
   },
   "https://techcafe.fr/ia-courbes-apprentissage/": {
@@ -18255,20 +18080,6 @@
     "spn2_job_id": "spn2-a82a712f6775ecad78ee3d8e3568d874ed6a92a7",
     "status": "success"
   },
-  "https://techcafe.fr/ipad-pro-covid-19-ps5/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:03:13Z",
-    "last_checked": "2026-09-30T01:03:29Z",
-    "spn2_job_id": "spn2-c104597d14303d7d39ad4afad27a2e7471906954",
-    "status": "success"
-  },
-  "https://techcafe.fr/iphone-12-pro-mini-homepod-mini/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:03:14Z",
-    "last_checked": "2026-09-30T02:04:09Z",
-    "spn2_job_id": "spn2-fe5ba171dfc650699f7c6147ecd1fbda5e393a6d",
-    "status": "success"
-  },
   "https://techcafe.fr/iphone-15-15-pro-approuves-par-mere-nature/": {
     "attempts": 0,
     "first_seen": "2026-09-30T23:38:19Z",
@@ -18290,25 +18101,11 @@
     "spn2_job_id": "spn2-17ced22ea2f0938b3ce39c662548b480d17e1700",
     "status": "success"
   },
-  "https://techcafe.fr/iphone-9-uber-perd-google-orphelin/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:32:03Z",
-    "last_checked": "2026-09-30T01:32:17Z",
-    "spn2_job_id": "spn2-2714d89c7f877abc8a8633f36abb6dfc2f34bede",
-    "status": "success"
-  },
   "https://techcafe.fr/iphone-duo-iphone-18-pro-et-les-autres-annonces-apple/": {
     "attempts": 0,
     "first_seen": "2026-12-12T14:30:20Z",
     "last_checked": "2026-12-12T14:31:18Z",
     "spn2_job_id": "spn2-91b3f4b66d481c2e832df80ef2beb3fddf1d0128",
-    "status": "success"
-  },
-  "https://techcafe.fr/iphone-se-489-euros-pandemie-mentale/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:54:19Z",
-    "last_checked": "2026-09-30T00:55:05Z",
-    "spn2_job_id": "spn2-c48cea7c4eaf8d7410f86b2ebf2126989f10834d",
     "status": "success"
   },
   "https://techcafe.fr/irl-un-monde-ouvert-sans-interface-et-sans-sauvegarde-rapide/": {
@@ -18493,13 +18290,6 @@
     "spn2_job_id": "spn2-dfc13ae5346376e6d4ff4c25324a44d0cdf984bb",
     "status": "success"
   },
-  "https://techcafe.fr/la-production-de-the-mandalorian-change-tout/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:10:15Z",
-    "last_checked": "2026-09-30T01:11:18Z",
-    "spn2_job_id": "spn2-06b31e38ecd6b3b869239cd6e7957db687aaf9b4",
-    "status": "success"
-  },
   "https://techcafe.fr/la-securite-a-lombre-des-ia/": {
     "attempts": 0,
     "first_seen": "2026-10-01T07:21:13Z",
@@ -18617,20 +18407,6 @@
     "first_seen": "2026-10-01T21:02:09Z",
     "last_checked": "2026-10-01T21:03:11Z",
     "spn2_job_id": "spn2-575b6db7292a75fba94d4fe00ef211f11b327f7d",
-    "status": "success"
-  },
-  "https://techcafe.fr/le-contact-tracing-comment-ca-marche/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T00:57:01Z",
-    "last_checked": "2026-09-30T09:59:01Z",
-    "spn2_job_id": "spn2-853493fbaf814350648d1271dd844e8c10719717",
-    "status": "success"
-  },
-  "https://techcafe.fr/le-coronavirus-est-il-un-cygne-noir/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:08:20Z",
-    "last_checked": "2026-09-30T01:08:36Z",
-    "spn2_job_id": "spn2-1c03f74384bccbeca1f939ed503aa0ad1862d0fe",
     "status": "success"
   },
   "https://techcafe.fr/le-dma-entre-en-vigueur-algos-matos/": {
@@ -18962,13 +18738,6 @@
     "spn2_job_id": "spn2-0033e18b80a56946e697521c6d89063e9675f75c",
     "status": "success"
   },
-  "https://techcafe.fr/les-puces-a-l-oreille-starlink-coup-de-genie-elon-musk/": {
-    "attempts": 2,
-    "first_seen": "2026-09-30T01:33:05Z",
-    "last_checked": "2026-09-30T18:18:19Z",
-    "spn2_job_id": "spn2-c9db8c085c03850d0091846fa3e3aec600052e5d",
-    "status": "success"
-  },
   "https://techcafe.fr/les-rancons-en-bitcoin-meilleur-placement/": {
     "attempts": 0,
     "first_seen": "2026-09-30T22:37:13Z",
@@ -19011,13 +18780,6 @@
     "spn2_job_id": "spn2-1999b2196d418b87e167fb2c559b97ab79b3d026",
     "status": "error"
   },
-  "https://techcafe.fr/les-us-face-au-virus-avec-lethargic-panda/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:00:19Z",
-    "last_checked": "2026-09-30T01:00:34Z",
-    "spn2_job_id": "spn2-5998d049bca7f85cdea662a54803a578704e8e63",
-    "status": "success"
-  },
   "https://techcafe.fr/les-usages-de-lia-au-quotidien/": {
     "attempts": 0,
     "first_seen": "2026-10-02T01:06:13Z",
@@ -19044,13 +18806,6 @@
     "first_seen": "2026-09-30T19:43:15Z",
     "last_checked": "2026-10-01T05:52:15Z",
     "spn2_job_id": "spn2-0dd5eeda45c44d99521cda65a9fd9ef0dc4bcde6",
-    "status": "success"
-  },
-  "https://techcafe.fr/lets-play-with-huawei-mate-30/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:52:07Z",
-    "last_checked": "2026-09-30T01:52:38Z",
-    "spn2_job_id": "spn2-29e535dfc2ba2ea6cfebf50aff13d6b73cd82970",
     "status": "success"
   },
   "https://techcafe.fr/lettre-ouverte-a-microsoft-la-calculette-et-le-hachoir/": {
@@ -19172,13 +18927,6 @@
     "spn2_job_id": "spn2-c0c7bfde779551e0d391ccfa0c64cddaef1e52eb",
     "status": "success"
   },
-  "https://techcafe.fr/loi-anti-apple-runet-huawei-aide-par-la-chine/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:28:21Z",
-    "last_checked": "2026-09-30T01:28:41Z",
-    "spn2_job_id": "spn2-5fa38244e8086768035a250f815cc1a942930f6d",
-    "status": "success"
-  },
   "https://techcafe.fr/luc-julia-ia-intelligence-artificielle-interview-2024/": {
     "attempts": 0,
     "first_seen": "2026-10-02T11:13:15Z",
@@ -19191,13 +18939,6 @@
     "first_seen": "2026-10-02T02:35:29Z",
     "last_checked": "2026-10-02T10:27:35Z",
     "spn2_job_id": "spn2-94135c6ea8c8188f24d38b27bf6b36812c82e7ea",
-    "status": "success"
-  },
-  "https://techcafe.fr/lunettes-apple-ar-vr-uber-adobe-sneaks-microsoft-ignite/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:41:02Z",
-    "last_checked": "2026-09-30T01:42:06Z",
-    "spn2_job_id": "spn2-72c051dcd4bba68065f8e76d8bb0d116d4b56dd0",
     "status": "success"
   },
   "https://techcafe.fr/lunettes-connectees-snapchat-et-la-guerre-declenchee-par-les-ia/": {
@@ -19396,13 +19137,6 @@
     "spn2_job_id": "spn2-9d32834c78541624c3558b81f72fc90b126839fe",
     "status": "success"
   },
-  "https://techcafe.fr/microsoft-build-2020-vous-saurez-tout/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:56:00Z",
-    "last_checked": "2026-09-30T01:57:09Z",
-    "spn2_job_id": "spn2-4d79d877de33699c25e7c6d95e96ddf10b516ba9",
-    "status": "success"
-  },
   "https://techcafe.fr/microsoft-build-2021-nft-vide/": {
     "attempts": 0,
     "first_seen": "2026-09-30T11:21:06Z",
@@ -19422,13 +19156,6 @@
     "first_seen": "2026-09-30T11:02:10Z",
     "last_checked": "2026-09-30T18:31:11Z",
     "spn2_job_id": "spn2-0870cd209c7e19158b530fcfe2805c476153c5e1",
-    "status": "success"
-  },
-  "https://techcafe.fr/microsoft-negatif-en-emissions-carbone-en-2030/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:18:06Z",
-    "last_checked": "2026-09-30T01:19:25Z",
-    "spn2_job_id": "spn2-0a3e90136b0ec26044662c2f70c732a6fe391312",
     "status": "success"
   },
   "https://techcafe.fr/microsoft-piratages-massifs/": {
@@ -19499,13 +19226,6 @@
     "first_seen": "2026-09-30T22:49:00Z",
     "last_checked": "2026-09-30T22:50:18Z",
     "spn2_job_id": "spn2-184e48aba405623e110badabdbda3bd5d87efb36",
-    "status": "success"
-  },
-  "https://techcafe.fr/mobile-world-congress-annule/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:12:09Z",
-    "last_checked": "2026-09-30T01:13:06Z",
-    "spn2_job_id": "spn2-47724bd4923bee574c3acb415a04ac4b07b7afcf",
     "status": "success"
   },
   "https://techcafe.fr/mon-hobby-cest-la-lobotomie/": {
@@ -19683,6 +19403,13 @@
     "spn2_job_id": "spn2-95ed8d793e24e5a9d5ac8c9cd107fdf81882fe37",
     "status": "success"
   },
+  "https://techcafe.fr/notes-tech-cafe-50-site/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:05:26Z",
+    "last_checked": "2026-12-29T08:05:44Z",
+    "spn2_job_id": "spn2-adc88ace5c936db6e58949260cba3bbbbcc860a8",
+    "status": "success"
+  },
   "https://techcafe.fr/nouveau-macbook-neo-wake-up-neo/": {
     "attempts": 0,
     "first_seen": "2026-10-01T22:04:09Z",
@@ -19809,13 +19536,6 @@
     "spn2_job_id": "spn2-883795ff473ca1b58bcf8b15a9530a10fb5f59cb",
     "status": "success"
   },
-  "https://techcafe.fr/panique-coronavirus-resultats-google-microsoft-apple-amazon-facebook/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:13:10Z",
-    "last_checked": "2026-09-30T01:14:00Z",
-    "spn2_job_id": "spn2-c6f338a4b82c3135f474a86aa280a6e3d01f5601",
-    "status": "success"
-  },
   "https://techcafe.fr/pas-mal-dit-elon-musk-du-gynoide-de-xpeng/": {
     "attempts": 0,
     "first_seen": "2026-10-01T14:34:07Z",
@@ -19858,13 +19578,6 @@
     "spn2_job_id": "spn2-341e9550dcadf90b63d825c0ccc1bfe366c93de1",
     "status": "success"
   },
-  "https://techcafe.fr/pixel-libra-politique-jv/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:49:03Z",
-    "last_checked": "2026-09-30T01:49:18Z",
-    "spn2_job_id": "spn2-a4567be97ad40dcd50eca0402d1afd57cb34c09e",
-    "status": "success"
-  },
   "https://techcafe.fr/pizzagate-sauce-elon/": {
     "attempts": 0,
     "first_seen": "2026-09-30T23:50:36Z",
@@ -19884,13 +19597,6 @@
     "first_seen": "2026-09-30T18:42:09Z",
     "last_checked": "2026-09-30T18:42:25Z",
     "spn2_job_id": "spn2-06ac5804740c38d2bff70284d0b1689ece38e4fc",
-    "status": "success"
-  },
-  "https://techcafe.fr/plongee-sous-les-surface-neo-duo-pro-laptop-earbuds/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:51:22Z",
-    "last_checked": "2026-09-30T10:16:34Z",
-    "spn2_job_id": "spn2-73e896fbbd87cc191b0fbf6e50739a1fae325092",
     "status": "success"
   },
   "https://techcafe.fr/plus-fort-que-les-genes-et-les-jeans-de-sydney/": {
@@ -20052,13 +19758,6 @@
     "first_seen": "2026-10-01T21:36:02Z",
     "last_checked": "2026-10-01T21:37:17Z",
     "spn2_job_id": "spn2-9b719c0a1fde62da93558d94353cb7fe0346912a",
-    "status": "success"
-  },
-  "https://techcafe.fr/realite-augmentee-realite-virtuelle-a-quoi-ca-sert/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:26:29Z",
-    "last_checked": "2026-09-30T01:27:25Z",
-    "spn2_job_id": "spn2-02c824225dd805977ef1ab4cc5233659950e7766",
     "status": "success"
   },
   "https://techcafe.fr/recos-dachats-de-smartphone-pc/": {
@@ -20327,13 +20026,6 @@
     "spn2_job_id": "spn2-14bbaeffff4507a6b5de2c5588b177b852095ce1",
     "status": "success"
   },
-  "https://techcafe.fr/sony-playstation-5-devoilee/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T02:01:03Z",
-    "last_checked": "2026-09-30T10:21:15Z",
-    "spn2_job_id": "spn2-91a066661f4009587d97146976299ca3a2e92987",
-    "status": "success"
-  },
   "https://techcafe.fr/sora-gemini-1-5-v-jepa-semaine-dia-folle/": {
     "attempts": 0,
     "first_seen": "2026-10-01T06:10:23Z",
@@ -20446,13 +20138,6 @@
     "spn2_job_id": "spn2-f5e8c9bc4ff0e2ea4961be7663b8ca06c4db90fa",
     "status": "success"
   },
-  "https://techcafe.fr/stopcovid-encorecovid-et-parfums-de-scandales/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:52:17Z",
-    "last_checked": "2026-09-30T00:53:23Z",
-    "spn2_job_id": "spn2-6962229ebe4987dcabbcbf6a77018a68374c98ec",
-    "status": "success"
-  },
   "https://techcafe.fr/stophateforprofit-macos-sarm/": {
     "attempts": 0,
     "first_seen": "2026-09-30T10:36:06Z",
@@ -20537,6 +20222,13 @@
     "spn2_job_id": "spn2-08ec5a404c4ecaf1bfda5a818ff9029c3bec3b8d",
     "status": "success"
   },
+  "https://techcafe.fr/tc55/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:45:30Z",
+    "last_checked": "2026-12-29T07:45:30Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://techcafe.fr/teamspeak-grandeur-et-decadence-dun-geant-aux-pieds-dargile/": {
     "attempts": 0,
     "first_seen": "2026-10-02T01:18:14Z",
@@ -20561,14 +20253,28 @@
   "https://techcafe.fr/tech-cafe-12-apple-watch-et-mobile-world-congress-2015/": {
     "attempts": 1,
     "first_seen": "2026-12-28T23:05:01Z",
-    "last_checked": "2026-12-28T23:05:01Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-29T07:03:00Z",
+    "spn2_job_id": "spn2-bef507a5234b2dbdd2ec9b8b5da103f62e362ef9",
+    "status": "success"
   },
   "https://techcafe.fr/tech-cafe-32/": {
     "attempts": 1,
     "first_seen": "2026-12-28T23:26:49Z",
-    "last_checked": "2026-12-28T23:26:49Z",
+    "last_checked": "2026-12-29T07:06:25Z",
+    "spn2_job_id": "spn2-913226f129ee60d1f740d4e1a7832fe3254fcbaf",
+    "status": "success"
+  },
+  "https://techcafe.fr/tech-cafe-49-sxsw-trop-super-pour-leur-propre-bien/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:07:21Z",
+    "last_checked": "2026-12-29T08:07:21Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://techcafe.fr/tech-cafe-54/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:45:56Z",
+    "last_checked": "2026-12-29T07:45:56Z",
     "spn2_job_id": null,
     "status": "error_retry"
   },
@@ -20598,20 +20304,6 @@
     "first_seen": "2026-10-02T19:24:15Z",
     "last_checked": "2026-10-02T19:25:05Z",
     "spn2_job_id": "spn2-a0dbb1050b2c1e0f90c6064cf46d4e5b00e48280",
-    "status": "success"
-  },
-  "https://techcafe.fr/tech-sante-1-homme-bionique-gafa-etats-gadget-au-sante/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:46:12Z",
-    "last_checked": "2026-09-30T01:46:45Z",
-    "spn2_job_id": "spn2-1fe309d6e2e29dfd41605174507d5c98563dbcc4",
-    "status": "success"
-  },
-  "https://techcafe.fr/tech-sante-2-bionic-man-docteur-ia-gafa-etats-tech-4-illness-gadget-au-sante/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:39:10Z",
-    "last_checked": "2026-09-30T01:40:07Z",
-    "spn2_job_id": "spn2-966949e60c9e29c16a2cd9a8dfc208855ea0d0cc",
     "status": "success"
   },
   "https://techcafe.fr/technapa-il-imprime-en-3d-un-terminator-taille-reelle/": {
@@ -20703,13 +20395,6 @@
     "first_seen": "2026-09-30T10:55:09Z",
     "last_checked": "2026-09-30T10:56:12Z",
     "spn2_job_id": "spn2-14a4b2ef70c7adaeb88178284a55d6fe0c6a5d25",
-    "status": "success"
-  },
-  "https://techcafe.fr/test-du-combo-touch-de-logitech-pour-ipad/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:53:31Z",
-    "last_checked": "2026-09-30T01:54:01Z",
-    "spn2_job_id": "spn2-63857c4198972260405a2348de7edac7f208d239",
     "status": "success"
   },
   "https://techcafe.fr/test-pure-pool-sur-nintendo-switch-le-realisme-au-bout-de-la-queue/": {
@@ -20843,13 +20528,6 @@
     "first_seen": "2026-10-02T22:58:03Z",
     "last_checked": "2026-10-03T05:32:01Z",
     "spn2_job_id": "spn2-666e7bb64aeaed8a8630b19de13c05edebfddb7d",
-    "status": "success"
-  },
-  "https://techcafe.fr/trump-en-guerre-avec-twitter/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:57:10Z",
-    "last_checked": "2026-09-30T01:57:42Z",
-    "spn2_job_id": "spn2-720057a40e4e38e98172c1bbd38bab0a77df71b7",
     "status": "success"
   },
   "https://techcafe.fr/tuto-ia-le-patch-daout-2024/": {
@@ -21139,13 +20817,6 @@
     "spn2_job_id": "spn2-4233c5ce6fc640b82438d9cbba8ad23145e22e69",
     "status": "success"
   },
-  "https://techcafe.fr/xbox-series-x-capteur-infrarouge-dans-iphone/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:31:17Z",
-    "last_checked": "2026-09-30T01:31:33Z",
-    "spn2_job_id": "spn2-86839adb668fa12f12ec2f16b351eba1c008f8a6",
-    "status": "success"
-  },
   "https://techcafe.fr/ya-comme-un-vent-de-protestation/": {
     "attempts": 0,
     "first_seen": "2026-09-30T23:39:18Z",
@@ -21159,6 +20830,27 @@
     "last_checked": "2026-09-30T19:33:42Z",
     "spn2_job_id": "spn2-0cbf6fca8605194006ffb0340417939e0967b0ba",
     "status": "success"
+  },
+  "https://www.apreslabiere.fr/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:44:19Z",
+    "last_checked": "2026-12-29T07:46:26Z",
+    "spn2_job_id": "spn2-327888c978153396c97477de7866e36d5f02f106",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/a-propos/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:39:26Z",
+    "last_checked": "2026-12-29T07:40:52Z",
+    "spn2_job_id": "spn2-be2c7aeb4633006c94b09b9bc976071ce68e8c02",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T06:55:10Z",
+    "last_checked": "2026-12-29T06:55:10Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.apreslabiere.fr/actualites/2015-07-29-jean-lou-on-part-pour-6-mois-et-finalement-on-revient-8-ans-plus-tard/": {
     "attempts": 0,
@@ -21174,6 +20866,83 @@
     "spn2_job_id": "spn2-0b9f2a510d7027534187ae67b7eff2d212dc6c9e",
     "status": "success"
   },
+  "https://www.apreslabiere.fr/actualites/2017-05-15-la-pub-feministe/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:36:32Z",
+    "last_checked": "2026-12-29T07:36:32Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-05-15-reinventer-les-organisations/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:37:08Z",
+    "last_checked": "2026-12-29T07:37:08Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-05-19-apres-la-conf-mouvementee/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:34:09Z",
+    "last_checked": "2026-12-29T07:35:41Z",
+    "spn2_job_id": "spn2-cd95ad55449cc5132649490bf4beccf055483407",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-05-22-peut-on-attendre-le-salut-de-la-science/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:13:08Z",
+    "last_checked": "2026-12-29T08:13:08Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-05-26-un-singe-producteur-de-balles-de-golf/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:28:15Z",
+    "last_checked": "2026-12-29T08:28:15Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-05-29-la-technique-rend-elle-libre/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:00:29Z",
+    "last_checked": "2026-12-29T08:04:20Z",
+    "spn2_job_id": "spn2-9ab4c1ad778dd66cd02c3d0adeeaac335f976375",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-06-02-j-ai-vomi-dans-mes-cornflakes/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:32:48Z",
+    "last_checked": "2026-12-29T07:33:14Z",
+    "spn2_job_id": "spn2-65bd7ef0ec1d371c7cefc85bf1d00881c1c39439",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-06-06-le-journal-boulette/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:13:16Z",
+    "last_checked": "2026-12-29T07:16:45Z",
+    "spn2_job_id": "spn2-8b9a8afb942f3d4269aa6f1b134efe5a141f25b9",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-06-09-mais-ca-s-fait-pas/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:30:24Z",
+    "last_checked": "2026-12-29T07:30:24Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-06-16-jamais-un-robot-ne-pourra-faire-ca/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:21:10Z",
+    "last_checked": "2026-12-29T08:22:25Z",
+    "spn2_job_id": "spn2-a7f8ff02bd380544919848e5275c5ecc690cc73f",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-06-19-quand-on-veux-expliquer-l-inexplicable-c-est-qu-on-s-apprete-a-excuser-l-inexcusable/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:17:10Z",
+    "last_checked": "2026-12-29T07:20:49Z",
+    "spn2_job_id": "spn2-b62191290905a800009b65d290c27fdd29db6680",
+    "status": "success"
+  },
   "https://www.apreslabiere.fr/actualites/2017-07-05-de-quoi-demain-sera-t-il-fait/": {
     "attempts": 1,
     "first_seen": "2026-09-30T10:25:23Z",
@@ -21181,11 +20950,39 @@
     "spn2_job_id": "spn2-592b416025688270c21578898df83f2d9e87e9dc",
     "status": "success"
   },
-  "https://www.apreslabiere.fr/actualites/2017-08-22-moi-gober-une-fake-news/": {
+  "https://www.apreslabiere.fr/actualites/2017-07-13-et-si-on-cree-des-ebolas-du-progres/": {
     "attempts": 0,
-    "first_seen": "2026-09-30T02:06:05Z",
-    "last_checked": "2026-09-30T02:06:22Z",
-    "spn2_job_id": "spn2-c69e3c7a5f1640a0de59ddd9c084a759d2b9b40a",
+    "first_seen": "2026-12-29T08:16:38Z",
+    "last_checked": "2026-12-29T08:20:45Z",
+    "spn2_job_id": "spn2-34642bac549e141fe934c45e0c188fe3be100345",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-08-04-la-cause-animale-ca-passe-forcement-par-l-assiette-vege-vegan/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:15:26Z",
+    "last_checked": "2026-12-29T08:16:35Z",
+    "spn2_job_id": "spn2-f033f6865b206e943cd04de5d42349e1021339d7",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-08-30-walk-and-soak-1/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:09:25Z",
+    "last_checked": "2026-12-29T08:10:04Z",
+    "spn2_job_id": "spn2-cc2ae657560cbec8adb55ac7e42a042304560ba2",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-09-08-c-est-la-rentree-keep-calm/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:27:05Z",
+    "last_checked": "2026-12-29T08:27:05Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-09-22-sommes-nous-seulement-des-marionnettes-libre-arbitre-1-3/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:23:08Z",
+    "last_checked": "2026-12-29T08:23:23Z",
+    "spn2_job_id": "spn2-4dd1f1810d0143f1381f235668cac4e69b0af1ce",
     "status": "success"
   },
   "https://www.apreslabiere.fr/actualites/2017-10-08-sommes-nous-plus-responsables-qu-un-crocodile-libre-arbitre-2-3/": {
@@ -21195,39 +20992,25 @@
     "spn2_job_id": "spn2-2a871277a1816daa4663516f616a8f9dbae3eae9",
     "status": "success"
   },
-  "https://www.apreslabiere.fr/actualites/2018-01-26-comment-lutter-contre-ce-temps-qui-toujours-plus-vite-nous-file-entre-les-doigts/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:42:24Z",
-    "last_checked": "2026-09-30T01:43:04Z",
-    "spn2_job_id": "spn2-762129f68b538e6b46b528f517c372dec8107e3b",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2018-02-09-pourquoi-toutes-les-educations-sont-elles-sexistes/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:00:10Z",
-    "last_checked": "2026-09-30T02:00:26Z",
-    "spn2_job_id": "spn2-331f1463d14ebbfee48ff6d0e83b94010dc78146",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2018-03-30-lequel-de-mes-deux-moi-devrais-je-ecouter-et-rendre-heureux/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:59:05Z",
-    "last_checked": "2026-09-30T01:59:16Z",
-    "spn2_job_id": "spn2-1bbe67a19771965ab3969f3e4372e44e38eb4c39",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2018-04-27-inne-et-acquis-l-ame-ne-serait-elle-qu-une-feuille-blanche/": {
+  "https://www.apreslabiere.fr/actualites/2017-10-27-t-es-beaucoup-trop-radical-tu-te-rends-pas-compte-la-societe-ca-se-change-pas-comme-ca/": {
     "attempts": 1,
-    "first_seen": "2026-09-30T01:50:14Z",
-    "last_checked": "2026-09-30T10:10:26Z",
-    "spn2_job_id": "spn2-21a052bc3e2bfd16da38693c09266f151d965871",
+    "first_seen": "2026-12-29T07:54:58Z",
+    "last_checked": "2026-12-29T07:54:58Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.apreslabiere.fr/actualites/2017-12-09-johnny-le-victor-hugo-des-temps-modernes/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:05:44Z",
+    "last_checked": "2026-12-29T08:09:23Z",
+    "spn2_job_id": "spn2-9cfc73433daf3f685d0ecd56477941f153367044",
     "status": "success"
   },
-  "https://www.apreslabiere.fr/actualites/2018-06-15-quels-sont-les-vrais-super-pouvoirs-de-nos-cultures/": {
+  "https://www.apreslabiere.fr/actualites/2017-12-25-comment-ressentir-sa-propre-insignifiance-peut-il-liberer/": {
     "attempts": 0,
-    "first_seen": "2026-09-30T02:08:22Z",
-    "last_checked": "2026-09-30T02:08:38Z",
-    "spn2_job_id": "spn2-e0d455035c7557d4de527a606efd0944af0399ed",
+    "first_seen": "2026-12-29T07:51:23Z",
+    "last_checked": "2026-12-29T07:51:38Z",
+    "spn2_job_id": "spn2-520edce26f7f4e5f82e82a95311fb7687f3a537c",
     "status": "success"
   },
   "https://www.apreslabiere.fr/actualites/2018-10-08-se-changer-ou-bien-changer-le-monde/": {
@@ -21244,228 +21027,25 @@
     "spn2_job_id": "spn2-824b23a5e797cb8010f6483c59614328b46e6206",
     "status": "success"
   },
-  "https://www.apreslabiere.fr/actualites/2019-12-09-existe-t-il-un-reel-avantage-a-savoir-que-tout-peut-s-effondrer/": {
+  "https://www.apreslabiere.fr/actualites/2019-07-25-greta-thunberg-un-des-chainons-manquants-entre-homo-sapiens-et-homo-conscientus/": {
     "attempts": 0,
-    "first_seen": "2026-09-30T01:46:13Z",
-    "last_checked": "2026-09-30T01:46:29Z",
-    "spn2_job_id": "spn2-c5c0f8f0d7cfdd960e569d1467045736adf37807",
+    "first_seen": "2026-12-29T07:49:08Z",
+    "last_checked": "2026-12-29T07:50:11Z",
+    "spn2_job_id": "spn2-ca8d6048e6515d88a511ea6d08a90a70a53d250a",
     "status": "success"
   },
-  "https://www.apreslabiere.fr/actualites/2020-01-06-la-troisieme-guerre-mondiale-a-effectivement-commence-mais-elle-ne-date-pas-d-il-y-a-5-jours/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:47:02Z",
-    "last_checked": "2026-09-30T01:47:18Z",
-    "spn2_job_id": "spn2-9acd1ec6deccba54f6e8e4d2f5c3824e36164947",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-01-28-3-differences-entre-hier-et-aujourd-hui-quant-a-la-captation-de-notre-attention/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:14:00Z",
-    "last_checked": "2026-09-30T01:15:01Z",
-    "spn2_job_id": "spn2-83489aca6e7584aa350231e6f1ac5a8cd4a7471b",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-02-18-nommons-l-ennemi/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:01:08Z",
-    "last_checked": "2026-09-30T01:02:36Z",
-    "spn2_job_id": "spn2-76887d21ac8337e347f101946b4aa3d50272ac52",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-03-10-le-corona-une-opportunite/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:24:07Z",
-    "last_checked": "2026-09-30T01:24:23Z",
-    "spn2_job_id": "spn2-0139d73846299ddbf416d4cad02a827ab05d0bf4",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-03-16-vivre-a-distance-tout-en-restant-proches/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:55:10Z",
-    "last_checked": "2026-09-30T01:55:27Z",
-    "spn2_job_id": "spn2-70d57fde25a86c9847f3d698393afd1bfd96461f",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-03-24-7-jours-dans-une-bulle/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:27:24Z",
-    "last_checked": "2026-09-30T01:27:41Z",
-    "spn2_job_id": "spn2-72e02eb9f9230bac43e2b0115ffd102cff3515b1",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-04-03-blaspheme-climat-et-corona/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:04:05Z",
-    "last_checked": "2026-09-30T01:04:29Z",
-    "spn2_job_id": "spn2-c9ae32fa99c4e84f496166f9fc111a91459ddb12",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-04-10-que-faire-de-notre-energie-quand-notre-societe-est-dans-la-merde-jusqu-au-cou-coroniceberg/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:07:12Z",
-    "last_checked": "2026-09-30T02:07:28Z",
-    "spn2_job_id": "spn2-d04b8ea08ebcb30379f8e732d706fc9c36dbbcd4",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-04-26-personne-n-est-raciste/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:28:25Z",
-    "last_checked": "2026-09-30T01:28:41Z",
-    "spn2_job_id": "spn2-8ad5bc90cdb688e5f3f0d5603a684e5335bed4a9",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-05-11-et-maintenant-les-continuologues-1-4/": {
+  "https://www.apreslabiere.fr/actualites/2019-09-20-lettre-a-ces-parents-que-nos-choix-deroutent/": {
     "attempts": 1,
-    "first_seen": "2026-09-30T00:56:10Z",
-    "last_checked": "2026-09-30T09:56:31Z",
-    "spn2_job_id": "spn2-2373f9a8852495f5c2d038c9f64e8b823ebce934",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-05-16-et-maintenant-il-faut-vaincre-notre-incapacite-a-faire-des-choix-2-4/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:31:18Z",
-    "last_checked": "2026-09-30T01:31:33Z",
-    "spn2_job_id": "spn2-bf7707bd98738c2431090329f1106333487de593",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-05-17-et-maintenant-l-adaptation-qui-vient-3-4/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:48:15Z",
-    "last_checked": "2026-09-30T00:48:37Z",
-    "spn2_job_id": "spn2-b7a755aa791a9c70d554c828611a9acc03b26dd0",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-05-18-et-maintenant-4-piliers-pour-un-monde-desirable-dans-une-societe-en-declin-4-4/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:30:16Z",
-    "last_checked": "2026-09-30T00:30:32Z",
-    "spn2_job_id": "spn2-eb09869349094ed5969761020929e766b34dd88e",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-06-26-post-verite-attachez-vous-elle-decolle-alors-qu-on-s-effondre-1-5/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:15:02Z",
-    "last_checked": "2026-09-30T01:16:10Z",
-    "spn2_job_id": "spn2-cc83fc53feb04b1c1fed1bc8126eb701765eea17",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-07-08-post-verite-croire-en-des-histoires-ce-n-est-ni-nouveau-ni-inutile-2-5/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:41:07Z",
-    "last_checked": "2026-09-30T01:41:23Z",
-    "spn2_job_id": "spn2-0226f87c9d927c1afb26db0db83385d0fda1a13d",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-07-23-post-verite-la-science-est-elle-encore-dans-le-vrai-3-5/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:38:26Z",
-    "last_checked": "2026-09-30T10:03:27Z",
-    "spn2_job_id": "spn2-f904a362be738a215d46d2e5391e23b0a89b6945",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-08-06-post-verite-qu-est-ce-qui-augmente-le-r-t-de-l-irrationnel-4-5/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:45:20Z",
-    "last_checked": "2026-09-30T01:45:37Z",
-    "spn2_job_id": "spn2-86b66cca85c7d87dfd307300329c99fed005611c",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-08-29-post-verite-contre-l-obscurantisme-qui-vient-une-verite-plus-inclusive-5-5/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:02:30Z",
-    "last_checked": "2026-09-30T02:03:08Z",
-    "spn2_job_id": "spn2-4b737cef94fe725016d2b0c8127858244ddbb6a8",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-10-03-est-il-possible-de-critiquer-la-technique-sans-se-transformer-instantanement-en-amish/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:04:09Z",
-    "last_checked": "2026-09-30T02:05:17Z",
-    "spn2_job_id": "spn2-cc4a2209026571511fe71fc449f77ad05d9bc348",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-11-11-esprit-d-aventure-et-monde-d-apres-cooperer-joyeusement-sans-effusion-2-2/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:09:15Z",
-    "last_checked": "2026-09-30T01:10:14Z",
-    "spn2_job_id": "spn2-106b15397578eafec202e29a7694876e79837881",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2020-12-10-existe-t-il-des-raisons-rationnelles-d-etre-optimiste-en-2020/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:51:23Z",
-    "last_checked": "2026-09-30T01:51:38Z",
-    "spn2_job_id": "spn2-ae151b13e97d5ffc300f59dc934916ad421dea45",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2021-02-05-homo-sapiens-une-espece-legerement-tracassee-1-3/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:17:29Z",
-    "last_checked": "2026-09-30T01:17:45Z",
-    "spn2_job_id": "spn2-2b7a2c0cd5f7b8568e8a7aa095ffc9d7a63e07de",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2021-03-05-des-systemes-de-valeurs-qui-refletent-notre-environnement-et-nos-histoires-tracassees-2-3/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:40:06Z",
-    "last_checked": "2026-09-30T10:07:11Z",
-    "spn2_job_id": "spn2-cae1a5fa979b378d5839c965fe28c8549656a4f0",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2021-04-23-qu-est-ce-qui-emergera-du-chaos-climatique-mondialisme-ou-communalisme/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:36:10Z",
-    "last_checked": "2026-09-30T01:36:26Z",
-    "spn2_job_id": "spn2-81937745956c24a707b8b83712d9e26c05b5f6cf",
-    "status": "success"
+    "first_seen": "2026-12-29T07:58:39Z",
+    "last_checked": "2026-12-29T07:58:39Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.apreslabiere.fr/actualites/2021-06-03-un-autre-web-1-3-les-reseaux-sociaux-poison-ou-medicament/": {
     "attempts": 0,
     "first_seen": "2026-09-30T10:23:06Z",
     "last_checked": "2026-09-30T10:24:27Z",
     "spn2_job_id": "spn2-5c09a30de244546afd9319ba9652dafe97a43366",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2021-07-09-un-autre-web-2-3-les-3-obstacles-a-la-desenclosure-numerique-du-web/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:10:15Z",
-    "last_checked": "2026-09-30T01:11:02Z",
-    "spn2_job_id": "spn2-663abafb164b8b2e0502cf7184c9a77a469db949",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2021-07-30-un-autre-web-3-3-comment-construire-le-web-pour-sauver-le-climat/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:22:03Z",
-    "last_checked": "2026-09-30T01:22:23Z",
-    "spn2_job_id": "spn2-91573913a711905b2a3de24f98c2db771b253c68",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2021-08-14-le-vaccin-quand-tout-le-monde-devient-expert-qui-croire/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:25:07Z",
-    "last_checked": "2026-09-30T01:25:23Z",
-    "spn2_job_id": "spn2-2456789ccdebd4ca96c4fe9cbcffa4cbf303ba35",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2022-02-07-excusez-les-balkany-les-pauvres-ils-sont-riches/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:53:07Z",
-    "last_checked": "2026-09-30T00:53:23Z",
-    "spn2_job_id": "spn2-b1d23b1504793743861f53efaaed72acffacbb83",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2022-03-29-comment-10-000-ans-de-guerre-ont-fait-de-nous-les-meilleurs-cooperateurs-de-la-planete/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:05:06Z",
-    "last_checked": "2026-09-30T01:05:22Z",
-    "spn2_job_id": "spn2-32d410c06184776ca8fd87fc46abda840a1a85f3",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2022-05-19-quelles-armes-contre-la-propagande-de-guerre-a-l-heure-de-l-economie-de-l-attention/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:34:03Z",
-    "last_checked": "2026-09-30T01:34:20Z",
-    "spn2_job_id": "spn2-d8e170f5a9d3ba971b2ab23eeef442fc17ad41e6",
     "status": "success"
   },
   "https://www.apreslabiere.fr/actualites/2022-07-04-les-algorithmes-de-recommandation-biais-cognitifs-de-l-humanite/": {
@@ -21475,34 +21055,6 @@
     "spn2_job_id": "spn2-54c62e692121a20f6d1ff615c2800c1f172e9af6",
     "status": "success"
   },
-  "https://www.apreslabiere.fr/actualites/2022-09-23-comment-fait-youtube-pour-nous-connaitre-mieux-que-nous-memes/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:30:10Z",
-    "last_checked": "2026-09-30T01:30:35Z",
-    "spn2_job_id": "spn2-2310aace5997a8639babc71d9e681d0ce8adc6c8",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2022-11-06-et-tiktok-reinventa-la-capitalisme/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:35:09Z",
-    "last_checked": "2026-09-30T01:36:07Z",
-    "spn2_job_id": "spn2-ecc46e4b80ed6dc2e264f8ea5fe99618abc694af",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2022-12-05-un-tournesol-peut-il-sauver-le-climat/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:57:10Z",
-    "last_checked": "2026-09-30T01:57:42Z",
-    "spn2_job_id": "spn2-3a77cd3157a08f32bb8cbe1abc5606de78234a23",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2023-02-16-la-guerre-cognitive-ou-comment-gagner-sans-meme-livrer-bataille-1-2/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:37:19Z",
-    "last_checked": "2026-09-30T01:37:34Z",
-    "spn2_job_id": "spn2-e68bc65a28f1880a7488cb21ec048a96bd4f807b",
-    "status": "success"
-  },
   "https://www.apreslabiere.fr/actualites/2023-02-16-la-guerre-cognitive-quand-notre-attention-se-retourne-contre-nous-2-2/": {
     "attempts": 1,
     "first_seen": "2026-09-30T10:36:06Z",
@@ -21510,19 +21062,12 @@
     "spn2_job_id": "spn2-8273e9b8249188ee40ea67cdd6823328537378ed",
     "status": "success"
   },
-  "https://www.apreslabiere.fr/actualites/2023-05-01-de-la-charrue-a-google-le-cote-obscur-de-la-tech-moloch-1-6/": {
+  "https://www.apreslabiere.fr/actualites/2024-09-22-notre-boussole-dans-la-tempete/": {
     "attempts": 1,
-    "first_seen": "2026-09-30T01:44:05Z",
-    "last_checked": "2026-09-30T10:09:10Z",
-    "spn2_job_id": "spn2-56b036940c3a9e7b81bd016e18346997f50bfcda",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2025-09-29-liker-n-est-pas-voter-4-piliers-pour-un-numerique-vraiment-democratique/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:48:11Z",
-    "last_checked": "2026-09-30T01:48:42Z",
-    "spn2_job_id": "spn2-b0ede5dd72cf0324ed1946157530a5a877922763",
-    "status": "success"
+    "first_seen": "2026-12-29T08:29:58Z",
+    "last_checked": "2026-12-29T08:29:58Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.apreslabiere.fr/actualites/2026-01-20-tiktok-nest-pas-matlab-le-profilage-algorithmique-n-est-ni-de-l-education-ni-de-l-emancipation-8b82a/": {
     "attempts": 0,
@@ -21531,88 +21076,11 @@
     "spn2_job_id": null,
     "status": "already_archived"
   },
-  "https://www.apreslabiere.fr/actualites/2026-03-26-numerique-ethique-en-entreprise-levier-de-changement-ou-concert-de-pipeau-1/": {
+  "https://www.apreslabiere.fr/actualites/2026-03-19-remontee-dans-le-temps-amishienne/": {
     "attempts": 0,
-    "first_seen": "2026-09-30T02:01:10Z",
-    "last_checked": "2026-09-30T02:02:14Z",
-    "spn2_job_id": "spn2-5e52be010c44bd7b1fcaad6c4023fe16414b6754",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-03-31-science4all-mourant-algorithme-ou-a-un-desinteret-du-public/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:46:07Z",
-    "last_checked": "2026-09-30T00:46:23Z",
-    "spn2_job_id": "spn2-c760aebbe84eee166dca0c4aae75402fcaa1ce69",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-04-01-la-bataille-des-flux-comment-linformation-structure-nos-esprits-et-nos-societes/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:32:20Z",
-    "last_checked": "2026-09-30T00:33:09Z",
-    "spn2_job_id": "spn2-5d5eb8f5c4a6d05af57eaf33b264b207a7531dfd",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-04-07-du-moteur-de-recherche-au-chatbot-comment-on-a-appris-a-etre-aveugles/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:43:22Z",
-    "last_checked": "2026-09-30T00:44:11Z",
-    "spn2_job_id": "spn2-d05e83d707dac59afb482d51e1e545e97f91f97b",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-04-09-laveuglement-technocritique-ou-pourquoi-ca-ne-dit-pas-le-vrai-nest-pas-une-reponse-suffisante/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:59:07Z",
-    "last_checked": "2026-09-30T00:59:20Z",
-    "spn2_job_id": "spn2-55eba250695ddf6066433a75111dd0b7d1ff953e",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-04-14-detruire-est-a-la-portee-de-tous-les-individus-quand-la-construction-est-une-oeuvre-necessairement-c/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:20:14Z",
-    "last_checked": "2026-09-30T01:20:29Z",
-    "spn2_job_id": "spn2-0dc6f3923269f810ed1184aa5a61a2c26fcb7f86",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-04-21-le-grand-x-ode-numerique-pourquoi-le-moment-est-enfin-venu/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:34:20Z",
-    "last_checked": "2026-09-30T00:35:16Z",
-    "spn2_job_id": "spn2-bd41e3432159e6d11a64273cd62c2409b5b7f23a",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-04-28-bollore-est-une-chance-pour-la-france/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:37:00Z",
-    "last_checked": "2026-09-30T00:38:17Z",
-    "spn2_job_id": "spn2-301dafe059878ea5bea304661c4a572d18166c86",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-04-30-les-pdg-de-la-tech-ne-comptent-pas/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:39:16Z",
-    "last_checked": "2026-09-30T00:40:13Z",
-    "spn2_job_id": "spn2-edd10d5e475d8010879e55868e2e91ba25ad900b",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-05-01-conversation-sismique/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:32:17Z",
-    "last_checked": "2026-09-30T01:33:04Z",
-    "spn2_job_id": "spn2-34bcfce87754f592e6d105e1036f78ce641f0d70",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-05-22-la-tiktokification-comment-les-algorithmes-nous-ont-appris-a-ne-plus-choisir/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T00:41:20Z",
-    "last_checked": "2026-09-30T09:45:35Z",
-    "spn2_job_id": "spn2-04c12583fe9bc8f368f78060f4a7bab7201c9478",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/2026-06-15-la-presomption-de-non-conformite/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T00:54:20Z",
-    "last_checked": "2026-09-30T09:55:02Z",
-    "spn2_job_id": "spn2-d20ac36d870f05748d9d7eb75aeb0ec29afa8c66",
+    "first_seen": "2026-12-29T08:14:18Z",
+    "last_checked": "2026-12-29T08:14:43Z",
+    "spn2_job_id": "spn2-de8bce6e538027916ef00e678bd19ec2a1f146bc",
     "status": "success"
   },
   "https://www.apreslabiere.fr/actualites/2026-12-10-trancher-les-debats-pas-les-liens/": {
@@ -21643,20 +21111,6 @@
     "spn2_job_id": "spn2-d8e626b6ee53c03bed7561a727fecefb7137a229",
     "status": "success"
   },
-  "https://www.apreslabiere.fr/actualites/breves/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:19:09Z",
-    "last_checked": "2026-09-30T01:20:13Z",
-    "spn2_job_id": "spn2-a97a89e5bf8cba8f5ccef68a6c93ec6d85cf71cf",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/ecologie/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:56:01Z",
-    "last_checked": "2026-09-30T01:56:10Z",
-    "spn2_job_id": "spn2-253ad11b335ca5871170537f3f24560b1a031af4",
-    "status": "success"
-  },
   "https://www.apreslabiere.fr/actualites/medias-et-numerique/": {
     "attempts": 0,
     "first_seen": "2026-09-30T10:33:09Z",
@@ -21683,13 +21137,6 @@
     "first_seen": "2026-09-30T10:26:23Z",
     "last_checked": "2026-09-30T10:26:39Z",
     "spn2_job_id": "spn2-a6d6b26f9e2b3e5197c9414e7eae8f6b0362516f",
-    "status": "success"
-  },
-  "https://www.apreslabiere.fr/actualites/vie/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:52:22Z",
-    "last_checked": "2026-09-30T01:54:01Z",
-    "spn2_job_id": "spn2-315707d9dd4bdbec06b828cdf0a90c60fcce9326",
     "status": "success"
   },
   "https://www.apreslabiere.fr/administrators/": {
@@ -21734,11 +21181,32 @@
     "spn2_job_id": "spn2-a836ddd35bf0b5fc71c972142cd9950cfaa0c22f",
     "status": "success"
   },
+  "https://www.apreslabiere.fr/mentions-legales/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:10:04Z",
+    "last_checked": "2026-12-29T07:11:50Z",
+    "spn2_job_id": "spn2-17f6f43e6053a7dbbb5806b6a67267e43fddc719",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/organisations/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:02:57Z",
+    "last_checked": "2026-12-29T07:03:59Z",
+    "spn2_job_id": "spn2-6d68d62de6f58e02339d7653cc19c293f6d8561c",
+    "status": "success"
+  },
   "https://www.apreslabiere.fr/organizations_categories/": {
     "attempts": 0,
     "first_seen": "2026-09-30T10:48:11Z",
     "last_checked": "2026-09-30T10:48:28Z",
     "spn2_job_id": "spn2-eb24a3e0938683a97cddc17850190b6ace39224e",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/pages/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:41:16Z",
+    "last_checked": "2026-12-29T07:43:03Z",
+    "spn2_job_id": "spn2-ec8e91ce9b93316ff3be4dd0bf976a449af7a7f1",
     "status": "success"
   },
   "https://www.apreslabiere.fr/pages_categories/": {
@@ -21748,11 +21216,39 @@
     "spn2_job_id": "spn2-f1277324849d1e30184a101eba47d12b0cfefbc3",
     "status": "success"
   },
+  "https://www.apreslabiere.fr/personnes/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:00:13Z",
+    "last_checked": "2026-12-29T07:00:13Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.apreslabiere.fr/personnes/jean-lou-fourquet/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:28:09Z",
+    "last_checked": "2026-12-29T07:29:15Z",
+    "spn2_job_id": "spn2-3691e1150337591c05e3e6459497d7012499b497",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/personnes/jean-lou-fourquet/actualites/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:22:24Z",
+    "last_checked": "2026-12-29T07:27:30Z",
+    "spn2_job_id": "spn2-65a85eb84af98953fd366b8993aa8ad851a098ac",
+    "status": "success"
+  },
   "https://www.apreslabiere.fr/persons_categories/": {
     "attempts": 0,
     "first_seen": "2026-09-30T10:51:02Z",
     "last_checked": "2026-09-30T10:51:18Z",
     "spn2_job_id": "spn2-c1e2bbfea65e14d51233d66991de9693f13c114e",
+    "status": "success"
+  },
+  "https://www.apreslabiere.fr/plan-du-site/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:05:24Z",
+    "last_checked": "2026-12-29T07:06:25Z",
+    "spn2_job_id": "spn2-49efb98460a40e0c42f624459681b9c2fbc3a556",
     "status": "success"
   },
   "https://www.apreslabiere.fr/posts_categories/": {
@@ -22236,6 +21732,13 @@
     "first_seen": "2026-11-23T12:32:14Z",
     "last_checked": "2026-11-23T12:32:32Z",
     "spn2_job_id": "spn2-b4331555d7322b7d10b994e220445acf5da9986b",
+    "status": "success"
+  },
+  "https://www.heidi.news/explorations/annemasse-j-irai-chercher-ton-ame/je-suis-un-vaillant-je-vais-pas-lacher-mike-echoue-d-annemasse-aux-mille-vies": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T06:52:13Z",
+    "last_checked": "2026-12-29T06:52:40Z",
+    "spn2_job_id": "spn2-c74640aa9dff883b0fd1d030b0dc75aa97f03ff0",
     "status": "success"
   },
   "https://www.heidi.news/explorations/annemasse-j-irai-chercher-ton-ame/la-disparition-ou-le-jour-ou-les-frontaliers-de-geneve-ne-se-sont-pas-leves": {
@@ -22798,13 +22301,6 @@
     "spn2_job_id": "spn2-5633cb1c79be19d1095f9cd158b9fe5ef14dbd2a",
     "status": "success"
   },
-  "https://www.le-courrier.ch/%e2%80%89completement-marteau%e2%80%89/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:45:11Z",
-    "last_checked": "2026-09-30T00:46:01Z",
-    "spn2_job_id": "spn2-845aba5b05463969dbecbfbe6bffdcb053479403",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/%e2%80%89contradict%e2%80%89-militer-en-rappant/": {
     "attempts": 0,
     "first_seen": "2026-10-09T12:09:12Z",
@@ -22887,13 +22383,6 @@
     "first_seen": "2026-10-08T20:23:08Z",
     "last_checked": "2026-10-08T20:24:15Z",
     "spn2_job_id": "spn2-c5da900b94cae6c6375f58d4e6f371abfc46274b",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/%e2%80%89le-ciel-attendra%e2%80%89/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:38:17Z",
-    "last_checked": "2026-09-30T00:39:05Z",
-    "spn2_job_id": "spn2-5aaf76be941019e5b91538d337b45272e4f8d660",
     "status": "success"
   },
   "https://www.le-courrier.ch/%e2%80%89le-jeu-de-la-dame-the-queens-gambit%e2%80%89/": {
@@ -23323,13 +22812,6 @@
     "spn2_job_id": "spn2-7093de6323357c4b39fea1fea24cec4f6e7debcc",
     "status": "success"
   },
-  "https://www.le-courrier.ch/18e-tir-villageois/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:30:20Z",
-    "last_checked": "2026-09-30T01:31:17Z",
-    "spn2_job_id": "spn2-7d9d78f929def84d8c4529f27ee8eade9d508fde",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/19e-edition-au-rythme-de-la-vigne-la-floraison/": {
     "attempts": 0,
     "first_seen": "2026-10-11T14:31:11Z",
@@ -23687,13 +23169,6 @@
     "spn2_job_id": "spn2-58918430dfc4b5488bfcc0e1a40111ae1eac0400",
     "status": "success"
   },
-  "https://www.le-courrier.ch/5-ans-deja-a-moudon/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:14:06Z",
-    "last_checked": "2026-09-30T01:15:01Z",
-    "spn2_job_id": "spn2-326cef5f24a6e3da00d3482760431492b28726c3",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/50-ans%e2%80%89-a-mezieres/": {
     "attempts": 0,
     "first_seen": "2026-09-30T23:30:08Z",
@@ -23897,13 +23372,6 @@
     "spn2_job_id": "spn2-3a086526e934d699511e84fa0ed3624aaaeb4ad3",
     "status": "success"
   },
-  "https://www.le-courrier.ch/90-ans-ca-se-fete-solennellement%e2%80%89/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:18:05Z",
-    "last_checked": "2026-09-30T01:19:09Z",
-    "spn2_job_id": "spn2-25300a36022a28ec2521f7d58378b65d017be75e",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/90-ans-danais-chollet/": {
     "attempts": 0,
     "first_seen": "2026-10-04T01:07:37Z",
@@ -23970,9 +23438,9 @@
   "https://www.le-courrier.ch/95-ou-98%e2%80%89-ordinaire-ou-super%e2%80%89/": {
     "attempts": 1,
     "first_seen": "2026-12-28T23:00:03Z",
-    "last_checked": "2026-12-28T23:00:03Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-29T06:57:40Z",
+    "spn2_job_id": "spn2-b8d89e82f74cb40ee92f7a8701815ab166096299",
+    "status": "success"
   },
   "https://www.le-courrier.ch/9e-panathlon-familiy-games-a-vidy-tout-nest-pas-perdu%e2%80%89/": {
     "attempts": 0,
@@ -24070,6 +23538,13 @@
     "first_seen": "2026-09-30T10:12:13Z",
     "last_checked": "2026-09-30T10:12:29Z",
     "spn2_job_id": "spn2-ca814aa9e09f746b4afe1ab99d35f98195a342cf",
+    "status": "success"
+  },
+  "https://www.le-courrier.ch/a-la-%e2%80%89botte-de-foin%e2%80%89-les-petits-animaux-attendent-vos-calins/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:15:27Z",
+    "last_checked": "2026-12-29T08:16:01Z",
+    "spn2_job_id": "spn2-4e4086f663d163df7496058cbf2bbd2458a007b1",
     "status": "success"
   },
   "https://www.le-courrier.ch/a-la-chorale-de-puidoux-il-ny-a-jamais-de-demi-mesure/": {
@@ -25164,13 +24639,6 @@
     "spn2_job_id": null,
     "status": "already_archived"
   },
-  "https://www.le-courrier.ch/abondance-de-courges-pour-vos-mets-dautomne/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:43:03Z",
-    "last_checked": "2026-09-30T01:44:21Z",
-    "spn2_job_id": "spn2-c04ec09ebde5de682e2afdcb2b863e5fa23d7992",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/abstractions-plurielles-des-annees-1950-1980/": {
     "attempts": 0,
     "first_seen": "2026-10-17T05:53:06Z",
@@ -25372,6 +24840,13 @@
     "first_seen": "2026-09-30T23:32:02Z",
     "last_checked": "2026-09-30T23:32:19Z",
     "spn2_job_id": "spn2-ec730fd20eecaffc38935c8054f09353e1d69ee1",
+    "status": "success"
+  },
+  "https://www.le-courrier.ch/adrien-pittet-domine-a-nouveau-a-dijon%e2%80%89-deux-victoires/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:50:11Z",
+    "last_checked": "2026-12-29T07:51:38Z",
+    "spn2_job_id": "spn2-84fb35c4b4f9f3e2a7889779ef2737e076287e82",
     "status": "success"
   },
   "https://www.le-courrier.ch/affluence-de-realisateurs-au-cinema-doron/": {
@@ -25820,13 +25295,6 @@
     "first_seen": "2026-10-12T12:25:37Z",
     "last_checked": "2026-10-12T12:26:33Z",
     "spn2_job_id": "spn2-51713cd62cb0fb4e354707d312718e8fc4ebc8ee",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/aparte/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:32:03Z",
-    "last_checked": "2026-09-30T09:49:06Z",
-    "spn2_job_id": "spn2-08168187b7803084a7e4fca26f364f35a5961f0b",
     "status": "success"
   },
   "https://www.le-courrier.ch/ape-oron-palezieux-2020/": {
@@ -28195,13 +27663,6 @@
     "spn2_job_id": "spn2-37117b8b8e753acced1ec6a3d2f54e1373d1b0f8",
     "status": "success"
   },
-  "https://www.le-courrier.ch/au-coeur-dune-formidable-evolution/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:53:23Z",
-    "last_checked": "2026-09-30T00:54:18Z",
-    "spn2_job_id": "spn2-9d45cd237a6e8612ee20d0fc1bbdf0700b5d4582",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/au-comptoir-doron-lapero-fete-son-dixieme-anniversaire-avec-son-bar-a-sirops/": {
     "attempts": 0,
     "first_seen": "2026-10-06T21:56:31Z",
@@ -28228,13 +27689,6 @@
     "first_seen": "2026-10-04T01:14:04Z",
     "last_checked": "2026-10-04T01:15:05Z",
     "spn2_job_id": "spn2-2a7dd85bbcc36b037ebbea6c922cec166684c57d",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/au-lac-de-bret-les-oiseaux-etaient-au-rendez-vous/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:11:18Z",
-    "last_checked": "2026-09-30T01:12:09Z",
-    "spn2_job_id": "spn2-5bf4e429213fb2e5501605c4519d4acc1e5f0fda",
     "status": "success"
   },
   "https://www.le-courrier.ch/au-quotidien/": {
@@ -28621,6 +28075,13 @@
     "last_checked": "2026-10-18T05:16:43Z",
     "spn2_job_id": "spn2-51e2efae3d7d5644ae307204951d759ced08e8ad",
     "status": "success"
+  },
+  "https://www.le-courrier.ch/balade-gourmande/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:17:44Z",
+    "last_checked": "2026-12-29T08:17:44Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.le-courrier.ch/balade-historique/": {
     "attempts": 0,
@@ -29671,6 +29132,13 @@
     "last_checked": "2026-10-01T14:23:39Z",
     "spn2_job_id": "spn2-4c02db285e622372838eb6b128ad47488a405567",
     "status": "success"
+  },
+  "https://www.le-courrier.ch/bon-anniversaire-madame-rogivue-et-bonne-sante/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:26:56Z",
+    "last_checked": "2026-12-29T07:26:56Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.le-courrier.ch/bon-anniversaire-romeo-contiero%e2%80%89/": {
     "attempts": 0,
@@ -30883,6 +30351,13 @@
     "spn2_job_id": "spn2-4f60b1edc9b8ce700d9bda566ec88830effd79d1",
     "status": "success"
   },
+  "https://www.le-courrier.ch/bravo-a-david-bischof-pour-la-brillante-reussite-de-son-cfc-de-ferblantier/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:40:36Z",
+    "last_checked": "2026-12-29T07:41:11Z",
+    "spn2_job_id": "spn2-d6b9b577b0f19531f1e1802d411a24b892f93787",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/bravo-aux-sittelles-en-deplacement-a-prilly/": {
     "attempts": 0,
     "first_seen": "2026-10-07T01:20:09Z",
@@ -31695,13 +31170,6 @@
     "spn2_job_id": "spn2-e684680e2dbcd8f4c6114ad52b98238b59d8121b",
     "status": "success"
   },
-  "https://www.le-courrier.ch/briser-la-glace-julien-blanc-gras-editions-paulsen/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:53:14Z",
-    "last_checked": "2026-09-30T01:53:31Z",
-    "spn2_job_id": "spn2-f2c808d29f4172ef187e128417e8555ddb6de1a5",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/broomball-le-bbc-vignoble-sest-offert-sa-premiere-coupe-suisse-de-broomball/": {
     "attempts": 0,
     "first_seen": "2026-10-15T22:54:04Z",
@@ -31924,13 +31392,6 @@
     "first_seen": "2026-10-10T01:33:19Z",
     "last_checked": "2026-10-10T01:33:35Z",
     "spn2_job_id": "spn2-6e1234114fc224e333d698b0e5e6076f6177b856",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/california-dream-a-la-route-66/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:03:12Z",
-    "last_checked": "2026-09-30T01:04:06Z",
-    "spn2_job_id": "spn2-2df25ccfd9b862a73202ab1d0eb9f851dfe45c8b",
     "status": "success"
   },
   "https://www.le-courrier.ch/california-dream-made-in-forel-lavaux/": {
@@ -33646,13 +33107,6 @@
     "first_seen": "2026-10-08T02:38:10Z",
     "last_checked": "2026-10-08T02:38:26Z",
     "spn2_job_id": "spn2-341ceafe0780f3836a66d785057c0632064806f7",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/champion-vaudois-au-match-couche-300m-cat-d/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:05:01Z",
-    "last_checked": "2026-09-30T02:05:17Z",
-    "spn2_job_id": "spn2-2a73e0456e788bbc0e0eae369b4cff27c3ad2955",
     "status": "success"
   },
   "https://www.le-courrier.ch/championnat-de-lutte-suisse/": {
@@ -37505,6 +36959,13 @@
     "spn2_job_id": "spn2-2bda4cc504ef3e84c70ebd05c7501f2a943133ae",
     "status": "success"
   },
+  "https://www.le-courrier.ch/completement-marteau/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:28:16Z",
+    "last_checked": "2026-12-29T08:28:33Z",
+    "spn2_job_id": "spn2-a26a27b3377dd18d5b00b08e4ab92dcfb305b7dc",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/comptes-et-gestion-acceptes-a-lunanimite/": {
     "attempts": 0,
     "first_seen": "2026-10-16T12:05:01Z",
@@ -37622,6 +37083,13 @@
     "first_seen": "2026-10-08T11:09:13Z",
     "last_checked": "2026-10-08T11:10:17Z",
     "spn2_job_id": "spn2-f9f70d3c803d31361a920046d930fff3248201fd",
+    "status": "success"
+  },
+  "https://www.le-courrier.ch/concert-au-temple-de-lutry-le-20-aout/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:16:25Z",
+    "last_checked": "2026-12-29T07:16:45Z",
+    "spn2_job_id": "spn2-de8f1bc73bd9ffb96bd80c50f2c02cb53abd22df",
     "status": "success"
   },
   "https://www.le-courrier.ch/concert-classique-de-lorchestre-chamber-sinfo-romandie/": {
@@ -40602,9 +40070,9 @@
   "https://www.le-courrier.ch/deficit-de-fonctionnement-mais-equilibre-atteint-pour-ferlens/": {
     "attempts": 1,
     "first_seen": "2026-12-28T22:33:34Z",
-    "last_checked": "2026-12-28T22:33:34Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-29T06:52:40Z",
+    "spn2_job_id": "spn2-93f031e6008c11ec0bbbf51396cf6dcc4600dae1",
+    "status": "success"
   },
   "https://www.le-courrier.ch/defis-forestiers-face-aux-effets-dune-meteo-capricieuse/": {
     "attempts": 0,
@@ -40835,13 +40303,6 @@
     "first_seen": "2026-10-03T17:21:17Z",
     "last_checked": "2026-10-03T17:21:33Z",
     "spn2_job_id": "spn2-d477c0f4fc646db7caec635eaf11c20d2adbdb81",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/des-coups-de-vent-perturbateurs/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:29:20Z",
-    "last_checked": "2026-09-30T01:29:36Z",
-    "spn2_job_id": "spn2-169f0bc0e049a9f77c1ee0075a7edae2f017bac7",
     "status": "success"
   },
   "https://www.le-courrier.ch/des-drones-pour-sauver-les-faons/": {
@@ -41494,6 +40955,13 @@
     "last_checked": "2026-10-08T02:15:39Z",
     "spn2_job_id": "spn2-61ec62b1db0c30a4db398290b0499430c5ca6985",
     "status": "success"
+  },
+  "https://www.le-courrier.ch/dolce-farniente/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:53:11Z",
+    "last_checked": "2026-12-29T07:53:11Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.le-courrier.ch/dopage%e2%80%89-la-honte-et-le-deshonneur-du-sportif%e2%80%89/": {
     "attempts": 0,
@@ -43511,13 +42979,6 @@
     "spn2_job_id": "spn2-03feee52a099e191e9d20022c1a347c4c174ee61",
     "status": "success"
   },
-  "https://www.le-courrier.ch/excellente-cuvee-accompagnee-dun-jean-rosset-magnifique/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:34:03Z",
-    "last_checked": "2026-09-30T01:35:08Z",
-    "spn2_job_id": "spn2-b83c329eba805ac2439b150e1a2d9e2ae85678e0",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/excellente-frequentation/": {
     "attempts": 0,
     "first_seen": "2026-09-30T23:06:27Z",
@@ -44148,13 +43609,6 @@
     "spn2_job_id": "spn2-c2e9527a4655a797171941bc9bbc8ef4d9a4e545",
     "status": "success"
   },
-  "https://www.le-courrier.ch/faibles-femmes%e2%80%89-et-pourtant%e2%80%89/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:27:25Z",
-    "last_checked": "2026-09-30T01:27:41Z",
-    "spn2_job_id": "spn2-d118c996006bcf57e2ccd45077aa44b26cf3e5d6",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/fait-divers-jai-ete-heurte%e2%80%89/": {
     "attempts": 0,
     "first_seen": "2026-10-02T18:50:31Z",
@@ -44321,6 +43775,13 @@
     "first_seen": "2026-10-04T12:52:14Z",
     "last_checked": "2026-10-04T12:53:22Z",
     "spn2_job_id": "spn2-f81c25b839abf98e1307e6e02796811883bb8e30",
+    "status": "success"
+  },
+  "https://www.le-courrier.ch/felicitations-a-deux-apprentis/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:06:29Z",
+    "last_checked": "2026-12-29T08:09:23Z",
+    "spn2_job_id": "spn2-906a21db375ea7e908769ed53645e1869c50d118",
     "status": "success"
   },
   "https://www.le-courrier.ch/felicitations-a-notre-apprenti/": {
@@ -47389,13 +46850,6 @@
     "spn2_job_id": "spn2-618a36715c91d12ff653adc673961b3f26ef37ae",
     "status": "success"
   },
-  "https://www.le-courrier.ch/formidable-travail-a-mezieres-pour-la-realisation-du-parcours-vita/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:04:13Z",
-    "last_checked": "2026-09-30T01:04:29Z",
-    "spn2_job_id": "spn2-41044da23ccea7221857dbe3327bcdd31fab2e9e",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/formulaire-candidats-municipalites-2026/": {
     "attempts": 0,
     "first_seen": "2026-10-17T04:37:02Z",
@@ -48122,13 +47576,6 @@
     "first_seen": "2026-10-07T01:02:24Z",
     "last_checked": "2026-10-07T01:02:25Z",
     "spn2_job_id": "spn2-afd5feaf8d7c7287367289c3a2425e992263c30f",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/grandiose-inauguration-a-lutry/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:57:00Z",
-    "last_checked": "2026-09-30T00:57:17Z",
-    "spn2_job_id": "spn2-624c46b9f935ba5ed82779fe93141191b37e9277",
     "status": "success"
   },
   "https://www.le-courrier.ch/grands-classiques-ferme-et-basse-cour/": {
@@ -49657,13 +49104,6 @@
     "spn2_job_id": "spn2-3581a21d400ae809869b0097ffe4c808b7966ea0",
     "status": "success"
   },
-  "https://www.le-courrier.ch/i-have-a-dream/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:19:26Z",
-    "last_checked": "2026-09-30T01:20:13Z",
-    "spn2_job_id": "spn2-b752368ec2ef790ae6d1f8e8cc65f2a83c5a192a",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/i-want-to-be-free/": {
     "attempts": 0,
     "first_seen": "2026-10-07T11:36:17Z",
@@ -50245,13 +49685,6 @@
     "spn2_job_id": "spn2-c2a8dc6c6263a43fd353bc564f3cd990c57c8a62",
     "status": "success"
   },
-  "https://www.le-courrier.ch/inauguration-dune-installation-de-production-de-biogaz-a-palezieux/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:01:10Z",
-    "last_checked": "2026-09-30T01:01:26Z",
-    "spn2_job_id": "spn2-41d3f1c560da019c9852908bcc9dc9e6d263b5ff",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/inauguration-festive-a-cully/": {
     "attempts": 0,
     "first_seen": "2026-10-03T05:38:11Z",
@@ -50369,6 +49802,13 @@
     "first_seen": "2026-10-11T21:00:33Z",
     "last_checked": "2026-10-11T21:03:10Z",
     "spn2_job_id": "spn2-a27738d34857eb53d4d3e3cacdaeaa6b57e3d364",
+    "status": "success"
+  },
+  "https://www.le-courrier.ch/inscriptions-aux-cours-de-francais-pour-etrangers/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:22:21Z",
+    "last_checked": "2026-12-29T08:23:23Z",
+    "spn2_job_id": "spn2-7b5c4ba67f9fd1f254d4685462d5b7e825564480",
     "status": "success"
   },
   "https://www.le-courrier.ch/inscriptions-pour-le-15e-prix-litteraire/": {
@@ -53045,6 +52485,13 @@
     "spn2_job_id": "spn2-a3692082e4f6caabad232cc2eeeedbe3c579d953",
     "status": "success"
   },
+  "https://www.le-courrier.ch/la-guinguette-sinvite-au-chateau/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:59:22Z",
+    "last_checked": "2026-12-29T08:00:26Z",
+    "spn2_job_id": "spn2-d8d3846a72e2de4b0e516fb4215c013c2c1c03fe",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/la-gymoron-celebre-lete-pour-ses-soirees-annuelles/": {
     "attempts": 0,
     "first_seen": "2026-10-12T22:53:30Z",
@@ -53254,6 +52701,13 @@
     "last_checked": "2026-10-17T11:14:36Z",
     "spn2_job_id": "spn2-f33b8e918fb63ab7df65be7a2e867378b5cd5d89",
     "status": "success"
+  },
+  "https://www.le-courrier.ch/la-moisson-dantan/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:45:39Z",
+    "last_checked": "2026-12-29T07:45:39Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.le-courrier.ch/la-mondialisation-heureuse-a-lepreuve-des-crises/": {
     "attempts": 1,
@@ -56580,13 +56034,6 @@
     "spn2_job_id": "spn2-5046d781a5c281d6e7d9d2d2000435644bcfb092",
     "status": "success"
   },
-  "https://www.le-courrier.ch/la-philosophie-comme-lien-social/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:09:20Z",
-    "last_checked": "2026-09-30T01:09:36Z",
-    "spn2_job_id": "spn2-b996a73b1e394a70b887dd07c127c5b937a57168",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/la-pierre-reprend-son-envol/": {
     "attempts": 0,
     "first_seen": "2026-10-21T12:06:17Z",
@@ -56977,13 +56424,6 @@
     "first_seen": "2026-10-12T02:14:04Z",
     "last_checked": "2026-10-12T02:15:08Z",
     "spn2_job_id": "spn2-23b8e386083c458e43c8ca35232d6ebc1537f059",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/la-sereine-mystique-de-lame-russe/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:21:07Z",
-    "last_checked": "2026-09-30T01:21:29Z",
-    "spn2_job_id": "spn2-dcda2837bf91a8d7d75b6714151335b72328fed9",
     "status": "success"
   },
   "https://www.le-courrier.ch/la-serie-estival-adieu-les-vignes-bonjour-campagne/": {
@@ -57546,13 +56986,6 @@
     "spn2_job_id": "spn2-d74d781d7a8fffa9260c69a6eb8f792dd02227db",
     "status": "success"
   },
-  "https://www.le-courrier.ch/larbre-decline-sous-toutes-ses-formes-par-une-artiste-de-notre-district/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:24:23Z",
-    "last_checked": "2026-09-30T01:25:04Z",
-    "spn2_job_id": "spn2-6d74b69773f4f257a5337ea3e9297c991770ec84",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/larene-de-la-fete-des-vignerons-2019/": {
     "attempts": 0,
     "first_seen": "2026-10-02T01:47:11Z",
@@ -58006,13 +57439,6 @@
     "first_seen": "2026-10-02T01:23:09Z",
     "last_checked": "2026-10-02T01:23:26Z",
     "spn2_job_id": "spn2-1969d020a52a1ae0b916c7e6007c166603e437a7",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/lavaux-dor-prix-du-merite-2017/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:37:01Z",
-    "last_checked": "2026-09-30T01:37:17Z",
-    "spn2_job_id": "spn2-da56e71aa2648d0f6229e99f50296e99f6dd9a31",
     "status": "success"
   },
   "https://www.le-courrier.ch/lavaux-dune-vendange-a-lautre/": {
@@ -58498,13 +57924,6 @@
     "spn2_job_id": null,
     "status": "already_archived"
   },
-  "https://www.le-courrier.ch/laventure-du-desert-demarre-pour-deux-mamans-doron-la-ville/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:55:06Z",
-    "last_checked": "2026-09-30T00:55:19Z",
-    "spn2_job_id": "spn2-2b92576df00fca0948516b15c00568a4b70d128c",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/laver-plus-vert/": {
     "attempts": 0,
     "first_seen": "2026-10-16T05:35:37Z",
@@ -58762,13 +58181,6 @@
     "first_seen": "2026-10-07T11:55:21Z",
     "last_checked": "2026-10-07T11:55:38Z",
     "spn2_job_id": "spn2-1b89b432e0ddf7643950aa724e22809a1965a83f",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/le-charme-dune-chambre-paysanne-de-1900/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:54:01Z",
-    "last_checked": "2026-09-30T01:54:15Z",
-    "spn2_job_id": "spn2-4b63d9c8462c98a489e0524aa357d2e1393495f0",
     "status": "success"
   },
   "https://www.le-courrier.ch/le-chat-me-pousse-a-la-paresse%e2%80%89/": {
@@ -59618,13 +59030,6 @@
     "spn2_job_id": "spn2-dac2c7deefee5c7ffbc28fabe9fb988c37a59527",
     "status": "success"
   },
-  "https://www.le-courrier.ch/le-lotschental/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:44:11Z",
-    "last_checked": "2026-09-30T00:45:07Z",
-    "spn2_job_id": "spn2-ee58d25a1ed6b228d6b6e7d4c3a5b5d453cf0c0b",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/le-lutry-lavaux-volleyball-domine-en-finale/": {
     "attempts": 0,
     "first_seen": "2026-10-11T14:16:24Z",
@@ -59687,13 +59092,6 @@
     "last_checked": "2026-10-30T10:45:04Z",
     "spn2_job_id": "spn2-414b82c43589490f332e29bc92a69cad504f1928",
     "status": "error"
-  },
-  "https://www.le-courrier.ch/le-millesime-2016-promet-tant-en-quantite-quen-qualite/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:33:04Z",
-    "last_checked": "2026-09-30T01:33:21Z",
-    "spn2_job_id": "spn2-661a2ec94bb5f027932375dcb821e43612613831",
-    "status": "success"
   },
   "https://www.le-courrier.ch/le-mimosa-premices-du-printemps/": {
     "attempts": 0,
@@ -59758,19 +59156,19 @@
     "spn2_job_id": "spn2-e09daceb0807a193cd799f68f309212068aa1453",
     "status": "success"
   },
-  "https://www.le-courrier.ch/le-monde-de-lartisan-fabienne-biedermann-fromages-de-chevre/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:07:12Z",
-    "last_checked": "2026-09-30T02:08:21Z",
-    "spn2_job_id": "spn2-0f8ad0d4845626a9e2470784d78d20dfd56a71b6",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/le-monde-de-lartisan-frederic-berdoz-vincent-margot-menuiserie-ebenisterie/": {
     "attempts": 0,
     "first_seen": "2026-09-30T23:07:15Z",
     "last_checked": "2026-09-30T23:07:31Z",
     "spn2_job_id": "spn2-e5493756901d0c85e2d626396f4ff895a2b5236f",
     "status": "success"
+  },
+  "https://www.le-courrier.ch/le-monde-de-lartisan-jacques-rey-art-et-tradition-du-pavage/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:24:37Z",
+    "last_checked": "2026-12-29T07:24:37Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.le-courrier.ch/le-monde-de-lartisan-marc-etienne-caillat-forgeron-de-sonnailles/": {
     "attempts": 0,
@@ -59800,25 +59198,11 @@
     "spn2_job_id": "spn2-07f6cd1b8a8d644003b6023f1064d6b2a6458b89",
     "status": "success"
   },
-  "https://www.le-courrier.ch/le-monde-de-lartisan-ursula-bachmann-creation-et-recouvrement-dabat-jour/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:39:07Z",
-    "last_checked": "2026-09-30T01:40:06Z",
-    "spn2_job_id": "spn2-1c0e2755444eec5f55bf7c9ea7bcc233c9c43018",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/le-monde-de-lartisan-vincent-desmeules-ferronnier-dart/": {
     "attempts": 0,
     "first_seen": "2026-12-28T22:41:29Z",
     "last_checked": "2026-12-28T22:42:12Z",
     "spn2_job_id": "spn2-7cb1ac8214a3e8a0f9dac7cc0ea0aed5463c593a",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/le-monde-de-lartisan-xavier-penon-et-catherine-campagna-design-contextuel-industriel-et-visuel/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:08:19Z",
-    "last_checked": "2026-09-30T01:08:36Z",
-    "spn2_job_id": "spn2-2fe6323fe36680a8c2826cbc4b35454c2abd83d1",
     "status": "success"
   },
   "https://www.le-courrier.ch/le-monde-de-lartisana-stephanie-dufresne-sellerie%e2%80%89-artisane-du-cuir-et-du-textile/": {
@@ -60297,6 +59681,13 @@
     "spn2_job_id": "spn2-a2cc36db0c058c924ff7861b673811557be0ed50",
     "status": "success"
   },
+  "https://www.le-courrier.ch/le-rendez-vous-incontournable/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:10:04Z",
+    "last_checked": "2026-12-29T08:14:18Z",
+    "spn2_job_id": "spn2-914361fa191cb81fd81d96a564f6e2c109437514",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/le-renouveau-des-rossignols/": {
     "attempts": 0,
     "first_seen": "2026-10-11T20:45:45Z",
@@ -60752,13 +60143,6 @@
     "spn2_job_id": "spn2-ae5a8bfa048acdfc90adc8133425308912fa26fb",
     "status": "success"
   },
-  "https://www.le-courrier.ch/le-territoire-des-barbares-rosa-montero-editions-points/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:23:14Z",
-    "last_checked": "2026-09-30T01:23:30Z",
-    "spn2_job_id": "spn2-7e580aec872a16de967a3f783e4d9a01cf5d7d28",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/le-tortillard/": {
     "attempts": 0,
     "first_seen": "2026-10-08T01:43:03Z",
@@ -60932,13 +60316,6 @@
     "first_seen": "2026-10-10T18:48:38Z",
     "last_checked": "2026-10-10T18:49:42Z",
     "spn2_job_id": "spn2-590265fc161476ddd4f31391ff88cf780582ec7a",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/le-virage-necessaire-de-la-recherche-medicale/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:50:14Z",
-    "last_checked": "2026-09-30T01:51:38Z",
-    "spn2_job_id": "spn2-c88c44034a7295c061198b37ebdd988167a62ab3",
     "status": "success"
   },
   "https://www.le-courrier.ch/le-voila-de-retour-aux-affaires%e2%80%89/": {
@@ -61163,13 +60540,6 @@
     "first_seen": "2026-10-15T12:33:11Z",
     "last_checked": "2026-10-15T12:33:27Z",
     "spn2_job_id": "spn2-4ee27d26fb7ad35852d8bfc3c0fb836e7d270c0d",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/lenergie-nue-clairiere/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:49:02Z",
-    "last_checked": "2026-09-30T01:49:18Z",
-    "spn2_job_id": "spn2-d9bf9bbf5b502a90500f31fe2aec38cd1eeeb45e",
     "status": "success"
   },
   "https://www.le-courrier.ch/lenfant/": {
@@ -61417,13 +60787,6 @@
     "spn2_job_id": "spn2-f5e546bb60e843d86b40f39f9958495850d45240",
     "status": "success"
   },
-  "https://www.le-courrier.ch/les-as-du-trial-au-coeur-de-la-ville/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:06:06Z",
-    "last_checked": "2026-09-30T02:06:22Z",
-    "spn2_job_id": "spn2-e6dce64ddff101a9ade248a28e6c8f269663a4d4",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/les-battantes/": {
     "attempts": 0,
     "first_seen": "2026-10-09T11:42:09Z",
@@ -61436,13 +60799,6 @@
     "first_seen": "2026-10-01T07:07:07Z",
     "last_checked": "2026-10-01T07:08:06Z",
     "spn2_job_id": "spn2-3d65a27c47c4d189ffc1f0abb1367df6dcdf8fa1",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/les-bois-de-ferlens-volent-dans-les-airs-doron/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:58:15Z",
-    "last_checked": "2026-09-30T01:58:31Z",
-    "spn2_job_id": "spn2-9d07f27f225ee36adba73c6e89a5362180ee1c80",
     "status": "success"
   },
   "https://www.le-courrier.ch/les-bonbons-de-la-democratie/": {
@@ -61781,6 +61137,13 @@
     "spn2_job_id": "spn2-b2f672ba18cda5f0e733cb230ea57fa684004608",
     "status": "success"
   },
+  "https://www.le-courrier.ch/les-dimanches-tels-quils-sont-aujourdhui/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:46:25Z",
+    "last_checked": "2026-12-29T07:49:08Z",
+    "spn2_job_id": "spn2-1057e5a6330107adc7b9ae23153768c818b13f31",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/les-dindonsde-la-farce/": {
     "attempts": 0,
     "first_seen": "2026-10-15T12:18:04Z",
@@ -62068,6 +61431,13 @@
     "spn2_job_id": "spn2-7dad08032f5952536316f53224257d669e4f6ba7",
     "status": "success"
   },
+  "https://www.le-courrier.ch/les-inseparables/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:29:18Z",
+    "last_checked": "2026-12-29T07:29:51Z",
+    "spn2_job_id": "spn2-6d7019338b5f86948c2bf1d9c6bb900c2731300c",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/les-jeunes-et-le-troisieme-age/": {
     "attempts": 0,
     "first_seen": "2026-10-02T01:19:35Z",
@@ -62327,13 +61697,6 @@
     "spn2_job_id": "spn2-c42f7f91f18500143c0c140bf203b242946ae12c",
     "status": "success"
   },
-  "https://www.le-courrier.ch/les-plus-beaux-airs-des-comedies-musicales/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:00:11Z",
-    "last_checked": "2026-09-30T02:01:03Z",
-    "spn2_job_id": "spn2-4db7394f3083329b11fcdacca459a65945f86096",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/les-proches-aidants%e2%80%89-une-evidence/": {
     "attempts": 1,
     "first_seen": "2026-10-09T12:23:08Z",
@@ -62410,6 +61773,13 @@
     "last_checked": "2026-10-15T12:10:19Z",
     "spn2_job_id": "spn2-a9769c58da975fd0699aafc0cb9b60d319f1b4d8",
     "status": "success"
+  },
+  "https://www.le-courrier.ch/les-singes-demenagent%e2%80%89/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:03:05Z",
+    "last_checked": "2026-12-29T08:03:05Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.le-courrier.ch/les-sittelles-distinguees/": {
     "attempts": 0,
@@ -62943,13 +62313,6 @@
     "spn2_job_id": "spn2-0e2ff2a452a36d9fd8b5430e8b43c81412b889ef",
     "status": "success"
   },
-  "https://www.le-courrier.ch/letat-de-vaud-manifeste-son-soutien-a-lavaux/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:46:29Z",
-    "last_checked": "2026-09-30T01:46:45Z",
-    "spn2_job_id": "spn2-6b4ec15e930e1e51e62707e1d1b8fea940e9d3b5",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/letat-du-missouri-a-lhonneur-a-forel/": {
     "attempts": 0,
     "first_seen": "2026-10-03T22:20:57Z",
@@ -63165,13 +62528,6 @@
     "first_seen": "2026-10-09T12:04:17Z",
     "last_checked": "2026-10-09T12:04:33Z",
     "spn2_job_id": "spn2-0a7fd7560d278ca400b1f8866afb032bcb61baea",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/lhistoire-dun-nonagenaire-qui-a-vu-du-pays/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:42:05Z",
-    "last_checked": "2026-09-30T00:43:21Z",
-    "spn2_job_id": "spn2-61d2f49799570277f524d65791b4f19663317ba3",
     "status": "success"
   },
   "https://www.le-courrier.ch/lhistoire-vaudoise-en-format-de-poche%e2%80%89/": {
@@ -63391,6 +62747,13 @@
     "spn2_job_id": "spn2-28796a3343c39f411be6341e8adf20af4bd16972",
     "status": "success"
   },
+  "https://www.le-courrier.ch/litterature-lautre-edgar/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:33:14Z",
+    "last_checked": "2026-12-29T07:34:42Z",
+    "spn2_job_id": "spn2-c3d0da74754c30f8aca3773b74b746800d08fed8",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/litterature-les-concours-du-polar-de-la-rive-sont-lances/": {
     "attempts": 0,
     "first_seen": "2026-11-19T03:03:01Z",
@@ -63433,18 +62796,18 @@
     "spn2_job_id": "spn2-a8dba2c42bc5d1416fba1305e4cedd01de9011fe",
     "status": "success"
   },
+  "https://www.le-courrier.ch/logements-vacants%e2%80%89-legere-detente/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:45:11Z",
+    "last_checked": "2026-12-29T07:45:11Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://www.le-courrier.ch/lor-bleu-coulera-dans-le-reseau-deau-doron/": {
     "attempts": 0,
     "first_seen": "2026-10-03T12:14:20Z",
     "last_checked": "2026-10-03T12:14:36Z",
     "spn2_job_id": "spn2-9de4e4ce86badb0c94f19f522249eda8e8a999e4",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/lorsque-bracaillon-rime-avec-passion/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:55:11Z",
-    "last_checked": "2026-09-30T01:55:27Z",
-    "spn2_job_id": "spn2-4f93da53843a4f2327bd08deae3ffec5fb1614e2",
     "status": "success"
   },
   "https://www.le-courrier.ch/lorsque-la-jeunesse-se-conjugue-au-talent/": {
@@ -65302,6 +64665,13 @@
     "spn2_job_id": "spn2-be84d78ad52f0167d6926ff810afc32e3aa05769",
     "status": "success"
   },
+  "https://www.le-courrier.ch/magnifique-course-dete/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:30:02Z",
+    "last_checked": "2026-12-29T08:30:17Z",
+    "spn2_job_id": "spn2-92453dec67a62699bc3d5c683a2f1dda68e6cfe6",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/mais-quelle-folie/": {
     "attempts": 0,
     "first_seen": "2026-10-16T06:00:15Z",
@@ -66023,13 +65393,6 @@
     "spn2_job_id": "spn2-5f93043de3e6f791e7d3b1053ddf9b059514ce8b",
     "status": "success"
   },
-  "https://www.le-courrier.ch/maya-de-retour-aux-affaires/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:49:19Z",
-    "last_checked": "2026-09-30T00:50:18Z",
-    "spn2_job_id": "spn2-b1c886fe8cf0311b9fc3628f446004244451e3cf",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/maya-la-romaine/": {
     "attempts": 0,
     "first_seen": "2026-09-30T19:41:07Z",
@@ -66679,6 +66042,13 @@
     "first_seen": "2026-10-05T00:48:10Z",
     "last_checked": "2026-10-05T00:48:25Z",
     "spn2_job_id": "spn2-61b79c0164d995f49dde7ce40569e5d42cdd1c78",
+    "status": "success"
+  },
+  "https://www.le-courrier.ch/merci-messieurs-les-vignerons%e2%80%89/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:42:24Z",
+    "last_checked": "2026-12-29T07:44:19Z",
+    "spn2_job_id": "spn2-85816846c5bc876cba6e14a37984c9c18bcbe4aa",
     "status": "success"
   },
   "https://www.le-courrier.ch/merci/": {
@@ -68522,6 +67892,13 @@
     "spn2_job_id": "spn2-1ba1c8bc09a1372dfd64376fcd3ff467d3691048",
     "status": "success"
   },
+  "https://www.le-courrier.ch/mim-peinture-lartisane-peintre-ambassadrice-des-belles-realisations-en-produits-naturels/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:18:55Z",
+    "last_checked": "2026-12-29T08:18:55Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://www.le-courrier.ch/mini-rallye-des-lapins/": {
     "attempts": 0,
     "first_seen": "2026-10-14T22:33:23Z",
@@ -69726,13 +69103,6 @@
     "spn2_job_id": "spn2-3a63563c363280355605769cdc149c79fc9696de",
     "status": "success"
   },
-  "https://www.le-courrier.ch/ni-palabres-ni-bulletin-secret-a-corcelles-le-jorat/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:00:02Z",
-    "last_checked": "2026-09-30T01:01:08Z",
-    "spn2_job_id": "spn2-a98ed2d108264ce2f9f3b84dc77ea421e79e2654",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/nina-rubattel-16-ans-et-deja-championne-de-velo-trial/": {
     "attempts": 0,
     "first_seen": "2026-10-16T22:21:12Z",
@@ -69836,13 +69206,6 @@
     "first_seen": "2026-10-01T06:21:17Z",
     "last_checked": "2026-10-01T06:22:11Z",
     "spn2_job_id": "spn2-70d4bacbd8b3a39c72e0e53a96977167f0d1efaf",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/nombreux-engagements-de-la-nouvelle-legislature-a-chexbres/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:13:06Z",
-    "last_checked": "2026-09-30T01:13:26Z",
-    "spn2_job_id": "spn2-4431bee1ed12375748d1bcc1c9ea3cce9e8d963a",
     "status": "success"
   },
   "https://www.le-courrier.ch/non-a-la-fermeture-des-bureaux-postaux/": {
@@ -70104,13 +69467,6 @@
     "spn2_job_id": "spn2-380fdb44c41af71d77b2ed437adf634e8d4225b8",
     "status": "success"
   },
-  "https://www.le-courrier.ch/nouvelle-saison-de-toute-beaute-a-moudon/": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:06:13Z",
-    "last_checked": "2026-09-30T09:47:08Z",
-    "spn2_job_id": "spn2-21c83858e37af42d6c7993beea486fb7a006b375",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/nouvelle-serie-episode-2-3-savigny-aura-200-ans-le-17-mai/": {
     "attempts": 0,
     "first_seen": "2026-10-13T18:08:36Z",
@@ -70193,13 +69549,6 @@
     "first_seen": "2026-10-03T17:04:06Z",
     "last_checked": "2026-10-03T17:04:22Z",
     "spn2_job_id": "spn2-a662a701ad3ff92577d6736713b9ed5b73251da6",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/o-tempora%e2%80%89-o-mores%e2%80%89/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:50:19Z",
-    "last_checked": "2026-09-30T00:51:32Z",
-    "spn2_job_id": "spn2-1acb41bb06d4b86809327e9b9729b56bfec24829",
     "status": "success"
   },
   "https://www.le-courrier.ch/o-tempora-o-mores/": {
@@ -74808,6 +74157,13 @@
     "spn2_job_id": "spn2-a7510642a82d04a258068fe630a483ba88901b27",
     "status": "success"
   },
+  "https://www.le-courrier.ch/oron-orbe-a-peine-50-km-et-en-plus-il-y-aura-a-manger-et-a-boire/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:57:22Z",
+    "last_checked": "2026-12-29T07:57:22Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://www.le-courrier.ch/oron-ordre-du-jour-charge/": {
     "attempts": 0,
     "first_seen": "2026-12-10T09:56:37Z",
@@ -76180,13 +75536,6 @@
     "spn2_job_id": "spn2-ce00f0fc9e3a53eb7bc8d8537ecb78c3ecdb2837",
     "status": "success"
   },
-  "https://www.le-courrier.ch/palezieux-des-creations-uniques-%e2%80%89au-village%e2%80%89/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:38:09Z",
-    "last_checked": "2026-09-30T01:38:25Z",
-    "spn2_job_id": "spn2-9848b4d60cd9ccd3b0d6f3a2cad404a7e7410b57",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/palezieux-deux-choeurs-sinon-rien/": {
     "attempts": 0,
     "first_seen": "2026-10-07T20:45:09Z",
@@ -77167,6 +76516,13 @@
     "spn2_job_id": "spn2-a20614410f9607ecbafe55d4254331f14885a7bc",
     "status": "success"
   },
+  "https://www.le-courrier.ch/parcolitre/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:31:01Z",
+    "last_checked": "2026-12-29T07:32:48Z",
+    "spn2_job_id": "spn2-42e4f66e234e47a6e8becdf2d3ba5f4abdd256a0",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/parcours-de-vie-de-theo-locher/": {
     "attempts": 0,
     "first_seen": "2026-10-01T06:41:21Z",
@@ -77193,13 +76549,6 @@
     "first_seen": "2026-10-06T07:45:16Z",
     "last_checked": "2026-10-06T07:46:17Z",
     "spn2_job_id": "spn2-fe947e778906ff7a3ceb8ada6fa429a3f5f9b57e",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/parfois-le-hasard-fait-bien-les-choses/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:58:20Z",
-    "last_checked": "2026-09-30T00:58:36Z",
-    "spn2_job_id": "spn2-11acef063094b85069884b0a4c056479dd364feb",
     "status": "success"
   },
   "https://www.le-courrier.ch/parfum-du-sud-pour-les-kidsgames-2022-a-palezieux/": {
@@ -77361,13 +76710,6 @@
     "first_seen": "2026-10-08T19:57:11Z",
     "last_checked": "2026-10-08T19:57:28Z",
     "spn2_job_id": "spn2-976034f18eba81cbf882aca98d1401d50c1e334c",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/passation-des-pouvoirs-2016-au-kivanis-club-doron/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:47:19Z",
-    "last_checked": "2026-09-30T01:48:10Z",
-    "spn2_job_id": "spn2-4e7adb558f75f470581f31c4307f79cbd5fd1980",
     "status": "success"
   },
   "https://www.le-courrier.ch/passe-minier-de-la-region-doron-appel-a-temoins/": {
@@ -78651,13 +77993,6 @@
     "spn2_job_id": "spn2-9b00acdda9040d83c9fcdf2584ef829f767b4811",
     "status": "success"
   },
-  "https://www.le-courrier.ch/pique-assiette-invite-le-chefs/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:47:21Z",
-    "last_checked": "2026-09-30T00:47:37Z",
-    "spn2_job_id": "spn2-ccba08a23a46bb13d68c9b9b08a3fd4538a5d42a",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/piqure-de-rappel/": {
     "attempts": 1,
     "first_seen": "2026-10-10T02:43:24Z",
@@ -79482,27 +78817,6 @@
     "first_seen": "2026-10-17T17:20:44Z",
     "last_checked": "2026-10-17T17:22:03Z",
     "spn2_job_id": "spn2-905446398ca795c8356252821c251f0ddda79682",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/premiere-seance-a-bourg-en-lavaux-de-la-legislature-2016-2021/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:41:08Z",
-    "last_checked": "2026-09-30T01:42:23Z",
-    "spn2_job_id": "spn2-7c997e450c332f13d91737c3dd0b7830d2aef08e",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/premiere-seance-a-puidoux-de-la-nouvelle-legislature-2016-2021/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:40:07Z",
-    "last_checked": "2026-09-30T01:41:03Z",
-    "spn2_job_id": "spn2-898c542ca37923e5c7e2e2c62540a316a1870ca8",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/premiere-seance-de-la-legislature-2016-2021/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:03:08Z",
-    "last_checked": "2026-09-30T02:04:09Z",
-    "spn2_job_id": "spn2-a2d150ce932ce53e65d139c760a0a224ef8581b8",
     "status": "success"
   },
   "https://www.le-courrier.ch/premiere-soiree-a-mezieres-de-la-fanfare-du-jorat/": {
@@ -83215,13 +82529,6 @@
     "spn2_job_id": "spn2-d385987caeb559257b95a4c942d31f26fb70f14c",
     "status": "success"
   },
-  "https://www.le-courrier.ch/que-de-chamboulements/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:26:13Z",
-    "last_checked": "2026-09-30T01:26:28Z",
-    "spn2_job_id": "spn2-19cf3c71071a85fe3751d4b1e86adf14e71929ad",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/que-desirent-ou-pensent-les-jeunes-du-sport%e2%80%89-2/": {
     "attempts": 0,
     "first_seen": "2026-10-04T19:34:16Z",
@@ -84389,13 +83696,6 @@
     "first_seen": "2026-10-14T06:32:06Z",
     "last_checked": "2026-10-14T06:32:21Z",
     "spn2_job_id": "spn2-c65c6bd773585bd0385dc402fdbf5bbfedadfc22",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/rencontres-sur-les-chemins-de-romainmotier/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:51:39Z",
-    "last_checked": "2026-09-30T01:52:07Z",
-    "spn2_job_id": "spn2-ad98e3f4f82e44b5f4d930769ca857017c3c7815",
     "status": "success"
   },
   "https://www.le-courrier.ch/rendez-vous-en-2018-en-lavaux-et-a-savigny/": {
@@ -88955,13 +88255,6 @@
     "spn2_job_id": "spn2-ec6fdde4223ff58e94870b4cf76836780a3feb17",
     "status": "success"
   },
-  "https://www.le-courrier.ch/seconde-edition-encore-plus-grande/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:59:06Z",
-    "last_checked": "2026-09-30T02:00:10Z",
-    "spn2_job_id": "spn2-c7cd00bccd5e303daed545d59286d3dd9a63128f",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/securisation-et-renaturation-des-ruisseaux-forestay-et-longiron/": {
     "attempts": 0,
     "first_seen": "2026-10-04T13:23:17Z",
@@ -89035,9 +88328,9 @@
   "https://www.le-courrier.ch/selection-des-vins-vaudois-edition-2016/": {
     "attempts": 1,
     "first_seen": "2026-12-28T23:28:25Z",
-    "last_checked": "2026-12-28T23:28:25Z",
-    "spn2_job_id": null,
-    "status": "error_retry"
+    "last_checked": "2026-12-29T07:05:22Z",
+    "spn2_job_id": "spn2-a41c58e44e5fa7e156a8e16ffeeb5d4f974a0e6f",
+    "status": "success"
   },
   "https://www.le-courrier.ch/selever-au-dela-de-son-handicap/": {
     "attempts": 0,
@@ -90124,6 +89417,13 @@
     "spn2_job_id": "spn2-68165777b78dba1999d75715005201743acaee96",
     "status": "success"
   },
+  "https://www.le-courrier.ch/soiree-%e2%80%89meurtres-et-mysteres%e2%80%89/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:14:23Z",
+    "last_checked": "2026-12-29T08:15:26Z",
+    "spn2_job_id": "spn2-9326554c0c06fb65dcf35f2a903e814192beca34",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/soiree-a-mezieres-en-compagnie-de-nicolas-kissling/": {
     "attempts": 0,
     "first_seen": "2026-10-03T17:37:01Z",
@@ -90845,6 +90145,13 @@
     "spn2_job_id": "spn2-3721cbbbbbcea205fe6a68bd3fb409ca65ca3a1f",
     "status": "success"
   },
+  "https://www.le-courrier.ch/succes-pour-des-pilotes-regionaux/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:20:49Z",
+    "last_checked": "2026-12-29T07:22:21Z",
+    "spn2_job_id": "spn2-5d84cf7a4cf9939076892e8a85dccc0b7951ed47",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/succes-pour-la-6e-nuit-du-vin-cuit-a-palezieux/": {
     "attempts": 0,
     "first_seen": "2026-09-30T11:23:09Z",
@@ -90909,9 +90216,9 @@
     "status": "success"
   },
   "https://www.le-courrier.ch/sur-le-vampire-de-ropraz-et-environs/": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T23:28:50Z",
-    "last_checked": "2026-12-28T23:28:50Z",
+    "last_checked": "2026-12-29T07:07:27Z",
     "spn2_job_id": null,
     "status": "error_retry"
   },
@@ -111173,6 +110480,13 @@
     "spn2_job_id": "spn2-e2b974147bf64cdcedbf9c1bcaa891930b26241e",
     "status": "success"
   },
+  "https://www.le-courrier.ch/terre-dartisan-accueille-les-selistes/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:34:46Z",
+    "last_checked": "2026-12-29T07:39:00Z",
+    "spn2_job_id": "spn2-7670d41ef5f73fd89265b8d3a4632ab3e608b2d9",
+    "status": "success"
+  },
   "https://www.le-courrier.ch/terre-happy/": {
     "attempts": 0,
     "first_seen": "2026-10-16T12:30:22Z",
@@ -111458,13 +110772,6 @@
     "first_seen": "2026-09-30T10:09:12Z",
     "last_checked": "2026-09-30T18:16:21Z",
     "spn2_job_id": "spn2-3ff3e894d07c0bb828b1be54a711b500794bbaaa",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/tir-des-municipalites/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:35:10Z",
-    "last_checked": "2026-09-30T01:36:08Z",
-    "spn2_job_id": "spn2-590ad231d3e4dea8cd2a59b470e5b0d239a62c18",
     "status": "success"
   },
   "https://www.le-courrier.ch/tir-deux-titres-de-champion-vaudois-pour-le-team-pistolet-de-grandvaux/": {
@@ -112293,20 +111600,6 @@
     "spn2_job_id": "spn2-b5526e58119a3fdee04aa7393c3eb67dfb0309ad",
     "status": "success"
   },
-  "https://www.le-courrier.ch/tout-pour-le-mouvement-junior/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:45:22Z",
-    "last_checked": "2026-09-30T01:45:37Z",
-    "spn2_job_id": "spn2-b52ecf362779fa296b22f6be1b0603d85a62e677",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/tout-savoir-ou-presque-sur-la-vie-et-loeuvre-de-charlie-chaplin/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:04:09Z",
-    "last_checked": "2026-09-30T02:05:01Z",
-    "spn2_job_id": "spn2-f86cf101544e4a5a8b874e397cab92cf254ce328",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/tout-savoir-ou-presque-sur-nos-ancetres-les-helvetes/": {
     "attempts": 0,
     "first_seen": "2026-10-08T11:55:19Z",
@@ -112861,9 +112154,9 @@
     "status": "success"
   },
   "https://www.le-courrier.ch/un-an-de-verre-gourmand-a-episses/": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T23:01:57Z",
-    "last_checked": "2026-12-28T23:01:57Z",
+    "last_checked": "2026-12-29T07:01:25Z",
     "spn2_job_id": null,
     "status": "error_retry"
   },
@@ -113189,6 +112482,13 @@
     "spn2_job_id": "spn2-67f5f91baaf098de0630718dedb7cbaf66457e89",
     "status": "success"
   },
+  "https://www.le-courrier.ch/un-fitness-vocal-et-cerebral-salutaire/": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:20:43Z",
+    "last_checked": "2026-12-29T08:20:43Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://www.le-courrier.ch/un-florilege-de-dessins-de-la-collection-jenisch-a-vevey/": {
     "attempts": 0,
     "first_seen": "2026-09-30T19:00:12Z",
@@ -113278,13 +112578,6 @@
     "first_seen": "2026-10-14T13:25:02Z",
     "last_checked": "2026-10-14T13:26:06Z",
     "spn2_job_id": "spn2-5325d1752670fbca9b4c5619e33cb7553982aa20",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/un-jour-pas-comme-les-autres/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:40:14Z",
-    "last_checked": "2026-09-30T00:41:21Z",
-    "spn2_job_id": "spn2-c86c43a113f9bb805dfeed60e22aadd2aa102722",
     "status": "success"
   },
   "https://www.le-courrier.ch/un-legs-important-allege-le-deficit-prevu/": {
@@ -113588,13 +112881,6 @@
     "spn2_job_id": "spn2-691dd6c822a3f70970dd2eeb7a2cb80cbc729fce",
     "status": "success"
   },
-  "https://www.le-courrier.ch/un-talus-en-passe-de-devenir-celebre/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T02:02:13Z",
-    "last_checked": "2026-09-30T02:02:30Z",
-    "spn2_job_id": "spn2-8f74ed73cc019d5f92750bf4b5bfa98e52ce027b",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/un-temoignage-de-resilience/": {
     "attempts": 0,
     "first_seen": "2026-10-10T01:46:03Z",
@@ -113684,6 +112970,13 @@
     "first_seen": "2026-10-11T14:19:15Z",
     "last_checked": "2026-10-11T14:20:38Z",
     "spn2_job_id": "spn2-4eeeb601f68cc866ddc583b99172fd58b4a028ba",
+    "status": "success"
+  },
+  "https://www.le-courrier.ch/un-week-end-de-douce-folie/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T08:23:46Z",
+    "last_checked": "2026-12-29T08:27:07Z",
+    "spn2_job_id": "spn2-eb28079793f1c75967fcd322a7c5ba0f25cf5585",
     "status": "success"
   },
   "https://www.le-courrier.ch/une-ancienne-dependance-desuete-de-la-maison-jaune-sera-renovee/": {
@@ -114015,13 +113308,6 @@
     "spn2_job_id": "spn2-2c64596569f4d1a5fd3e98b58cabea9090f70674",
     "status": "success"
   },
-  "https://www.le-courrier.ch/une-histoire-de-lart/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:56:10Z",
-    "last_checked": "2026-09-30T01:57:09Z",
-    "spn2_job_id": "spn2-ca1b411caa5ffecae78da3d42f81be0d86addf78",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/une-histoire-ordinaire-dans-la-chine-daujourdhui/": {
     "attempts": 0,
     "first_seen": "2026-10-05T07:03:33Z",
@@ -114055,6 +113341,13 @@
     "first_seen": "2026-10-16T06:12:02Z",
     "last_checked": "2026-10-16T06:13:20Z",
     "spn2_job_id": "spn2-d78165a6ba02287252046faa753919b0b3fc07c1",
+    "status": "success"
+  },
+  "https://www.le-courrier.ch/une-invasion-de-batraciens-a-mollie-margot/": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:11:49Z",
+    "last_checked": "2026-12-29T07:13:17Z",
+    "spn2_job_id": "spn2-b3a477088f9c40aaced15ff4f6f278ccc2d51ff1",
     "status": "success"
   },
   "https://www.le-courrier.ch/une-jolie-coincidence/": {
@@ -114246,13 +113539,6 @@
     "spn2_job_id": "spn2-cd5cdcce400117f7416d7d36998965eb809f66d6",
     "status": "success"
   },
-  "https://www.le-courrier.ch/une-recolte-remplie-de-promesses/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:52:05Z",
-    "last_checked": "2026-09-30T00:52:17Z",
-    "spn2_job_id": "spn2-5b674e6a614a1bd1e81ec32bbc5511e80c1e71ea",
-    "status": "success"
-  },
   "https://www.le-courrier.ch/une-reforme-qui-coupe-le-courant-au-biogaz/": {
     "attempts": 0,
     "first_seen": "2026-10-16T05:11:18Z",
@@ -114314,13 +113600,6 @@
     "first_seen": "2026-10-11T20:58:07Z",
     "last_checked": "2026-10-11T20:59:45Z",
     "spn2_job_id": "spn2-785f84a8b76e04122dac1bcea1a568fd62c1b7ab",
-    "status": "success"
-  },
-  "https://www.le-courrier.ch/une-soiree-dediee-a-la-question-des-migrants/": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:16:10Z",
-    "last_checked": "2026-09-30T01:17:27Z",
-    "spn2_job_id": "spn2-678bd2e16b034f5980c92d8d62a1ba3a895b9ba2",
     "status": "success"
   },
   "https://www.le-courrier.ch/une-soiree-trois-thematiques/": {
@@ -117956,13 +117235,6 @@
     "spn2_job_id": null,
     "status": "error_retry"
   },
-  "https://www.lemonde.fr/afrique/article/2026/09/29/l-algerie-principal-pays-de-depart-de-migrants-vers-l-espagne_6785682_3212.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:56:27Z",
-    "last_checked": "2026-09-30T00:57:00Z",
-    "spn2_job_id": "spn2-3b4ce4e1a307f3f2a483d066f60d4bce67743260",
-    "status": "success"
-  },
   "https://www.lemonde.fr/afrique/article/2026/09/30/dans-le-nord-du-nigeria-des-enlevements-en-serie_6786101_3212.html": {
     "attempts": 0,
     "first_seen": "2026-09-30T22:33:18Z",
@@ -120924,6 +120196,13 @@
     "spn2_job_id": "spn2-87752569011e1bbee888bf638319549e6edca8a3",
     "status": "success"
   },
+  "https://www.lemonde.fr/argent/article/2026/12/29/etf-comment-investir-sans-frais-de-courtage_6826191_1657007.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:03:24Z",
+    "last_checked": "2026-12-29T07:03:24Z",
+    "spn2_job_id": "spn2-4ae61f17c60a59480957e043272b2fa41b818723",
+    "status": "pending"
+  },
   "https://www.lemonde.fr/blog-mediateur/article/2026/10/19/paroles-de-lecteurs-sans-reforme-des-retraites-pas-de-salut-pour-le-service-public_6797514_5334984.html": {
     "attempts": 0,
     "first_seen": "2026-10-19T13:16:32Z",
@@ -120999,13 +120278,6 @@
     "first_seen": "2026-12-21T15:24:03Z",
     "last_checked": "2026-12-21T15:24:22Z",
     "spn2_job_id": "spn2-1d90b449e35322c7e23fbb65a50e2c8a930ba45d",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/campus/article/2026/09/29/parcoursup-des-universites-franciliennes-remunerees-si-elles-acceptent-des-candidats-restes-sans-proposition_6785619_4401467.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:59:20Z",
-    "last_checked": "2026-09-30T01:00:18Z",
-    "spn2_job_id": "spn2-9ac44469206c930ce06aba758cad2f20962b5f00",
     "status": "success"
   },
   "https://www.lemonde.fr/campus/article/2026/10/01/budget-2027-des-classes-preparatoires-et-bts-payants-pour-les-etudiants_6786553_4401467.html": {
@@ -121953,11 +121225,11 @@
     "spn2_job_id": "spn2-692c67e576a0d9f35729ed0c35a952c66b044ff6",
     "status": "success"
   },
-  "https://www.lemonde.fr/cinema/article/2026/09/30/les-films-a-l-affiche-notre-salut-digger-memoire-de-fille-un-hiver-russe_6785758_3476.html": {
+  "https://www.lemonde.fr/chaleur-humaine/article/2026/12/29/comment-on-a-reduit-le-nombre-de-voitures-dans-notre-ville-grace-a-l-autopartage_6826192_6125299.html": {
     "attempts": 0,
-    "first_seen": "2026-09-30T01:19:09Z",
-    "last_checked": "2026-09-30T01:19:25Z",
-    "spn2_job_id": "spn2-5ffce8334aca39f5668e0c134e507d8036092488",
+    "first_seen": "2026-12-29T07:34:26Z",
+    "last_checked": "2026-12-29T07:35:02Z",
+    "spn2_job_id": "spn2-6e024d3b28fa6dcf208d797ed7a6f79ebb56864f",
     "status": "success"
   },
   "https://www.lemonde.fr/cinema/article/2026/10/07/les-films-a-l-affiche-butterfly-jam-ton-animal-maternel-ni-vue-ni-connue_6789364_3476.html": {
@@ -127000,6 +126272,20 @@
     "spn2_job_id": "spn2-6c72c8bc9a5cfd7a5ccea746f41d78c1b6f2edd3",
     "status": "success"
   },
+  "https://www.lemonde.fr/culture/article/2026/12/29/dans-les-c-urs-affames-nanni-moretti-renoue-avec-la-fantaisie-en-faisant-le-plein-de-sentiments_6826202_3246.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:15:36Z",
+    "last_checked": "2026-12-29T07:15:36Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.lemonde.fr/culture/article/2026/12/29/du-guggenheim-abu-dhabi-au-musee-kanal-cinq-grands-evenements-qui-ont-marque-l-architecture-en-2026_6826219_3246.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:40:35Z",
+    "last_checked": "2026-12-29T07:40:52Z",
+    "spn2_job_id": "spn2-6cfe39f3a3ae6534bd7747c609f375b7a76aa832",
+    "status": "success"
+  },
   "https://www.lemonde.fr/culture/live/2026/12/23/en-direct-mort-de-clint-eastwood-barbra-streisand-salue-une-authenticite-reconnaissable-entre-toutes_6824844_3246.html": {
     "attempts": 0,
     "first_seen": "2026-12-23T13:54:03Z",
@@ -128015,20 +127301,6 @@
     "spn2_job_id": "spn2-e55e08145bd988415ff33f33b2d993ee9b2aafbd",
     "status": "error"
   },
-  "https://www.lemonde.fr/economie/article/2026/09/29/les-etats-europeens-se-preparent-a-un-hiver-difficile-avec-des-reserves-d-energie-limitees-et-des-prix-eleves_6785685_3234.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:01:09Z",
-    "last_checked": "2026-09-30T01:02:04Z",
-    "spn2_job_id": "spn2-e1acd83a827e2602daa78f5efa8bed16ff6f9224",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/economie/article/2026/09/29/pour-preparer-son-introduction-en-bourse-anthropic-publie-des-chiffres-vertigineux-sur-sa-croissance-et-ses-investissements_6785676_3234.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:42:04Z",
-    "last_checked": "2026-09-30T00:43:21Z",
-    "spn2_job_id": "spn2-597b5a08173cc8e66ff300c7ae98a4729f777346",
-    "status": "success"
-  },
   "https://www.lemonde.fr/economie/article/2026/09/30/bfm-tv-renonce-a-vendre-ses-chaines-locales_6786078_3234.html": {
     "attempts": 1,
     "first_seen": "2026-09-30T19:16:07Z",
@@ -128097,13 +127369,6 @@
     "first_seen": "2026-09-30T11:01:02Z",
     "last_checked": "2026-09-30T11:01:12Z",
     "spn2_job_id": "spn2-37af6e742d75a0d84ce11bf3840b7a003c8f9361",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/economie/article/2026/09/30/openai-pousse-la-logique-des-agents-ia-en-proposant-un-genre-de-collaborateur-virtuel-actif-vingt-quatre-heures-sur-vingt-quatre_6785725_3234.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:16:09Z",
-    "last_checked": "2026-09-30T01:16:26Z",
-    "spn2_job_id": "spn2-f756f5d1cf8707fa2afb65e939cc8daed626aab9",
     "status": "success"
   },
   "https://www.lemonde.fr/economie/article/2026/09/30/pompes-a-chaleur-le-gouvernement-lance-un-leasing-pour-les-menages-modestes_6786050_3234.html": {
@@ -134329,6 +133594,13 @@
     "spn2_job_id": "spn2-6a2eb1358b83b338a32ade1557c166bbf5f88f4f",
     "status": "success"
   },
+  "https://www.lemonde.fr/economie/article/2026/12/29/2026-l-annee-ou-le-modele-allemand-bouscule-par-la-concurrence-chinoise-a-bascule_6826196_3234.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:36:41Z",
+    "last_checked": "2026-12-29T07:36:41Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://www.lemonde.fr/economie/live/2026/10/12/les-rencontres-de-l-epargne-epargne-et-fiscalite-faire-les-bons-choix_6792640_3234.html": {
     "attempts": 0,
     "first_seen": "2026-10-12T22:27:13Z",
@@ -135580,13 +134852,6 @@
     "first_seen": "2026-12-26T09:50:12Z",
     "last_checked": "2026-12-26T09:50:32Z",
     "spn2_job_id": "spn2-0b887ca04c1a1edd8622cd7a57b1bb37f4509fce",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/idees/article/2026/09/29/violences-sexistes-et-sexuelles-une-loi-qui-protege-les-victimes-sans-jamais-s-attaquer-a-la-prise-en-charge-des-auteurs-n-est-pas-une-loi-integrale_6785681_3232.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:55:05Z",
-    "last_checked": "2026-09-30T00:56:10Z",
-    "spn2_job_id": "spn2-bd81e3832ebd385612da9f1b7f2efaec9e582015",
     "status": "success"
   },
   "https://www.lemonde.fr/idees/article/2026/09/30/a-l-hopital-le-retour-a-la-normale-n-existe-plus-les-tensions-hivernales-commencent-a-apparaitre-alors-que-l-ete-n-est-pas-digere_6785973_3232.html": {
@@ -141609,6 +140874,20 @@
     "spn2_job_id": null,
     "status": "already_archived"
   },
+  "https://www.lemonde.fr/idees/article/2026/12/29/cannabis-a-usage-medical-nous-refusons-qu-une-loi-votee-demeure-lettre-morte-au-detriment-des-malades_6826189_3232.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:00:30Z",
+    "last_checked": "2026-12-29T07:00:30Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.lemonde.fr/idees/article/2026/12/29/presidentielle-2027-la-violence-politique-est-un-poison-pour-la-democratie_6826198_3232.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:29:15Z",
+    "last_checked": "2026-12-29T07:31:20Z",
+    "spn2_job_id": "spn2-1807be6bef8b487143cef1cfac6bf5fee5b72687",
+    "status": "success"
+  },
   "https://www.lemonde.fr/incendie-de-notre-dame/article/2026/12/07/notre-dame-de-paris-emmanuel-macron-inaugure-les-nouveaux-vitraux-de-la-cathedrale-voulus-par-l-eglise-mais-critiques-par-les-defenseurs-du-patrimoine_6819077_5450561.html": {
     "attempts": 1,
     "first_seen": "2026-12-07T13:35:12Z",
@@ -141621,41 +140900,6 @@
     "first_seen": "2026-12-01T16:11:25Z",
     "last_checked": "2026-12-01T16:11:43Z",
     "spn2_job_id": "spn2-7d7981392a41b3b7bc3ed1cc876018b3b5dd63d3",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/29/a-gaza-six-personnes-tuees-par-des-tirs-israeliens-dont-un-responsable-du-hamas-annonce-la-defense-civile_6785687_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:11:02Z",
-    "last_checked": "2026-09-30T01:11:18Z",
-    "spn2_job_id": "spn2-37aea1f21a68499d3a4bd446fec5ac135454c724",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/29/alerte-pres-d-une-base-militaire-en-angleterre-aucun-engin-explosif-n-a-ete-retrouve-dans-les-vehicules-des-suspects_6785689_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:07:14Z",
-    "last_checked": "2026-09-30T01:08:20Z",
-    "spn2_job_id": "spn2-7375636ee09eaf1d8942c18007d59db7a7028295",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/29/apres-les-elections-legislatives-vladimir-poutine-intensifie-l-effort-de-guerre_6785677_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:50:19Z",
-    "last_checked": "2026-09-30T00:51:32Z",
-    "spn2_job_id": "spn2-a1175d4ed7fc65cb134edd4dc6d0ba3f7f972c2c",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/29/avec-andy-burnham-nous-avons-revu-notre-approche-sur-israel-devant-les-militants-travaillistes-ed-miliband-veut-tourner-la-page-starmer_6785678_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:45:08Z",
-    "last_checked": "2026-09-30T00:46:01Z",
-    "spn2_job_id": "spn2-99c3f3076a61f433cae7e2eac17fe4cf8174e12c",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/29/controle-de-l-ia-il-faut-des-avancees-durables-qui-ne-dependent-pas-de-caprices-politiques-ou-commerciaux_6785633_3210.html": {
-    "attempts": 2,
-    "first_seen": "2026-09-30T00:52:04Z",
-    "last_checked": "2026-09-30T18:18:39Z",
-    "spn2_job_id": "spn2-1a105184bf90d4f406be94f15236ee9f499f3903",
     "status": "success"
   },
   "https://www.lemonde.fr/international/article/2026/09/30/a-barcelone-la-communaute-francaise-s-emeut-de-la-deliquescence-du-rayonnement-culturel-francais_6786104_3210.html": {
@@ -141698,13 +140942,6 @@
     "first_seen": "2026-09-30T10:58:04Z",
     "last_checked": "2026-09-30T10:58:04Z",
     "spn2_job_id": "spn2-4c951959c869760d6b1a4360f65634b5283d71cc",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/international/article/2026/09/30/aux-etats-unis-la-cour-supreme-leve-de-nouveau-des-limites-aux-expulsions-de-sans-papiers-vers-des-pays-tiers_6785791_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:27:25Z",
-    "last_checked": "2026-09-30T01:27:41Z",
-    "spn2_job_id": "spn2-71ff3e572282536ebd13c4bb24f0ed80a3dbbb3e",
     "status": "success"
   },
   "https://www.lemonde.fr/international/article/2026/09/30/en-birmanie-l-armee-du-regime-multiplie-les-atrocites-contre-les-civils-dans-l-etat-rakhine_6786060_3210.html": {
@@ -154790,6 +154027,55 @@
     "spn2_job_id": null,
     "status": "already_archived"
   },
+  "https://www.lemonde.fr/international/article/2026/12/29/a-la-havane-les-cubains-partages-entre-crainte-d-une-escalade-et-espoir-de-changement_6826201_3210.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:19:40Z",
+    "last_checked": "2026-12-29T07:19:40Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.lemonde.fr/international/article/2026/12/29/au-guatemala-trente-ans-apres-les-accords-de-paix-la-difficulte-d-entretenir-la-memoire-de-la-guerre-civile_6826186_3210.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T06:57:34Z",
+    "last_checked": "2026-12-29T06:57:34Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.lemonde.fr/international/article/2026/12/29/des-momies-retirees-de-musees-britanniques-faute-de-consentement-des-defunts_6826200_3210.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:38:02Z",
+    "last_checked": "2026-12-29T07:38:02Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.lemonde.fr/international/article/2026/12/29/frappes-americaines-a-cuba-en-europe-des-reactions-prudentes-a-moscou-et-pekin-des-condamnations-non-denuees-d-arriere-pensees_6826187_3210.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:58:58Z",
+    "last_checked": "2026-12-29T08:00:07Z",
+    "spn2_job_id": "spn2-c481815f476c6fc34beab171de443a565a7c9241",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/international/article/2026/12/29/guerre-en-ukraine-pres-de-cinq-ans-apres-le-debut-de-l-offensive-russe-l-armee-de-vladimir-poutine-peine-a-recruter_6826190_3210.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:23:39Z",
+    "last_checked": "2026-12-29T07:23:39Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.lemonde.fr/international/article/2026/12/29/meme-en-prison-nous-avions-plus-de-droits-qu-ici-comment-la-russie-a-envoye-des-detenues-au-front_6826220_3210.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:44:22Z",
+    "last_checked": "2026-12-29T07:46:26Z",
+    "spn2_job_id": "spn2-cb2f3be98f5014ef19fbd2ee53b6edc065472200",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/international/article/2026/12/29/selon-les-experts-l-armee-cubaine-ne-represente-pas-une-menace-pour-les-etats-unis-contrairement-a-ce-qu-affirme-donald-trump_6826154_3210.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:50:08Z",
+    "last_checked": "2026-12-29T07:50:08Z",
+    "spn2_job_id": null,
+    "status": "already_archived"
+  },
   "https://www.lemonde.fr/international/live/2026/09/30/en-direct-guerre-en-ukraine-la-russie-a-lance-285-drones-dans-la-journee-de-mercredi-selon-l-armee-ukrainienne_6783795_3210.html": {
     "attempts": 0,
     "first_seen": "2026-09-30T22:54:14Z",
@@ -154803,13 +154089,6 @@
     "last_checked": "2026-09-30T11:17:17Z",
     "spn2_job_id": "spn2-4687e7d11b318ffea822632ff69c70b911a63b8d",
     "status": "error_retry"
-  },
-  "https://www.lemonde.fr/international/live/2026/09/30/en-direct-guerre-en-ukraine-lutte-contre-les-drones-a-reaction-russes-preparation-a-l-hiver-ce-que-kiev-envisage-pour-les-mois-a-venir_6783795_3210.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:21:07Z",
-    "last_checked": "2026-09-30T01:21:28Z",
-    "spn2_job_id": "spn2-ec24cdc044191901a48d50f24b30cb2102e54aec",
-    "status": "success"
   },
   "https://www.lemonde.fr/international/live/2026/10/01/en-direct-guerre-en-ukraine-des-blesses-a-kiev-et-odessa-apres-une-nouvelle-nuit-d-attaques-russes_6783795_3210.html": {
     "attempts": 0,
@@ -156322,6 +155601,20 @@
     "last_checked": "2026-12-28T23:19:32Z",
     "spn2_job_id": "spn2-d52dc967d55dd05c2ca560e6e0938c09cfe9f6b0",
     "status": "success"
+  },
+  "https://www.lemonde.fr/international/live/2026/12/29/en-direct-cuba-une-reunion-d-urgence-du-conseil-de-securite-des-nations-unies-se-tiendra-mardi-a-16-heures_6826037_3210.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T08:01:52Z",
+    "last_checked": "2026-12-29T08:01:52Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
+  "https://www.lemonde.fr/international/live/2026/12/29/en-direct-guerre-en-ukraine-kiev-et-moscou-annoncent-un-echange-de-700-prisonniers-cette-semaine_6825724_3210.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:56:08Z",
+    "last_checked": "2026-12-29T07:56:08Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.lemonde.fr/international/portfolio/2026/12/25/un-tour-du-monde-en-images-des-celebrations-de-noel_6825250_3210.html": {
     "attempts": 0,
@@ -163106,6 +162399,13 @@
     "spn2_job_id": "spn2-1bd97878caa5c2e56fc6dab28f251092b22e7971",
     "status": "success"
   },
+  "https://www.lemonde.fr/m-perso/article/2026/12/29/on-pensait-se-nourrir-de-gelules-pourtant-le-pate-en-croute-existe-encore_6826195_4497916.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:41:49Z",
+    "last_checked": "2026-12-29T07:42:05Z",
+    "spn2_job_id": "spn2-81543e37889d0709d82ea6411ed0d874863b3ee9",
+    "status": "success"
+  },
   "https://www.lemonde.fr/m-styles/article/2026/09/30/a-la-fashion-week-de-paris-le-jour-leger-de-dior-la-nuit-doree-de-saint-laurent_6786047_4497319.html": {
     "attempts": 0,
     "first_seen": "2026-09-30T18:45:24Z",
@@ -164786,6 +164086,13 @@
     "spn2_job_id": "spn2-1df3d18808aa1f8f24dbfc81c243e912b5358681",
     "status": "success"
   },
+  "https://www.lemonde.fr/m-styles/article/2026/12/29/dix-bons-vins-a-offrir-ou-s-offrir-pour-les-repas-de-fetes_6826155_4497319.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T06:50:48Z",
+    "last_checked": "2026-12-29T06:50:48Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://www.lemonde.fr/mondephilatelique/article/2026/11/05/les-timbres-telephone-des-bulletins-de-conversation-ancetres-des-telecartes_6806819_5470897.html": {
     "attempts": 0,
     "first_seen": "2026-11-05T08:01:29Z",
@@ -166394,13 +165701,6 @@
     "first_seen": "2026-12-11T23:15:55Z",
     "last_checked": "2026-12-11T23:16:13Z",
     "spn2_job_id": "spn2-4f218f024d97de71cc989e4e6c4897974a898c4e",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/planete/article/2026/09/29/a-paris-dans-le-cortege-des-pompiers-pourquoi-on-demande-plus-d-hommes-et-de-camions-c-est-pour-proteger-nos-concitoyens_6785649_3244.html": {
-    "attempts": 2,
-    "first_seen": "2026-09-30T00:43:22Z",
-    "last_checked": "2026-09-30T18:16:20Z",
-    "spn2_job_id": "spn2-d2ec5f3f66a106414c3c67fd40429ed88031123f",
     "status": "success"
   },
   "https://www.lemonde.fr/planete/article/2026/09/30/adaptation-de-la-france-au-changement-climatique-le-plan-du-ministere-de-la-transition-ecologique-soumis-a-l-arbitrage-budgetaire-de-matignon_6786022_3244.html": {
@@ -168888,6 +168188,13 @@
     "spn2_job_id": "spn2-0a8de5b7e6127281207170d0a9787d1c7b89a471",
     "status": "success"
   },
+  "https://www.lemonde.fr/planete/article/2026/12/29/davantage-que-le-super-el-nino-le-rechauffement-d-origine-humaine-est-responsable-des-catastrophes-climatiques-de-2026_6826199_3244.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:32:51Z",
+    "last_checked": "2026-12-29T07:34:05Z",
+    "spn2_job_id": "spn2-9107efa2403950aa2c49b068550a911433ffcc2b",
+    "status": "success"
+  },
   "https://www.lemonde.fr/planete/live/2026/11/24/cop31-comment-rebondir-apres-l-echec-de-la-conference-d-antalya-sur-le-climat-posez-vos-questions-a-notre-journaliste_6814769_3244.html": {
     "attempts": 0,
     "first_seen": "2026-11-24T14:17:21Z",
@@ -168950,62 +168257,6 @@
     "last_checked": "2026-12-17T20:08:32Z",
     "spn2_job_id": null,
     "status": "already_archived"
-  },
-  "https://www.lemonde.fr/politique/article/2026/09/29/enquete-sur-jordan-bardella-apres-la-reaction-du-president-du-rn-mediapart-denonce-la-violence-siderante-du-parti-d-extreme-droite_6785580_823449.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:47:21Z",
-    "last_checked": "2026-09-30T00:47:37Z",
-    "spn2_job_id": "spn2-a0e4b4975f7ed3e74d94b18500bc4db3c85bb669",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/politique/article/2026/09/29/le-directeur-de-la-tour-eiffel-patrick-branco-ruivo-annonce-son-depart-a-la-fin-de-l-annee-apres-la-polemique-sur-l-eviction-du-personnel-feminin-du-monument_6785620_823448.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:22:07Z",
-    "last_checked": "2026-09-30T01:23:14Z",
-    "spn2_job_id": "spn2-883a3037f2938cc64edd9e6f5455583ba828c5e5",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/politique/article/2026/09/29/les-medias-bollore-chassent-la-taupe-d-un-rn-paranoiaque_6785691_823448.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:26:12Z",
-    "last_checked": "2026-09-30T01:26:28Z",
-    "spn2_job_id": "spn2-aa449b9f4c781c7bb713b9bc8a2553720b1b6157",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/politique/article/2026/09/29/municipales-a-vaulx-en-velin-la-justice-annule-les-elections-remportees-par-lfi-apres-celles-de-venissieux_6785680_823448.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:09:16Z",
-    "last_checked": "2026-09-30T01:10:14Z",
-    "spn2_job_id": "spn2-fcdba83264c6bbc3a68ead6bc4a736b0e376d411",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/politique/article/2026/09/29/pouvoir-d-achat-la-fonction-publique-dans-la-rue-pour-reclamer-autre-chose-que-des-remerciements_6785684_823448.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:12:19Z",
-    "last_checked": "2026-09-30T01:13:06Z",
-    "spn2_job_id": "spn2-20057c73c985e0cf483dfaf68a65e19c57b5d7d9",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/politique/article/2026/09/29/presidentielle-2027-comme-les-sondages-sont-instrumentalises-cela-appelle-d-autant-plus-notre-vigilance_6785622_823448.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:48:21Z",
-    "last_checked": "2026-09-30T00:48:37Z",
-    "spn2_job_id": "spn2-d27b225af96987bf9e4d604790ba76ef9421066e",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/politique/article/2026/09/29/presidentielle-2027-edouard-philippe-devoile-son-projet-de-retraite-a-65-ans-et-45-annuites_6785692_823448.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:17:45Z",
-    "last_checked": "2026-09-30T01:18:06Z",
-    "spn2_job_id": "spn2-483a6466140a2a8cbdf3a73128f909f1a9c1fe49",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/politique/article/2026/09/29/senat-les-ecologistes-refusent-d-accueillir-l-insoumis-gabriel-amard-dans-leur-groupe_6785675_823448.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:04:07Z",
-    "last_checked": "2026-09-30T01:04:29Z",
-    "spn2_job_id": "spn2-d395d0a8f41daa9b65f09cb258583dc276888922",
-    "status": "success"
   },
   "https://www.lemonde.fr/politique/article/2026/09/30/a-l-assemblee-nationale-les-deputes-absents-participent-de-plus-en-plus-aux-scrutins_6786093_823448.html": {
     "attempts": 2,
@@ -175447,6 +174698,20 @@
     "spn2_job_id": "spn2-0e6b971f49b2449ef3167b7505fdbc71e2c5c026",
     "status": "success"
   },
+  "https://www.lemonde.fr/politique/article/2026/12/29/apres-l-attentat-de-trappes-l-antiracisme-divise-plus-qu-il-ne-rassemble-a-gauche_6826197_823448.html": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:11:48Z",
+    "last_checked": "2026-12-29T07:12:07Z",
+    "spn2_job_id": "spn2-ef5ec9189f9e620b4a746aeb1f3ad925670e1667",
+    "status": "success"
+  },
+  "https://www.lemonde.fr/politique/article/2026/12/29/cuba-la-gauche-francaise-se-retrouve-dans-la-critique-de-donald-trump-malgre-quelques-divergences_6826153_823448.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:52:48Z",
+    "last_checked": "2026-12-29T07:52:48Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://www.lemonde.fr/politique/live/2026/10/01/en-direct-budget-2027-il-n-y-a-absolument-rien-qui-nous-permette-d-aller-chercher-un-compromis-affirment-les-deputes-socialistes_6786466_823448.html": {
     "attempts": 0,
     "first_seen": "2026-10-01T14:20:14Z",
@@ -176349,6 +175614,13 @@
     "last_checked": "2026-12-24T19:01:25Z",
     "spn2_job_id": null,
     "status": "already_archived"
+  },
+  "https://www.lemonde.fr/sante/article/2026/12/29/les-besoins-de-soins-dentaires-sont-la-mais-la-baisse-du-pouvoir-d-achat-guide-les-choix-ces-francais-obliges-de-renoncer-a-soigner-leurs-dents_6826193_1651302.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:25:49Z",
+    "last_checked": "2026-12-29T07:25:49Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.lemonde.fr/sciences-au-carre/article/2026/10/15/le-symbole-de-l-oiseau-a-l-homme_6794443_6565027.html": {
     "attempts": 0,
@@ -177895,34 +177167,6 @@
     "first_seen": "2026-11-11T12:23:57Z",
     "last_checked": "2026-11-12T04:12:15Z",
     "spn2_job_id": "spn2-d576bfc044ce9121cf792cf3c562911c3381614f",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/societe/article/2026/09/29/au-college-georges-politzer-de-bagnolet-de-l-eau-non-potable-depuis-plusieurs-mois_6785690_3224.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:14:01Z",
-    "last_checked": "2026-09-30T09:50:26Z",
-    "spn2_job_id": "spn2-57173c3ac8150ea6b865b68803f7fdec2ba1069e",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/societe/article/2026/09/29/au-proces-en-appel-des-assistants-parlementaires-europeens-du-modem-la-defense-plaide-la-relaxe_6785688_3224.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T01:06:13Z",
-    "last_checked": "2026-09-30T10:36:23Z",
-    "spn2_job_id": "spn2-f72a303c0c4fdc0837439c8c49c43be11b7cfd45",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/societe/article/2026/09/29/blocus-des-lycees-en-banlieue-parisienne-les-eleves-veulent-se-faire-entendre-sur-leur-quotidien-et-contre-l-injustice_6785629_3224.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:24:07Z",
-    "last_checked": "2026-09-30T01:24:23Z",
-    "spn2_job_id": "spn2-ee53ca8d263230b76284df67e317cb6cd00ddda5",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/societe/article/2026/09/29/menaces-contre-le-maire-d-ales-un-jeune-homme-mis-en-examen-et-ecroue-a-paris_6785686_3224.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T01:02:21Z",
-    "last_checked": "2026-09-30T01:02:37Z",
-    "spn2_job_id": "spn2-a048c75828a3687d7853f9ab7c850ada6f855c45",
     "status": "success"
   },
   "https://www.lemonde.fr/societe/article/2026/09/30/apres-la-reconnaissance-de-la-rafle-du-vieux-port-de-marseille-comme-crime-contre-l-humanite-le-soulagement-des-victimes-c-est-la-fin-de-l-indifference-collective_6786081_3224.html": {
@@ -183840,6 +183084,13 @@
     "spn2_job_id": "spn2-9ee3aad0e353815dd758f8c31c3e629ea9d65cfa",
     "status": "success"
   },
+  "https://www.lemonde.fr/societe/article/2026/12/29/la-france-a-l-heure-du-declassement-trouver-l-equilibre-entre-les-jeunes-et-les-vieux-un-defi-pour-maintenir-notre-modele-social_6826194_3224.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:06:29Z",
+    "last_checked": "2026-12-29T07:10:04Z",
+    "spn2_job_id": "spn2-cca61c073c29dbcace472d531524a2dfe39f9f71",
+    "status": "error_retry"
+  },
   "https://www.lemonde.fr/societe/live/2026/10/01/en-direct-blocage-des-lycees-le-mouvement-doit-etre-entendu-des-etudiants-manifestent-aux-cotes-des-plus-jeunes-de-rennes-a-henri-iv_6786491_3224.html": {
     "attempts": 0,
     "first_seen": "2026-10-01T14:21:16Z",
@@ -184267,13 +183518,6 @@
     "spn2_job_id": "spn2-1d0b3ed62cfb2f4546bb078af05e825d5d257b32",
     "status": "success"
   },
-  "https://www.lemonde.fr/societe/video/2026/09/29/greve-du-29-septembre-les-images-de-la-mobilisation-partout-en-france_6785683_3224.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:58:20Z",
-    "last_checked": "2026-09-30T00:58:36Z",
-    "spn2_job_id": "spn2-926ea4566a757c4fa626c236466b3dcaa64a2267",
-    "status": "success"
-  },
   "https://www.lemonde.fr/societe/video/2026/09/30/interpellation-violente-a-corbeil-essonnes-la-nouvelle-video-qui-contredit-la-version-des-policiers_6786123_3224.html": {
     "attempts": 0,
     "first_seen": "2026-09-30T22:50:18Z",
@@ -184461,13 +183705,6 @@
     "first_seen": "2026-12-17T13:09:08Z",
     "last_checked": "2026-12-17T13:10:05Z",
     "spn2_job_id": "spn2-c09f0a7ba4f1b3bcf604a8865bde352c5da46e38",
-    "status": "success"
-  },
-  "https://www.lemonde.fr/sport/article/2026/09/29/manchester-city-reconnu-coupable-de-graves-violations-des-regles-financieres-du-championnat-anglais-de-football_6785679_3242.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:53:07Z",
-    "last_checked": "2026-09-30T00:54:18Z",
-    "spn2_job_id": "spn2-973ba3e138490c27c6682bf74916e32290910328",
     "status": "success"
   },
   "https://www.lemonde.fr/sport/article/2026/09/30/cristiano-ronaldo-quitte-la-selection-portugaise-a-la-veille-d-un-match-contre-le-danemark-apres-avoir-ete-laisse-sur-le-banc-lors-de-la-derniere-rencontre_6786124_3242.html": {
@@ -191498,13 +190735,6 @@
     "spn2_job_id": "spn2-1e085c3b8b8bd2100b47d0ada515da16abb397d9",
     "status": "error_retry"
   },
-  "https://www.letemps.ch/articles/en-france-plusieurs-centaines-de-milliers-de-fonctionnaires-ont-manifeste-mardi-pour-davantage-de-moyens": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:35:20Z",
-    "last_checked": "2026-09-30T00:36:19Z",
-    "spn2_job_id": "spn2-8fc7f987ba72bc94f863f44f3031166ae3c59c14",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/en-france-une-nouvelle-semaine-de-mobilisation-lyceenne": {
     "attempts": 0,
     "first_seen": "2026-10-12T01:09:10Z",
@@ -195313,13 +194543,6 @@
     "spn2_job_id": "spn2-8ef5fa0df22a2f787a4efc094e7fd294b48b45a7",
     "status": "success"
   },
-  "https://www.letemps.ch/articles/les-patrons-de-l-ia-adoptent-un-code-de-bonne-conduite-sous-la-houlette-de-donald-trump": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:38:16Z",
-    "last_checked": "2026-09-30T00:39:05Z",
-    "spn2_job_id": "spn2-0244eecc72c36bbc4dd78b809d9cfb7b009ad583",
-    "status": "success"
-  },
   "https://www.letemps.ch/articles/les-personnes-agees-ne-sont-pas-assez-reconnues-presidente-des-vert-e-s-rebecca-joly-veut-inscrire-les-aines-dans-la-constitution-vaudoise": {
     "attempts": 1,
     "first_seen": "2026-11-01T13:42:48Z",
@@ -197901,13 +197124,6 @@
     "first_seen": "2026-10-12T21:59:28Z",
     "last_checked": "2026-10-12T22:00:43Z",
     "spn2_job_id": "spn2-f42297e9548f3637463af962518939eec8c93c5b",
-    "status": "success"
-  },
-  "https://www.letemps.ch/articles/une-expulsion-provoquee-et-un-but-d-entree-la-suisse-douche-l-ecosse-a-glasgow": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:33:19Z",
-    "last_checked": "2026-09-30T00:34:19Z",
-    "spn2_job_id": "spn2-399e4567478e28a16203205202793674647758b3",
     "status": "success"
   },
   "https://www.letemps.ch/articles/une-firme-danoise-qui-veut-fabriquer-des-reacteurs-au-thorium-s-installe-en-suisse": {
@@ -201271,9 +200487,9 @@
     "status": "success"
   },
   "https://www.letemps.ch/economie/finance/et-si-la-place-financiere-suisse-prenait-trois-bonnes-resolutions-pour-2027": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T22:40:27Z",
-    "last_checked": "2026-12-28T22:40:27Z",
+    "last_checked": "2026-12-29T06:51:53Z",
     "spn2_job_id": null,
     "status": "error_retry"
   },
@@ -201415,6 +200631,13 @@
     "first_seen": "2026-12-04T09:58:35Z",
     "last_checked": "2026-12-04T10:00:22Z",
     "spn2_job_id": "spn2-a84fda10ca3ce626b2ebe440106528c7b45bb526",
+    "status": "success"
+  },
+  "https://www.letemps.ch/economie/finance/la-pharma-a-porte-la-bourse-suisse-vers-des-records-sandoz-s-affiche-en-tete-des-performances-du-smi-partners-group-en-queue-de-peloton": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:06:29Z",
+    "last_checked": "2026-12-29T07:07:27Z",
+    "spn2_job_id": "spn2-29632a0cbc3e0f07407e8abe74936875f209ca93",
     "status": "success"
   },
   "https://www.letemps.ch/economie/finance/le-bitcoin-est-il-un-objet-trouve-comme-un-autre": {
@@ -203166,6 +202389,13 @@
     "last_checked": "2026-11-11T11:33:36Z",
     "spn2_job_id": null,
     "status": "error_retry"
+  },
+  "https://www.letemps.ch/monde/ameriques/pollution-forte-manifestation-contre-anglo-american-au-chili": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T06:57:37Z",
+    "last_checked": "2026-12-29T06:59:08Z",
+    "spn2_job_id": "spn2-d8dc6ae664ecf513a586e35407ecaadf10da8485",
+    "status": "success"
   },
   "https://www.letemps.ch/monde/ameriques/trump-oppose-son-veto-a-une-loi-sur-la-transparence-du-dossier-epstein-votee-quasi-a-l-unanimite-par-le-congres": {
     "attempts": 0,
@@ -205637,6 +204867,13 @@
     "last_checked": "2026-11-30T07:49:54Z",
     "spn2_job_id": "spn2-21cb7e5f761c5e43df549e38dfb9788f3a5ad087",
     "status": "success"
+  },
+  "https://www.letemps.ch/monde/une-fusillade-dans-un-temple-californien-fait-au-moins-un-mort-et-cinq-blesses": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:00:50Z",
+    "last_checked": "2026-12-29T07:00:50Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
   },
   "https://www.letemps.ch/monde/une-vingtaine-de-personnes-prises-en-otages-dans-un-supermarche-en-colombie-le-president-sur-place": {
     "attempts": 0,
@@ -209374,6 +208611,13 @@
     "first_seen": "2026-11-08T10:58:08Z",
     "last_checked": "2026-11-08T11:01:55Z",
     "spn2_job_id": "spn2-400d68de4048373cfd496fe02c9410980e8d49c7",
+    "status": "success"
+  },
+  "https://www.letemps.ch/suisse/fribourg/j-ai-eu-le-sentiment-qu-on-me-mettait-systematiquement-la-tete-sous-l-eau-philippe-demierre-livre-ses-verites-avant-de-quitter-le-conseil-d-etat-fribourgeois": {
+    "attempts": 0,
+    "first_seen": "2026-12-29T07:03:26Z",
+    "last_checked": "2026-12-29T07:04:49Z",
+    "spn2_job_id": "spn2-328fd6861f2b7030effa0d63dd7d1fa4656ce296",
     "status": "success"
   },
   "https://www.letemps.ch/suisse/fribourg/la-gauche-fribourgeoise-part-avec-trois-candidats-pour-le-second-tour-de-l-election-du-conseil-d-etat": {
@@ -213395,9 +212639,9 @@
     "status": "success"
   },
   "https://www.rts.ch/info/culture/musiques/2026/article/hania-rani-une-premiere-uvre-pour-orgue-a-la-chaux-de-fonds-29455104.html": {
-    "attempts": 2,
+    "attempts": 3,
     "first_seen": "2026-12-28T11:14:18Z",
-    "last_checked": "2026-12-28T22:17:20Z",
+    "last_checked": "2026-12-29T06:56:12Z",
     "spn2_job_id": "spn2-33431f94aa33370c1253d38e95d50231374d26e5",
     "status": "error_retry"
   },
@@ -216159,6 +215403,13 @@
     "spn2_job_id": "spn2-e4c78511b1a169fc358ef7acc1593541a462da99",
     "status": "success"
   },
+  "https://www.rts.ch/info/monde/2026/article/amerique-latine-l-histoire-des-interventions-des-etats-unis-29460369.html": {
+    "attempts": 1,
+    "first_seen": "2026-12-29T07:30:32Z",
+    "last_checked": "2026-12-29T07:30:32Z",
+    "spn2_job_id": null,
+    "status": "error_retry"
+  },
   "https://www.rts.ch/info/monde/2026/article/andy-burnham-critique-apres-une-video-devant-downing-street-29428033.html": {
     "attempts": 1,
     "first_seen": "2026-11-26T17:18:39Z",
@@ -216419,9 +215670,9 @@
     "status": "error_retry"
   },
   "https://www.rts.ch/info/monde/2026/article/beyrouth-trois-explosions-dues-a-un-accident-industriel-29460095.html": {
-    "attempts": 2,
+    "attempts": 3,
     "first_seen": "2026-12-28T11:11:08Z",
-    "last_checked": "2026-12-28T22:39:02Z",
+    "last_checked": "2026-12-29T07:25:23Z",
     "spn2_job_id": "spn2-786411a387cf493719cd1a46095cb9d997c6f3c3",
     "status": "error_retry"
   },
@@ -221683,9 +220934,9 @@
     "status": "error_retry"
   },
   "https://www.rts.ch/info/regions/autres-cantons/2026/article/bale-ville-lance-le-premier-projet-suisse-contre-la-solitude-29460364.html": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T22:22:02Z",
-    "last_checked": "2026-12-28T22:22:03Z",
+    "last_checked": "2026-12-29T07:06:29Z",
     "spn2_job_id": "spn2-4d7b73698bcee12d1d8e3ce986189f31eda36b73",
     "status": "error_retry"
   },
@@ -222131,9 +221382,9 @@
     "status": "success"
   },
   "https://www.rts.ch/info/regions/berne/2026/article/bienne-de-la-publicite-anti-avortement-a-la-maternite-29460454.html": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T22:36:12Z",
-    "last_checked": "2026-12-28T22:36:12Z",
+    "last_checked": "2026-12-29T07:18:30Z",
     "spn2_job_id": null,
     "status": "error_retry"
   },
@@ -222509,9 +221760,9 @@
     "status": "error_retry"
   },
   "https://www.rts.ch/info/regions/fribourg/2026/article/la-liberte-la-gruyere-et-la-broye-hebdo-fusionnent-leurs-redactions-29460578.html": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T22:37:49Z",
-    "last_checked": "2026-12-28T22:38:12Z",
+    "last_checked": "2026-12-29T07:22:29Z",
     "spn2_job_id": "spn2-444c0bdb933450551767aad6ff7208e6830fb1df",
     "status": "error_retry"
   },
@@ -223020,9 +222271,9 @@
     "status": "error_retry"
   },
   "https://www.rts.ch/info/regions/geneve/2026/article/hug-appel-aux-dons-de-sang-face-a-la-baisse-de-fin-d-annee-29454604.html": {
-    "attempts": 3,
+    "attempts": 4,
     "first_seen": "2026-12-21T15:00:28Z",
-    "last_checked": "2026-12-28T22:48:21Z",
+    "last_checked": "2026-12-29T07:29:15Z",
     "spn2_job_id": "spn2-8342ae807e3fc0fd3b9d41dbf8cc94501513f3d6",
     "status": "error_retry"
   },
@@ -223706,9 +222957,9 @@
     "status": "error_retry"
   },
   "https://www.rts.ch/info/regions/neuchatel/2026/article/neuchatel-les-emissions-de-co2-divisees-par-deux-en-25-ans-29460103.html": {
-    "attempts": 2,
+    "attempts": 3,
     "first_seen": "2026-12-28T11:17:13Z",
-    "last_checked": "2026-12-28T22:18:34Z",
+    "last_checked": "2026-12-29T07:00:21Z",
     "spn2_job_id": "spn2-29acf3eaf3e4ad9855eb050e5afac36e8094b644",
     "status": "error_retry"
   },
@@ -224173,13 +223424,6 @@
     "last_checked": "2026-10-29T19:00:50Z",
     "spn2_job_id": null,
     "status": "error_retry"
-  },
-  "https://www.rts.ch/info/regions/valais/2026/article/fusion-martigny-vernayaz-le-conseil-general-dit-oui-29371616.html": {
-    "attempts": 1,
-    "first_seen": "2026-09-30T00:41:22Z",
-    "last_checked": "2026-09-30T09:50:26Z",
-    "spn2_job_id": "spn2-6deba9c8cedda1f49bc0b27d7defa432e3cbc680",
-    "status": "success"
   },
   "https://www.rts.ch/info/regions/valais/2026/article/gens-du-voyage-le-valais-met-a-l-enquete-une-nouvelle-aire-29379182.html": {
     "attempts": 1,
@@ -228599,9 +227843,9 @@
     "status": "error_retry"
   },
   "https://www.rts.ch/info/suisse/2026/article/crash-du-ju-52-le-ministere-public-classe-l-enquete-29460563.html": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T22:31:01Z",
-    "last_checked": "2026-12-28T22:31:17Z",
+    "last_checked": "2026-12-29T07:14:25Z",
     "spn2_job_id": "spn2-87df0dc10c3eb896b82e8ab9c0fe2fa027ae7db4",
     "status": "error_retry"
   },
@@ -229110,9 +228354,9 @@
     "status": "success"
   },
   "https://www.rts.ch/info/suisse/2026/article/femmes-medecins-un-programme-pour-allier-carriere-et-famille-29459994.html": {
-    "attempts": 2,
+    "attempts": 3,
     "first_seen": "2026-12-28T11:13:10Z",
-    "last_checked": "2026-12-28T22:15:59Z",
+    "last_checked": "2026-12-29T06:52:16Z",
     "spn2_job_id": "spn2-198efd58cfb990fd226d4b90069c23983b63754a",
     "status": "error_retry"
   },
@@ -230937,16 +230181,16 @@
     "status": "success"
   },
   "https://www.rts.ch/sport/2026/article/descente-de-bormio-marco-odermatt-s-impose-sur-le-stelvio-29460145.html": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T22:20:06Z",
-    "last_checked": "2026-12-28T22:20:22Z",
+    "last_checked": "2026-12-29T07:03:00Z",
     "spn2_job_id": "spn2-e88d1b56e0eac1d574776b14e049c7c0cae68e7f",
     "status": "error_retry"
   },
   "https://www.rts.ch/sport/2026/article/geant-de-gosau-vanessa-kasper-3e-victoire-de-zrinka-ljutic-29460159.html": {
-    "attempts": 1,
+    "attempts": 2,
     "first_seen": "2026-12-28T22:26:16Z",
-    "last_checked": "2026-12-28T22:26:18Z",
+    "last_checked": "2026-12-29T07:11:23Z",
     "spn2_job_id": "spn2-706b24b4bcb063306a70e47a741cf1e2ae888ca0",
     "status": "error_retry"
   },
@@ -231096,13 +230340,6 @@
     "last_checked": "2026-12-17T12:47:25Z",
     "spn2_job_id": "spn2-94cb8ee82184b357dfeb3f2560b8446a2a92eabb",
     "status": "error_retry"
-  },
-  "https://www.rts.ch/sport/football/2026/article/ligue-des-nations-la-suisse-bat-l-ecosse-3-0-a-glasgow-29371079.html": {
-    "attempts": 0,
-    "first_seen": "2026-09-30T00:39:17Z",
-    "last_checked": "2026-09-30T00:40:13Z",
-    "spn2_job_id": "spn2-643563a70a1b29e012d3914428c4011714087efa",
-    "status": "success"
   },
   "https://www.rts.ch/sport/football/2026/article/ligue-des-nations-la-suisse-bat-la-macedoine-du-nord-3-0-29377349.html": {
     "attempts": 0,
