@@ -2923,5 +2923,20 @@
     "rate_limited": 216,
     "deferred": 1122,
     "purged": 345
+  },
+  {
+    "timestamp": "2027-01-02T21:38:07Z",
+    "github_run_id": "53349786469",
+    "sources_processed": 8,
+    "discovered": 17317,
+    "success": 209,
+    "error": 84,
+    "error_retry": 83,
+    "error_permanent": 1,
+    "already_archived": 0,
+    "pending": 1,
+    "rate_limited": 188,
+    "deferred": 1240,
+    "purged": 285
   }
 ]
